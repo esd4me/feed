@@ -3,8 +3,135 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-11-28 14:39:29 </h5>
+<h5> 🟢 Updated at: 2026-11-28 22:50:59 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-11-28 21:12:35
+
+<img src="https://cdn1.telesco.pe/file/D-VVYZddBndo5EkpSfT3jC3k3FxYvFS5x9vy4HtLga4zPoWN4Faa2onkwr6KVC2cza10BpTKqgzDfsAtE-0YmM9VzeICXFfyzKdkyF8eqxlXssHXRdGHxBS5iLSdc-pEL5QQ6K28DwAqcCwO_3HvHwoAdyjAzeolNn97f92RpEPS8bqViobxHWN0wQBipU1SWbh-vU5PKoVpzb-n58O3AGjiUO3-K9ICAHQ3Y9ZXsI2E188oxbstX71_fAh2P2hkvhZaYT0sH1t9QxZwQOpl_e40f0CeI6Pdp1n82OWx2pQaCzdfXsBtY49_b8-INFWfEntuWmTcR0Gugziu0_aikQ.jpg" width="400"><br>
+
+بنیامین نتانیاهو، نخست‌وزیر اسرائیل، روز شنبه ۷ آذر در پیامی به زبان عبری در حساب کاربری خود در شبکه اجتماعی اکس، از آمادگی برای تشکیل دولت وحدت ملی با مشارکت گادی آیزنکوت، رهبر حزب «یاشار»، خبر داد و اعلام کرد حاضر است در آغاز دوره جدید دولت، سمت نخست‌وزیر جایگزین را بر عهده بگیرد تا آیزنکوت ابتدا نخست‌وزیر شود.
+نتانیاهو در بخش پایانی پیام خود نوشت که حزب لیکود به رهبری او حدود ۲۵۰ هزار رأی بیشتر از حزب آیزنکوت کسب کرده و از نظر سیاسی، طبیعتاً باید رهبری دولت وحدت ملی را بر عهده بگیرد یا دست‌کم در مرحله نخست نخست‌وزیر باشد.
+با این حال، او با اشاره به آنچه «شدت خطرات تهدیدکننده موجودیت اسرائیل» خواند، اعلام کرد حاضر است حتی از حق رهبری بزرگ‌ترین حزب نیز صرف‌نظر کند.
+نتانیاهو در ادامه از آیزنکوت خواست مذاکراتی فوری، واقعی و صادقانه برای تشکیل دولت وحدت ملی آغاز شود و تأکید کرد که انتظار دارد طرف مقابل نیز آمادگی مشابهی برای مصالحه و امتیازدهی داشته باشد
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79283)
+
+---
+
+
+
+###### 🔵 Post time: 2026-11-28 19:19:53
+
+
+
+هم‌زمان با ادامه سقوط ارزش ریال و رسیدن بهای دلار آمریکا به حدود ۳۰۰ هزار تومان، ویدیویی در شبکه‌های اجتماعی منتشر شده که در آن یک شهروند ایرانی برای پرداخت بهای چند کیلوگرم مواد غذایی، به جای شمردن اسکناس‌ها، آن‌ها را وزن می‌کند و به فروشنده تحویل می‌دهد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79282)
+
+---
+
+
+
+###### 🔵 Post time: 2026-11-28 18:46:56
+
+
+
+این ویدیو از سرقت از یک قصابی در تهران را صفحه اینستاگرام «اهالی منطقه ۲۲» منتشر کرده است.
+کسی که این ویدیو را گرفته می‌گوید که سارقان حدود ساعت سه صبح کرکره مغازه را بریدند و همه گوشت‌ها و چرخ گوشت را بردند.
+قیمت گوشت در برخی مناطق در ایران از مرز دو میلیون تومان گذشته است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79281)
+
+---
+
+
+
+###### 🔵 Post time: 2026-11-28 18:09:50
+
+<img src="https://cdn4.telesco.pe/file/fNnMLDS3uvbRCEDBDVe50igacZFzeSO8PFHkBzQM4dG70CsQW7xAVdUO7J7ISmja_pNvV8GO1reMsNCoLWkktyGU8fJWH1U7aGtsHpwdSwnmUUvK_R4g9_TudyLg4nk2ViNlNar5hREQR7_2fFmFSRA17qfo1swxev2e3gXXlhalYHJENMW8NukpogAfl4wTzNQSoXnr5m5_fVc7SN-g4x6AVzKvIPvN-MBJ4nRiQOwtLH-SzVlt5tXwYNYz10JjJKB8WXDjW809PWfMo3t1L2s4Fc7E1UkATNk0hzrqmZYnYYMAK4cytoPV9lsj0mY6TslIMdWCMh9aVsdI3OjoOA.jpg" width="400"><br>
+
+قیمت دلار آمریکا در بازار آزاد ایران روز شنبه هفتم آذر با ثبت رکوردی تازه به ۲۹۸ هزار و ۹۰۰ تومان رسید و به مرز ۳۰۰ هزار تومان نزدیک شد.
+بهای دلار در بازار آزاد ایران طی یک هفته گذشته حدود ۱۱ درصد و در مقایسه با مدت مشابه سال گذشته بیش از ۱۶۰ درصد افزایش یافته است.
+وزیر خزانه‌داری آمریکا، که در مدت اخیر هم بارها از تأثیرگذاری تحریم‌ها و محاصره دریایی بر اقتصاد ایران سخن گفته، سوم شهریور امسال، زمانی که قیمت دلار تازه از مرز ۲۰۰ هزار تومان گذشته بود، در شبکه اجتماعی ایکس نوشته بود: «دلار ۳۰۰ هزار تومانی در راه است.»
+اسکات بسنت چهارم آذر هم اعلام کرده بود که جمهوری اسلامی از زمان آغاز عملیات «انزوای اقتصادی» آمریکا در دوم شهریور امسال موفق به بارگیری حتی یک نفتکش نشده است.
+افزایش مجدد قیمت دلار در حالی است که عبدالناصر همتی، رئیس کل بانک مرکزی ایران، روز جمعه ضمن اذعان به کاهش درآمدهای نفتی و دشواری انتقال منابع ارزی کشور، مدعی شده بود که این بانک ذخایر کافی اسکناس ارزی برای مداخله در بازار در اختیار دارد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79280)
+
+---
+
+
+
+###### 🔵 Post time: 2026-11-28 18:08:35
+
+<img src="https://cdn1.telesco.pe/file/hEHMr5egdL21WtFejoNiM7ebWVtk1K7OxHrg0hwNOkxEocG2rLgHgle1fDotLhTKqmOhTpuhWm584oViwQO6NegTxjn5Cn9oRmMgynN_sdWR1H6CRKBJwV3Uk6xaO9cOYKW4sgB5Hf1KbCrdzV8RgkQBrj_juwuqpu-JxVS__zqd9tInpjFOeCwx_xcI_DXQ7Yn7EbcvCU0SYLrGPMJ62MmaZUQiH8lc3nzhHGLtnQrCh9lVU4a4NlhkchpeaSETzBJiBwOUAgrRP0VnG_tk652w7Ud6bb3ObbOl5-ylmYDEMqcPWWAIM7Ab3IBeMEVYubtBx03DEINsZ_dOnyhDEQ.jpg" width="400"><br>
+
+محمد مخبر، مشاور و دستیار مجتبی خامنه‌ای، رهبر جمهوری اسلامی، روز شنبه ۷ آذر در واکنش به اقدامات اخیر دولت عراق برای اعمال کنترل بر گذرگاه‌های مرزی اقلیم کردستان، از مقام‌های بغداد خواست در این زمینه هوشیار باشند و اجازه ندهند سیاست‌های دولت عراق به ابزار اجرای اهداف دونالد ترامپ، رئیس‌جمهوری آمریکا، تبدیل شود.
+مخبر در پیامی در صفحه شخصی خود در شبکه اجتماعی اکس نوشت: «در هندسه سیاست خارجی ما، هم‌سرنوشتی با همسایگان اصل اساسی است. ایران در سخت‌ترین روزها با تمام توان کنار ملت عراق ماند و دوستی خود را اثبات کرد. این پیوند ناگسستنی ایجاب می‌کند بغداد در موضوع مرزها هوشیار باشد تا ابزار دست دشمنان اسلام و اجابت سیاست‌های ترامپ جنایتکار تبدیل نشود.»
+علی الزیدی، نخست‌وزیر عراق، روز سه‌شنبه ۳ آذرماه دستور داد اداره تمام گذرگاه‌های مرزی اقلیم کردستان به نهادهای فدرال عراق واگذار شود. بر اساس این دستور، همچنین مدیریت برخی میدان‌های نفتی در استان‌های کرکوک، دیاله، نینوا و صلاح‌الدین که تحت کنترل امنیتی نیروهای اقلیم قرار دارند، به وزارت نفت دولت مرکزی سپرده می‌شود.
+روز پنجشنبه ۵ آذرماه، فرماندهی نیروهای مرزبانی عراق از بسته‌شدن دو گذرگاه مرزی تحت اداره اقلیم کردستان خبر داد: گذرگاه پشته در مرز ایران و گذرگاه الولید در مرز سوریه.
+یکی از تحولات مهم هم‌زمان با این اقدامات، حمایت علنی دونالد ترامپ از سیاست‌های دولت عراق است. ترامپ روز جمعه ۶ آذرماه با انتشار پیامی اعلام کرد آمریکا از تلاش‌های علی الزیدی برای گسترش اقتدار دولت مرکزی در سراسر عراق، مقابله با قاچاق نفت، مبارزه با فساد و قرارگرفتن تمام سلاح‌ها تحت کنترل انحصاری دولت حمایت می‌کند.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79279)
+
+---
+
+
+
+###### 🔵 Post time: 2026-11-28 18:07:45
+
+<img src="https://cdn4.telesco.pe/file/pDqEPbc5_9QxeImOXactlOPrqJ_3tPf8xpvoPoI9eHVk26n74CpmfE0T-H_zGHX9MPUalgCCo4cFEx-hvPaXP4FFg2VmjpDY5kdtM-IrUP9wVG50sfGsgtHMYS86D6bF9BNibV-3jjTHBiwVb09VJcAOFK_fLQbY-VkGUU-BL5KLM1RYiQiCzpqNgUzUMcKP6ktAOMqhky0SikC39KMCDNBonY1l5aVBEQxW_3i8NAu954wL5Dqn4O_6Nexiro6ouCRQmX3i862kUf9fg9YCKnfoy72Ofanr1MyIAo-WaDrDAigk4vs3H2EzpY2Kw6ym45DQmSSb-h1xuQ37xsdrsw.jpg" width="400"><br>
+
+سایت خبری رکنا گزارش داد کژال صادقی، زن ۳۹ ساله اهل سقز که دوشنبه ۲۵ آبان در پی درگیری خانوادگی و بنا بر گزارش‌ها، به دست همسرش به آتش کشیده شده بود، شامگاه جمعه بر اثر شدت جراحات ناشی از سوختگی جان باخت.
+بر اساس گزارش‌های اولیه، صادقی پس از مشاجره با همسرش دچار سوختگی شدید شد و برای ادامه درمان به یکی از بیمارستان‌های ارومیه انتقال یافت.
+بنا بر گزارش رکنا، صادقی که مادر دو دختر ۱۵ و هشت‌ساله بود، بیش از ۹۰ درصد دچار سوختگی شده و طی روزهای گذشته در بخش مراقبت‌های ویژه بستری بود.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79278)
+
+---
+
+
+
+###### 🔵 Post time: 2026-11-28 18:07:23
+
+<img src="https://cdn4.telesco.pe/file/jxj1TtcNK8upup7ggoO-95kwsRPHqxJ62k-kol0-dTQvFJgok1Hswz-ULUIw-I6EflJMB73fZ8r7HHbCuz9SOo9eXNOUWrSBvz2Wscbat45EOHJbefrmegt6vNo0lMOV_0jz82lzsNz3jblA2KSUc-WwYpfs7CoESmR8E0BPF6hr53s8vaBTt7_dX7JSDHjVA5ahWAYl2NcZs3xbrFt0zOX2Svzh3-gp0Vskr28bH59HkAABw93VWFhO8febe6aKaE6YpEtUaHXCBC_mv8abR_G3S9A-RomABYZk3MJ0mc6zebQtb7IL2t-OHkhQXYbsQrBfRCmTuOjzolQghl4GrA.jpg" width="400"><br>
+
+«آیلار»، دختر ۱۰ساله دارای معلولیت، در تهران به قتل رسید و پدرش به اتهام قتل او بازداشت شد. متهم در جریان بازجویی‌ها مدعی شده است که خانواده توانایی تامین هزینه‌های نگهداری از آیلار را نداشته است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79277)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-11-28 03:48:51
@@ -103,7 +230,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-11-27 19:50:19
 
-<img src="https://cdn1.telesco.pe/file/Ovo3OMQK6NHGb-bLWWbUuQE5HlWR3QhRSkb8qMlHyprcidoWfCZBMgUYX289n4fFh0QIhaHfpiXFKSfe-rSIAN8kg93P1eK3f_OBiRY5SGTlLkPIxg3ZOxtetzPPjdqtEWC0ugcEUlUiBnrUuuOQYefu_EOQvr3WNLJflx7yte1Fq2DWis8HDYI9auS6lcA7P-pKMIsDsmASFYXvWf-kq8CKJLnjz0uXiKqODBgopnW_m8S8tiG04xA1yCfgVjugH-06_zPXh_s0DkO6Z7XPs6DPExOt3eGCCcQGVcklSlP-JwqEEdC2gWDY_mn6vrKpUeo2yvMHWwoUVsSAUfix6g.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/YvXVT4PmzgMiGXJV8T-TAaD4HfY_phlO9veIEz7XyaDH-EO5pzEzOLsabPvHXDDsqCD1ZVteRCPQJ8Qlq0RnLlhJYGyAMQdhghiHoSMqEtUdD5ARwsbvOyPu9DSL9sHotrBPBFc3eOlZGiIGYiDIOPWlF0JIsbrt2-7YxCFwJCXYt6Wgu5NCf-7-Hp4oKkoktEplogBlsrBSxk4V0P2W1gteqU496wQPThEwT7C_dVaOnxkR117tRdmI7VOmV_Wo8XZ7hTyQ8wqvdZaLd96vQaRn4kMB_JpGhUJzdEq3qLwNkQtxHe5tq9Cwc7sK9AWV4wpEIqqzSczFEuCoKattbg.jpg" width="400"><br>
 
 خبرگزاری صداوسیمای جمهوری اسلامی اعلام کرد در پی جان‌باختن دو دانش‌آموز پسر سیرجانی و افزایش نگرانی از شیوع بیماری‌های تنفسی در مدارس سیرجان، شنبه هفتم آذرماه، مدارس شهرستان سیرجان غیرحضوری شد.
 مجید اسفندیارپور، مدیر آموزش و پرورش سیرجان گفت که در برخی مدارس تعدادی از دانش‌آموزان دچار سرماخوردگی شدید یا آنفلوآنزای حاد شده که در منزل بستری و از آمدن به مدرسه منع شده‌اند.
@@ -120,7 +247,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-11-27 19:49:00
 
-<img src="https://cdn4.telesco.pe/file/XOR_93guiCNSpj8Z92DXbHr-Spu0TuCUT5Eer2xEnwaelI6wK3vR9eQeF29eED3kwov7ovhWwFCllaq2gHcAFLOSvQbPIZ_XYbrMPeSzpoykK2ifWSZ7V1KdupwUf1uXg6XXV7eAAuPjgYh3JRO8oJbFnAg123T1i71GbYGS5lF4Tk5lZHfpNP4LEWFHcGmC_9Qtf00dPtEEG2EMn3dScYEaVbz4Y4wHx7T0fcF8ugfDzEPyoH1zKUQPQh6ZVg7oEwQM5bTtGA6Hs7bhQfPN2yMTsu6zJ96dARWJac6Znbxj0tDhbirtyCb37DhPEzK7MdMZcLvKruhOsHtbabbUiA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/GxI-GUMio9TTIUiJX4vCk7anOWwDPti1MbstgexgeFJHg3PWszXUqlUNuMzbIzCAmZOwuJFrt6lPpLP3wYcSLDcXtYKNmRfhaW9e2xSllXdCV9Nvk7cHJRhwMRwlBGFEJqA6Wk5m3afSbs1xQ9qoidI9UHtD-gj-9ai68i-qT_U4L0uqwlytDQtqx_KHE3e9V0hCKYgTePrmziEAEIt4M_qDwUR3IbdZ-oVKP77Jk6PSDtVm8eYtdwnTekg_QADyU_XDu2E7PVEDCP8BagLlATECfDz43bSl6P1ryW3fcOyhGiUX3-37eTxY4j__SGI-nb-askgjFLUTMZSm7B-ZBw.jpg" width="400"><br>
 
 کانال تلگرامی خبرانه، متعلق به مهدی محمودیان، فعال مدنی بازداشتی، جمعه ششم آذر ویدیویی از فاطمه الوندی، مادر مهدی محمودیان، منتشر کرد که در آن می‌گوید ماموران هنگام بازداشت فرزندش با کشیدن کیسه‌ای پلاستیکی روی سر او و پیچاندن آن دور گردنش، تلاش کرده‌اند او را خفه کنند.
 به گفته او، محمودیان بر اثر ضربات واردشده به قفسه سینه بیهوش شده و پس از چهار تا پنج ساعت بستری در بیمارستان سجاد، دوباره به زندان منتقل شده است.
@@ -177,136 +304,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79264)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-26 22:04:54
-
-<img src="https://cdn4.telesco.pe/file/aRoa8WU_g79TzutS1_LxX3SR7RP9ycmwPeqKDPi1bJWtzOMLPUHtH8sSUOHuXYQVAzm_BM1NiZjG9___fYO4FDoQB9PeuOWYgkI4egy1zGKYrG0cby9uZ4cqcKwx4e-WBrEWvRLtxT3T0EfWFgIg5BgLusrYnAL2esbEFrds27NEw-OstucyKE3_PgqfHTrgZuyiaGFPvdqjATsL-PEYj1PHepTYSQsmHVBzlkDsAlGQVpbsvvBygr4WMrQ7WDe484si9mnN5mTBP3hB-cROPSHgBHAg_YbwJkDqDllWAH2oglAn2hw3jFCrOs6uIRIV4WSOGoaaxxME9Utj7-oCUg.jpg" width="400"><br>
-
-«عباس عراقچی»، وزیر خارجه جمهوری اسلامی، پنج‌شنبه پنجم آذر۱۴۰۵ در گفت‌وگویی تلفنی با «جراح جابر الاحمد الصباح»، وزیر خارجه کویت، دخالت جمهوری اسلامی در حمله پهپادی به این کشور را رد کرد.
-او همچنین از آمادگی جمهوری اسلامی برای انجام تحقیقات مشترک با کویت خبر داد.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79263)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-26 20:23:46
-
-<img src="https://cdn4.telesco.pe/file/H4lR5-eJZXyL5Mvfpxx7p-ec411rT3u_CJsiz-QEev1lmxrTtXKBhagWnjbZUNawOBB0Z0re0tXjJojI4Aa5yWxjRN6v_dpOP0tR-Teh3uhsRcr6o8Cm_2T1Ma25NelW70NrXnRADSlqzZQU_-hdX3x8QaoJg-EA8g-JzIzkDHc-4ybdpnx-m-iIKzOHpqXkrWXDGUqAz-6BKDkTvXmBldSvR8vuugKVqELpX18BiggZ_8NuBsvtHeUDW8nX3kqHSxjuRXmu7UPxCeYakPAaqG5TH6mBOYdXYMB3AseJL5Gqa64q1UOXdCj2iyifgac2aj2H2cs2VMbjmykCKJjnyA.jpg" width="400"><br>
-
-سردار ابوالفضل شکارچی، سخنگوی ارشد نیروهای مسلح جمهوری اسلامی، ادعاهای مطرح‌شده مبنی بر دست داشتن ایران در حمله پهپادی به کویت را «به‌شدت» تکذیب کرد.
-به گزارش خبرگزاری رسمی ایرنا، روز پنجشنبه پنجم آذر، شکارچی اعلام کرد که هیچ‌گونه عملیات نظامی یا تهاجمی از سوی نیروهای مسلح ایران در منطقه انجام نشده است.
-او با طرح این ادعا که اسرائیل و نیروهای آمریکایی سابقه استفاده از عملیات «پرچم دروغین» و ماجراجویی در منطقه را دارند، گفت: «این اتهامات پوششی برای تداوم فعالیت‌های خبیثانه و تلاشی برای افزایش ناامنی در منطقه تلقی می‌شود.»
-این تکذیبیه در حالی منتشر می‌شود که مقام‌های کویتی پیش‌تر ایران را مسئول حمله پهپادی امروز به یک تأسیسات حیاتی در خاک این کشور دانسته بودند؛ حمله‌ای که در جریان آن دو کارشناس فنی ایتالیایی شرکت دفاعی «راین‌متال» جان خود را از دست دادند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79262)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-26 17:40:09
-
-<img src="https://cdn1.telesco.pe/file/LCf057z-2lZ8pgNNKITwUu66gZM_H28UaoORZ2GRXn7Mdn3muI1pfIP_NWNrtHxxsNOgUdDkcIC62B6_uJymElYYC0KMoTlqh3PNxErSIoIZh60FANzw_sReFLTOg48zJrUvsGVhYtGHy-HUSU3MtFVEsgVEzeZzUxp12QBZISrN2EKG4noOwxZay3K-XTxPUUeNnpQLKG4pQxpQ4U3U3Bf3sRBQw7ZRCJ9pbQSzfYt0nJxtznuSOnAmWDgKfle6lQtn6OsSdqR3JblmZL4nlJT08mB81zs6BoAP62thPJyU0cRC-wjWpV0Hmo9aUQXgY0m2zr6cq7tZbQmvxuYIZg.jpg" width="400"><br>
-
-خبرگزاری آنسا و روزنامه لارپوبلیکا، دو رسانه ایتالیایی، گزارش دادند که دو تکنسین ایتالیایی شرکت صنایع دفاعی راین‌متال پنج‌شنبه پنجم آذر بر اثر اصابت بقایای پهپادهای رهگیری‌شده جمهوری اسلامی به یکی از تاسیسات حیاتی کویت کشته شدند.
-@
-VahidOOnLine
-سخنگوی وزارت دفاع کویت، ساعتی پیشتر اعلام کرد که در پی حمله جمهوری اسلامی به یکی از مراکز حیاتی این کشور، چهار نفر شامل یک شهروند کویتی، دو شهروند ایتالیایی و یک شهروند پاکستانی مجروح شدند.
-بر اساس بیانیه ارتش کویت که در شبکه اجتماعی ایکس منتشر شد، نیروهای مسلح این کشور شماری از پهپادهای متخاصم را در حریم هوایی کویت شناسایی و با آن‌ها مقابله کردند.
-@
-VahidOOnLine
-پست‌های اکانت "ریاست ستاد کل ارتش کویت"
-ساعت ۱۶:۳۱، ترجمه ماشین:
-بیانیه شماره ۸۳
-سرهنگ ستاد سعود عبدالعزیز العطوان، سخنگوی رسمی وزارت دفاع کویت، اعلام کرد که نیروهای مسلح امروز تعدادی پهپاد متخاصم را در حریم هوایی کویت شناسایی کرده و با آنها مقابله کرده‌اند.
-در جریان تجاوز جنایتکارانه ایران، یکی از مراکز حیاتی هدف قرار گرفت که سقوط ترکش‌ها در پی آن به مجروح شدن چهار نفر، شامل یک شهروند کویتی، دو شهروند ایتالیایی و یک شهروند پاکستانی، منجر شد. مجروحان برای دریافت خدمات درمانی لازم به یکی از بیمارستان‌ها منتقل شدند. این حمله همچنین خسارات مادی به همراه داشت.
-نیروهای مسلح تأکید می‌کنند که در چارچوب آمادگی مستمر و هوشیاری دائمی، به انجام مأموریت‌ها و وظایف خود با کارایی بالا ادامه می‌دهند و با هماهنگی نهادهای ذی‌صلاح، تمامی اقدامات لازم را برای حفاظت از حاکمیت کشور، حفظ امنیت و ثبات آن و تضمین سلامت شهروندان و ساکنان اتخاذ می‌کنند.
-KuwaitArmyGHQ
-ساعت ۱۷:۳۹:
-بیانیه شماره ۸۴: در تکمیل بیانیه شماره ۸۳ درباره هدف قرار گرفتن یکی از مراکز حیاتی کشور در پی تجاوز جنایتکارانه ایران، دو مجروح ایتالیایی بر اثر شدت جراحات وارده جان باختند.
-وزارت دفاع مراتب تسلیت و همدردی صمیمانه خود را به خانواده‌های دو جان‌باخته ابراز می‌کند و برای دیگر مجروحان آرزوی بهبودی سریع دارد.
-KuwaitArmyGHQ
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79261)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-26 09:55:30
-
-<img src="https://cdn4.telesco.pe/file/aG_DmbFRDrJGaHYq0d9vmG_CnsKrxEhL7uVxaABBZRaVW03ltcfWUnje9-qZgclSdMLDWrzIvuuO9XFRbOLrfGThKB1gVVJND1RoL2rJpomjCufUUWuUQ_YQ4nUAN09o8uzuoW5xt8g6rJq7i14H-PVbiXUtvym0iZ21Ixakjg2hdVBmvrggKVbroTOghmIHrcthVwjtRsEVXO1wCV4xLdGTwp2wviLy5mgUgN773vRtjRQfGqCSWzeHd16XmjXr0DvFmrFE5WRL_RIKEoYYctYYYLwi40KdREBnRb3bjCzO88eBVd4MypVn3HrDZxXaaw5fal_RS4LxNAGocqIzKw.jpg" width="400"><br>
-
-پایگاه خبری فرارو اعلام کرد، در آغاز معاملات روز پنجشنبه ۵ آذر، نرخ دلار به ۲۹۲ هزار و ۸۹۰ رسید.
-قیمت دلار آمریکا در بازار آزاد تهران روز چهارشنبه چهارم آذر ۱۴۰۵ رکورد تازه‌ای ثبت کرد و در بازار فردوسی تهران، به ۲۹۰ هزار و ۵۰۰ تومان رسید.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79260)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-26 09:55:17
-
-
-
-در جریان دیدار تیم‌های فوتبال گل‌گهر سیرجان و الجزیره امارات در رقابت‌های لیگ قهرمانان آسیا سطح دوم که روز چهارشنبه چهارم آذر در ابوظبی برگزار شد، حنا حطاب، داور سوری مسابقه، پس از تصمیم‌های بحث‌برانگیز و اعتراض اعضای دو تیم به «حالت غیرعادی» او، بین دو نیمه جای خود را به داور چهارم داد.
-به گزارش ورزش سه، در دقیقه ۳۲ مسابقه، پس از خطای یکی از بازیکنان الجزیره روی علی‌اصغر عاشوری در میانهٔ زمین، داور به‌اشتباه به ارسین دستان‌اوغلو، دروازه‌بان الجزیره، کارت زرد نشان داد. این تصمیم با تعجب و اعتراض بازیکنان و اعضای کادر فنی دو تیم همراه شد و داور پس از حدود چهار دقیقه وقفه در مسابقه و مشورت با داور چهارم، کارت زرد را پس گرفت.
-به گزارش یاهو، در تصاویر منتشرشده از این دیدار،
-مهدی رحمتی، سرمربی گل‌گهر، در واکنش به عملکرد داور خطاب به اعضای نیمکت تیمش فریاد می‌زند: «او مست است.»
-حیدر افسری، مدیر تیم گل‌گهر، نیز پس از مسابقه اعلام کرد که داور در حالت عادی قرار نداشت و حتی بازیکنان الجزیره نیز به این موضوع اشاره کرده بودند. به گفته او، باشگاه گل‌گهر موضوع را به مسئولان مسابقه اطلاع داد و هشدار داد که در صورت تعویض نشدن داور، بازیکنان این تیم برای ادامه مسابقه به زمین بازنخواهند گشت.
-کنفدراسیون فوتبال آسیا تاکنون دربارهٔ علت تعویض داور توضیح رسمی نداده و ادعای مصرف الکل نیز تایید نشده است.
-این دیدار در نهایت با تک‌گل اندرسون تالیسکا به سود الجزیره پایان یافت و گل‌گهر از ادامه رقابت‌ها بازماند.
-@
-VahidOOnLine
-داور در واکنش به اتهام مستی: اقدام قانونی می‌کنم
-حنا حطاب، داور سوری دیدار گل‌گهر و الجزیره در لیگ قهرمانان ۲ آسیا، روز پنجشنبه پنجم آذر در صفحهٔ شخصی خود در فیس‌بوک نوشت حق دارد علیه هر کسی که به او توهین کرده و آبرویش را برده است، اقدام‌های حقوقی و قضایی انجام دهد.
-حطاب در پست خود نوشت منتظر اطلاعیه و موضع رسمی فدراسیون فوتبال سوریه می‌ماند و پیش از انتشار بیانیه‌ای رسمی با مسئولان خود در داخل و خارج هم‌فکری می‌کند. او تأکید کرد زندگی خانوادگی و شخصی او به دیگران مربوط نیست و حق دارد علیه هر کسی، فرد باشد یا نهاد یا مجموعه‌ای ورزشی، که به او توهین کرده است، اقدام حقوقی و قضایی انجام دهد.
-به نوشتهٔ ایسنا، محمد کزاز، کمک‌داور این مسابقه، با انتشار تصویری از حطاب پیش از شروع بازی، افت فشار خون را دلیل رفتار عجیب او دانسته است. عیسی سعید، خبرنگار عمانی، هم در حمایت از داور سوری گفت حطاب در برزیل زندگی می‌کند و برای قضاوت این مسابقه ۱۵ ساعت پرواز داشته و این امر به گفتهٔ او باعث افت فشار و قند خون و برهم‌خوردن تمرکز داور شده است. این ادعاها از منبع مستقل تأیید نشده است.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79259)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-25 19:16:10
-
-
-
-حضور مردی ایرانی که شباهت ظاهری زیادی به بنیامین نتانیاهو، نخست‌وزیر اسرائیل، دارد، روز چهارشنبه چهارم آذرماه، در مراسم تشییع و خاکسپاری غلامرضا نیک‌خواه، توجه حاضران را به خود جلب کرد.
-در ویدیویی که رسانه‌های ایران از این مراسم منتشر کرده‌اند، تعدادی از حاضران با این مرد عکس می‌گیرند و او نیز به شوخی از مردم می‌خواهد از او فیلم‌برداری نکنند تا برایش دردسر ایجاد نشود.
-پیش‌تر نیز انتشار ویدیویی از مردی با شباهت ظاهری قابل‌توجه به بنیامین نتانیاهو در یک مغازهٔ شیرینی‌فروشی، توجه کاربران شبکه‌های اجتماعی را به خود جلب کرد و بازتاب گسترده‌ای در رسانه‌ها داشت.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79257)
 
 ---
 
