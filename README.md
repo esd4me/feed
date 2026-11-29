@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-11-28 22:50:59 </h5>
+<h5> 🟢 Updated at: 2026-11-29 04:26:44 </h5>
 </div>
 
 
@@ -172,7 +172,7 @@ CENTCOM
 
 ###### 🔵 Post time: 2026-11-28 01:12:09
 
-<img src="https://cdn1.telesco.pe/file/rPFMOfTeXnP4il29mUWkWRBihO2iU_hWMKJUwyQ8nsj8jpGmF979fviDL1gOp-n-opJW38DpYL4PoqHppeTrQjXVzABCglAhNq3ruZJ6ed9aGcD0-9xSKrs6C-qk-Acgz3-5kpbzuXXHn8e4a3EcIJa4ztIrKBoTm7L6pj79XJS_7MvlI4JHnebzy4UJ0x_0O22uL1rchwyPZ5EbBXqD95uCqDP24bQqjuEC9XLeXUKBeERe_aoPIGPte7DJff7f77gW6IV9TjmeOMbAwcbbwYWtBUZMmXND4ndbRtPPXTSiOZ78OgTiJXIgQIz2TOQ2S5zryu0JW50GAakKb6jQMQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/l1jeq_V7hmrvNe-c8uqJG5Z2kHTNwyAVTopIhKtQDnv6dEVDIU-eqU1WWyjO0XXVdgGzTJrAGJdq5a4HSxImq9Ul8AMc-ydR8NMrzQkqKm9o_u-ckiTHobrtcncxMPVyHc7F_gAhrwSSqmZ0CIck9aLgRduIGPBwWLANg7PAUy5NHUwI_6RyHXnFF7fABE9KjCGttW_5V67uND28-XjMFF7Z_8q2_glhxKEWJme81vY7OJrVuvvEo3QqEHfKUQc682HNAkKtzCDkocXzcQxNwTyOqXz0Q3R8vs19if8g5dr1zC-HjsNMZZiQhNt1Cq1IkcD0lDdIIJZIkti7eZdGQQ.jpg" width="400"><br>
 
 واکنش اسکات بسنت وزیر خزانه‌داری آمریکا: آفرین، بچه‌ها. زمستان فوق‌العاده‌ای داشته باشید.
 SecScottBessent
