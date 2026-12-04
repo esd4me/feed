@@ -3,8 +3,183 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-03 12:00:48 </h5>
+<h5> 🟢 Updated at: 2026-12-04 10:25:35 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-04 01:02:24
+
+<img src="https://cdn4.telesco.pe/file/KE4JkgPim9g-Y01PgT2vPBp8_ypi1hJxg2nmDPRtEi2JIGpeE8QBrRkBe8hbcovRVBTQdvJMPr3DfwnfOrN0troAltHBQSbgZ1GhrK6coYdneTGj1sX71bxppv9QT6UrQTbIoZtWOSPdj_wpzYisaqf4iwbeC0WaHRjpQZRQPmnkIufyYInBnSv8Z-Ppq_jt0KnbdAIL88iw-KF-939ShuRc9-0-fB2MRUExPD-1JutiYsbYnPFQeU4Ssu6xiPB6UV9HUMBde4uGNCeeclJCefRMyOADHD5Td_n1MPmAOoNb7IDRAjXcjWud0bJVWDwdLG7YDYNGMHkgE_cP_jr0JA.jpg" width="400"><br>
+
+بر اساس گزارش سازمان حقوق بشری «هرانا» شعبه اول دادگاه انقلاب مشهد برای یکی از معترضان بازداشت‌شده در اعتراضات دی‌ماه۱۴۰۴ به نام «بهروز غلامی» حکم اعدام صادر کرده است.
+این حکم در شعبه اول دادگاه انقلاب مشهد به ریاست قاضی «غلامرضا اکبری مقدم» و مستشاری «حسین یزدان‌خواه»، از بابت اتهامات «تخریب اموال عمومی» و مشارکت در قتل یک مامور امنیتی به نام «فرج‌الله شوشتری» صادر شده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79348)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 22:52:46
+
+
+
+چند پیام دریافتی از قشم که چون کم‌تعداد و با فاصله زمانی زیاد بودند شاید به رعد و برق مربوط باشند.
+همین الان قشم موشک شلیک شد ساعت 22:43
+سلام الآن از قشم موشک زدن ۲۲:۳۵
+دومی رو زدن ۲۲:۵۰
+سلام  الان قشم یه صدایی امد متوجه نشدم موشک بود یا جنگنده
+دوباره برای بار دوم صدای موشک اومد 22:51
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79347)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 20:00:16
+
+<img src="https://cdn4.telesco.pe/file/jNmvv9vdX6FDIxhhs1jFVJOQxpf8qAMFxDgH7Tm_xG8kZtyzK2wYZQhT7kgS68ccNhkvphgfDfptqnmON9eoV74CFruwWZc3fAXgnZDKbipnpx02rBlKCFA5rzl1SDxpGA5EuOuqY4iWwcOFbpugFD8pvKhxNUFJ5WoiNA5Ul7Fsc3m9nwY0Cnk5g_SSpgf5xOg9HDkWX9l0JCj3xKWzb6sxIa7sVBcM5rknZF1cpA7lKkSeJT9yAAGA4pB4KKd58A7fcT7eiUf4m9R5lR9xFO8v45zFjprbh2bU2Y6n7wX6TH7YIWkpUB-svOYzMdnSOCF2E7VFhpxUUax8GlRGmA.jpg" width="400"><br>
+
+خبرگزاری «فارس»، وابسته به سپاه پاسداران، روز پنج‌شنبه ۱۲آذر۱۴۰۵ گزارش داد بانک مرکزی جمهوری اسلامی قصد دارد از ساعت ۱۲شنبه ۱۴آذر تا ساعت ۱۲سه‌شنبه ۱۷ آذر، امکان برداشت وجه غیر حضوری از هشت صرافی رمزارز را مسدود کند.
+بر اساس این گزارش صرافی‌های مورد نظر »«آبان‌تتر، اکس‌اونیکس، بیت‌برگ، ارزپلاس، رمزینکس، نیپوتو، افکس و ایران اکسچنج» هستند.
+علت تصمیم بانک مرکزی در گزارش فارس «تخطی صرافی‌ها از ضوابط و الزامات ابلاغی این بانک» اعلام شده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79346)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 18:27:24
+
+<img src="https://cdn4.telesco.pe/file/XnHrsTa9eNnxsKVSp60AUjW4JYGa7GaU8Hqt18NACPcXLBzmkQbojUjyboPXFv9q5NSTKcPcXwi6mTyT04X1BMe2wLLmbTKpIqIxRDDnKUC_whQ4iEjhFIQ7F8KCg1J948TDGWOoJRjfoYndr0D71S56xwar9VFxWBQuoR8qZ7zOWsImq8oCEmn3fWiLynd5Y-2Cnl4ZqIRVIVGeWQPBczm1VPJOVUWc9uJhnXw8sN-1Uhv0GcynT9U2_o-AD9X31_hZfM2QqKTYmfgie5pkTk4Sgk3SFptYRzAA3o5ush2_DLIIwxdmfsn-2iONbsWvaBIvQ3GXb8i4seelxkZ0xQ.jpg" width="400"><br>
+
+شماری از بزرگ‌ترین شرکت‌های فناوری آمریکا در اقدامی کم‌سابقه و در پی نگرانی‌ها از کشف نقاط ضعف سامانه‌های رمزنگاری با استفاده از هوش مصنوعی، خواستار به‌کارگیری فوری استانداردهای پیشرفته‌تر برای حفاظت از اطلاعات دیجیتال شدند.
+شرکت‌های اوپن‌ای‌آی، آنتروپیک، گوگل، مایکروسافت، اپل و کلادفلر شامگاه چهارشنبه ۱۱ آذر در بیانیه‌ای مشترک از سازمان‌ها خواستند هرچه سریع‌تر به استفاده از فناوری موسوم به «رمزنگاری پساکوانتومی» روی آورند.
+این فناوری برای حفاظت از اطلاعات دیجیتال در برابر توانایی احتمالی رایانه‌های کوانتومی پیشرفته در شکستن رمزها طراحی شده است.
+سامانه‌های رمزنگاری کنونی نقش اساسی در امنیت اینترنت، از جمله تراکنش‌های بانکی، پیام‌رسان‌ها، خریدهای آنلاین و حفاظت از اطلاعات شخصی و محرمانه دارند.
+بیانیهٔ مشترک این شرکت‌ها پس از آن منتشر شد که آژانس امنیت ملی آمریکا اعلام کرد یافته‌های جدید شرکت‌های پیشرو در حوزهٔ هوش مصنوعی «تهدیدی قابل‌توجه» برای سامانه‌های رمزنگاری محافظ اطلاعات حساس محسوب می‌شوند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79345)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 16:56:47
+
+<img src="https://cdn1.telesco.pe/file/IiKJrTOKSc1yy9GJPHeFgXtmX11PPK0T37LrARNTyn225Hti0CA7rwgyy9YJBVElDnVUylIKjEOMsnSHQFwAQz-p3lM7GV3lpoCpr4g6Tj14aYM8cttb6FGqYa6pGALmHrO8kXBjWtvgsn7o4exeCZYXhx0KWUza9awjG3ytf4X25NvF6tqgY15DFffbKrjSYh1iUs3GU3X7T753RuON8lLLqlrc_m-hUFTXWLHhQfNgpVLtZgSd7cntUmZzd2lVMZYqPrs3a7c5DCegcDNy2vWdp1qeomGBJq4ftGKCWY8p_I_9Y1t3NKHr-92GecH8-0xdU_w8fqq3WNmSRTjaEQ.jpg" width="400"><br>
+
+پست ترامپ، ترجمه ماشین:
+ادعای روزنامه دروغ‌پرداز واشینگتن‌پست مبنی بر اینکه من به دنبال جایگزین کردن پیت هگست هستم،
+دروغ و کاملاً بی‌اساس است.
+آن‌ها حتی نظر من را هم نپرسیدند!
+قبول دارم که پیت آدم سرسختی [Bad Ass] است، اما در واقع، برای مقام وزیر جنگ، این دقیقاً همان چیزی است که می‌خواهم.
+پیت باهوش است (دانشجوی ممتازی در پرینستون و هاروارد بوده!)، سرسخت است و واقعاً عاشق آمریکاست.
+ما جنگ در ونزوئلا را در یک روز بردیم و داریم حسابی دخل ایران را می‌آوریم، با بهترین محاصره دریایی در تاریخ و حتی بدون استفاده از نیروی نظامی گسترده ــ می‌توانیم خیلی سریع به آن پایان دهیم.
+من از عملکرد پیت هگست بسیار راضی هستم!
+رئیس‌جمهور دونالد جی. ترامپ
+realDonaldTrump
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79344)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 16:10:44
+
+<img src="https://cdn4.telesco.pe/file/YALditRzJRTdVAbbLJHLSkuGTrJmo6N1lENw0eHGqPG2dapHU7WZsvFPeSOchRLGPPRmi6Xf-uAfCPlgGrlSe6re31ws3_U5YNof7XvTQ6B8WVoL2GvmlybXyy770D877jHAot-70VDfsR9Oy5As0Lnri-HHYhsc7PFNwAIMlTGJHT6zpldP1TptVnrSjLzO2AM2z9x1A8HGeraCqFbX6jglFVsRVMEPRMsRcBqz9Rr26cRLfqHhfeMPGI0rnRAorJ9rHDg7rMTOslQOq4d8nSvYTZjaigBwXde4H9fNe2_CoBUGJBnrIcER4xO7Fz9AMp8OEzLBpKohb8YG-vv49g.jpg" width="400"><br>
+
+«محمد یسر برنیه»، وزیر دارایی سوریه، در مجلس خلق این کشور اعلام کرد که دولت دمشق بدهی‌های به‌جامانده از دوران بشار اسد به ایران و روسیه را به رسمیت نمی‌شناسد و بابت آن‌ها پولی پرداخت نخواهد کرد. او این تعهدات را «بدهی‌های نامشروع» خواند و در میان تشویق نمایندگان گفت که حتی یک دلار یا یک لیره سوریه به تهران و مسکو نخواهد پرداخت.
+وزیر دارایی سوریه گفت اگر ایران و روسیه مطالبات خود را مطرح کنند، دمشق نیز می‌تواند در مقابل از آن‌ها مطالبه مالی کند. او برای توضیح موضع دولت گفت اگر طرف مقابل ۱۰ میلیارد دلار بخواهد، سوریه می‌تواند ۱۰۰ میلیارد دلار مطالبه کند. به گفته او، پیگیری این پرونده بر عهده وزارت خارجه سوریه است. وزیر دارایی رقم مطالبات ایران و روسیه را اعلام نکرد و تنها گفت که این مبالغ «بسیار سنگین» هستند.
+@
+VahidHeadline
+واکنش عباس عراقچی، ترجمه ماشین:
+از برنیه، وزیر دارایی، بابت اذعان به بدهی‌های سوریه به ایران، از جمله بدهی بابت نفتی که برای روشن نگه داشتن چراغ‌های مردم سوریه تأمین شد، سپاسگزارم.
+استناد به مفاهیمی که هیچ مبنای حقوقی ندارند، سوریه را از پرداخت بدهی‌هایش معاف نمی‌کند. این بدهی‌ها تا زمان پرداخت به قوت خود باقی می‌مانند، چه سوریه به تعهداتش پایبند باشد و چه نباشد.
+araghchi
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79343)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 16:09:53
+
+<img src="https://cdn4.telesco.pe/file/pnXhPK_FNMDWuptObz74erTgMpFiaEg-e0Ywh86-D2ylRfLI0qWMWBTUZu-NlbI_ryrChxIYTKrOsD8-vlQTx9X3P8rrdmk-4QqIF9UGJXwrIlhdLS20tp-uesM_m0drZl9zXI17lvZlVKfijD7zoIsfbP-yoyfAH5D8tQ_-QakGQao---ExkDCYKfgh0Q9CTNARZl6aicXjpqn7XQXBueg6IYkjIekZwT0ITc2ndWWdmxsAsDOYaVszvsgbO-DLMr5O0ESYYc1N9aH8U0cNEFAWD_ZNgt7UfCueFe1whnKpKJilG_F0m166sW0Pjr6hxQ93L0np61o04BQevILD4g.jpg" width="400"><br>
+
+تازه‌ترین گزارش مرکز آمار ایران نشان می‌دهد که نرخ تورم نقطه‌به‌نقطه در آبان‌ماه به ۹۱ درصد رسیده و قیمت خوراکی‌ها و آشامیدنی‌ها در مقایسه با ماه مشابه سال گذشته بیش از دو برابر شده است.
+مرکز آمار ایران همچنین اعلام کرد که نرخ تورم سالانه در ۱۲ ماه منتهی به آبان امسال به ۸۰.۱ درصد رسیده است.
+تورم نقطه‌به‌نقطهٔ ۹۱ درصدی به این معنا است که خانوارهای ایرانی برای خرید مجموعه‌ای یکسان از کالاها و خدمات در آبان امسال، به‌طور متوسط ۹۱ درصد بیشتر از آبان سال گذشته هزینه کرده‌اند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79342)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 16:09:30
+
+<img src="https://cdn4.telesco.pe/file/NpfXXtQvj5kFSh45LZG8O6L1Jbf6rygKOUfUzUphi2Kos32C8TM80H3vSHtFGL5MFtfNw7ZGrO3k__gNpjZemu-NYK1jgKoaMGkdqvZEVAUWvTswdYXFX98zg4Icz9y1Ah1Pb9v0okl8lptEt71h_lu7ttOb_59jY8P-8SRgX07_RnE0GiJfSSsgFi8Ueo8y7kly3Hs980POBg5iTWYDUPbPWtyC1YftdFhh9TIfZCYJxNL49yhIWTmBb-5VjGngDF4TFDMFpvyxkrendb3D7qkUvguXiOel1f6sOZUSTk_3byZCHtJ7Aa_9ZOKgopYxqAMM1YSVzWddV6AS5IXXIQ.jpg" width="400"><br>
+
+برخی مسئولان صنعت نفت و گاز ایران خسارت اولیهٔ واردشده به پالایشگاه‌های پارس جنوبی در جریان جنگ را حدود ۸۰۰ میلیون دلار برآورد کرده‌ و می‌گویند تاکنون تنها حدود یک‌سوم ظرفیت ازدست‌رفتهٔ تولید گاز جبران شده است.
+رضا خیلایی، مدیر نظارت بر تولید نفت و گاز شرکت ملی نفت ایران، در گزارشی که روزنامهٔ شرق روز پنجشنبه ۱۲ آذر منتشر کرد، گفت در جریان جنگ ظرفیت تولید روزانهٔ ۲۳۰ میلیون مترمکعب گاز از دست رفته که تاکنون تنها ۷۵ میلیون مترمکعب آن جبران شده است.
+به‌گفتهٔ این مقام احیای کامل ظرفیت ازدست‌رفته تا خرداد ۱۴۰۶ طول خواهد کشید.
+حمیدرضا مسعودی، سرپرست شرکت نفت و گاز پارس، نیز برآورد اولیهٔ خسارت واردشده به پالایشگاه‌های پارس جنوبی را حدود ۸۰۰ میلیون دلار اعلام کرد و گفت این رقم ممکن است با شناسایی خسارت‌های بیشتر در جریان بازسازی تغییر کند.
+او با اشاره به مشکلات ناشی از محاصرهٔ دریایی آمریکا گفت واردات تجهیزات موردنیاز بازسازی از مسیرهای زمینی نیز به‌دشواری انجام می‌شود و امکان ساخت برخی از این تجهیزات در داخل کشور وجود ندارد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79341)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-03 16:08:41
+
+<img src="https://cdn4.telesco.pe/file/P1nyyn35OBigJmkqRePQXY72ZkgUkjBtBVc5_rQM8tQbckyriGig7MPxZoLmGnDwMWB1LbeyGUkg-AtenplvFzGGswoXFfejQTKBA4UB_MluUxfbV8vzkhQhgO1UZEao5j0nXrmoCqKqTnp68Ev7BIbbq94jjNgKx_757TMpwOiHYzlsrpvnlNtBo-q973lImUHEut0PO7ae2925Y741nPN1BgumoQB952Ns69nymVFTHnh1yxjsQTIHdmbst3nAxXQKNwmZk0IpWvrnXBuZFBaJC_fc5hBxWCYnH739GV7hB9p-dscYnxAPB-jCZ19JcUgQ8Cj0RGFmn_q8NkaITQ.jpg" width="400"><br>
+
+شعبه ۲۶ دادگاه انقلاب تهران «علی سهرابی» و «فرامرز سهرابی»، دو برادر بازداشت‌شده در ارتباط با اعتراضات سراسری دی‌ماه ۱۴۰۴، به اتهام «اقدام علیه امنیت ملی»، در مجموع به ۱۷ سال حبس محکوم کرد. این دو برادر از دی‌ماه ۱۴۰۴ در زندان تهران بزرگ به سر می‌برند.
+بیشتر بخوانید
+.
+​​
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79340)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-02 18:34:13
@@ -80,7 +255,7 @@ SecScottBessent
 
 ###### 🔵 Post time: 2026-12-02 17:29:36
 
-<img src="https://cdn1.telesco.pe/file/RiNjDYBnLxi4hkXp5eKUsZtmatcpzLKZb-yjnuTVrehlgbI0mIiKRkC0JrYKOOiFrAMa3xCL_Ur2kjtNc308aRKv6MH6RXCoy6fqHKFMolKGX4d4L9H8sYHo6C5nfAYzsAroAJi32hJU8Cxe8GIJlLdfGbKOUM9o7Wbx5f7TEHW-Y--_0UU_Ocsa85oi7jghDwzr2nvWlThgNXunR-1gJJRnfQIA1KN5M2Jd1OoaLzmAWiy8mb0TczCcLosY1TRRtbjs2MxLAdqriUqZcKFoxPxi6zlrZLRigd1yU4AWrM8Spp32Y_sQHXLP4QEIZGxtv1yDfH4aJmP879V7PlUoFQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/ZftLZowZ239x7QtiIEzv0Km_oIhpMUMFtmjRkKC5zZgc2Lsj3UZhwPmnLfZYKtSruKlvkqZS5zdUMEYZnrQpyDOq2aqn8PZlWtI5GNLMR6magHaz5B6LpDXsvzmkdqHE5w0aszKLJRpGxc5oGdH5zH4iUZ53hd870KG1g5WKP3Meux8lZ_wBN681JGcHDE47w9-miUnI_FzmdYM9EMNOt8VRK7Gl_uiQNXtp5g1jjtKkQPvaeXFAr_lsERwQ8XWz5SuUJ81Qgptj9sXH9cjTBsXArLiVk8OsHzup6amjWPhlloEggCC4xUBzdyrdGt-OVR3hDdBQD8pStD2K4ahxYg.jpg" width="400"><br>
 
 سخنگوی دانشگاه علوم پزشکی هرمزگان اعلام کرد که یک مورد بستری جدید و یک مورد فوت دیگر بر اثر مسمومیت الکلی در این استان ثبت شده است.به گفته این مقام استانی، تا صبح چهارشنبه ۱۱ آذر، شمار مراجعه‌کنندگان به مراکز درمانی هرمزگان بر اثر مسمومیت الکلی به ۱۶۹ نفر و شمار فوت‌شدگان به ۱۵ نفر رسیده است.
 طی هفته گذشته چندین گزارش از مسمومیت ناشی از مصرف الکل صنعتی یا متانول در ایران منتشر شد و از جمله در نیشابور دستکم ۵ نفر جان خود را در این رابطه از دست داده‌اند.
@@ -97,7 +272,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-02 17:27:48
 
-<img src="https://cdn1.telesco.pe/file/nKf6kBO_8dfSqa-qAw-kx_NyNtIEbOeFfH_zWb2OrNXCdZ_jiiUYUkB0dlwa-mOd1zYJ8xNMCqdjO6fmc741s2XQ1f70Pxpal0q3ZdC9lAkyE8J83ei-CKVubOJAlcVo6mPogMN61bmoCSb0qkzIodz7kJC6CFxvNlo3w3nGw58ZbO82egz4H_t6cy85iKIFkAIya5k9SLY8_s8vIb4deM9IX3kQyuugneS_PcGl-FmeanzY2M2CBr7mWV3m4MDpRMfc2j2TU5JERpkCvdOHpYkgKI5wgH57PF54Tr6BBduv4k7sy-0st6sEnDZwhrNuHz3Lyxdn14VZhXTBJkZ0JQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/G3Y1o4PZ6w3IM9Ejadd-HIXje8Lyqvtapl9d5Tu_-HvX2zf8xuTcBD0rD8AUvC59s134_-oWQkHLxw6Fq0cL1vTh1v6n1C0_BpB-nu-nV1FCt_6Ist2Ni5FPAe9oUtA0ffMmY-RuXpppKNgRigVl6OgKm9ncdsi5-gWE-6SqNmYI3AwYnSQlw4sI2B728lLR-MX6zjIARUKI9YkvxE2i0iSsTM__isyfMmIWt1xYTUobVhv8vRIqfNYGBKeJhCz6Tl9_4vHm15Ja2GwSezv6UvBL_VuifK5P2JHi0R-BKFhsrLHGvgLdrwjcF0D3Arw9LoX-dD2IUu89coz-wTmHGw.jpg" width="400"><br>
 
 مارکو روبیو، وزیر امور خارجه آمریکا، می‌گوید در حال حاضر دلیلی برای اقدام نظامی علیه ایران نمی‌بیند چرا که اقتصاد ایران رو به وخامت است.
 او در عین حال تاکید کرد که آمریکا حق حفاظت از نیروهای خود در منطقه خلیج فارس را برای خود محفوظ می‌دارد.
@@ -123,7 +298,7 @@ Israel_katz
 
 ###### 🔵 Post time: 2026-12-02 17:22:58
 
-<img src="https://cdn1.telesco.pe/file/Q7hOynsycS8X9A4rRWXHD8QeAdAEPrY3me84nq02DHQU_pCZHb6cDnolHJe_awweuX0e51Wr1YCn7fSQjDUyTnIT00p-3Qp3rNPnan1y6GsDiFjg6P0lKMbBy-JVIlMOU1MYh4Le5T3E5DNaOi0ARz7qeEOj-3AQzmp5t7pV2eM2ouUWLAje9qTPT-OM35npAfy5yVTpcVNPZa_SdiesiVRFF5PI0oo62v43nzxjSyMdBPgMtRFs3NTMNuALroS2WxZIkKd3pP3heHlYd5dRuhyogyN9P-JX6HSHKqJTahiueOd0MXGwEdDAAc3mVtLmguSXxe3zhZir1Tu_o5TegQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/Afv3ak5YADgDUj9YosJx-B8ka92pMD5PQQRuyIsmv_FV12bovqViBr2wXWeDqrXHH-CKbjlx5Y4bAz3DnKB6DAlko1n4ThBKsXJJmbOjkTagawH23bo7JUaNidhfMGx9fhbbG-uPnuHiUzRPTtr4qQzGzeVBBOaIf0lQjhjsMuXtmUNT8d0b6OeWPo9bZAsCcO3J0wQ7TbjtvpL4X7om6JLUzG2AeqI0euGX6mxNU0D3ImXjC2482gH7WW25Ozyhqa6QXQXWQDCV_WJtVzbTEH5PMGQ3a04F6tqiDLqZFwgMFs7A5KubS1g7ljoNRJg05JKKk_cvu5VzJnXsOg9o_Q.jpg" width="400"><br>
 
 معاون امور دریایی اداره کل بنادر و دریانوردی گیلان از غرق شدن یک کشتی تجاری ایرانی در لنگرگاه بندرانزلی در بامداد چهارشنبه یازدهم آذر خبر داد.
 علی منتصر کوهساری به خبرگزاری صداوسیما گفته که عملیات جست‌وجو و نجات برای یافتن ۱۱ خدمه و امدادگر مفقودشده در این کشتی ادامه دارد.
@@ -147,7 +322,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-02 17:19:58
 
-<img src="https://cdn4.telesco.pe/file/Wd3A99VKsd0S1qUkstj9Ind99zkPKLDOug9sJQsNZIPVdo1Do3w1Ucxw1p99rmGV2x-RDAQBxaD5V48D4DxGr3SyZn-K4U8VwcNtRnejUYJdHC-k409KyuvCOsF7dIKpKKpp5R9NBxziw1ZBg1zZS0kwRg42woEEoVdZscHo6xvLIwWeGswcAQGI2fKaB4oMemcbATdGw42blgfkLfUbuoR046nxIg073RWbMBW8fImWEehXEhnTbiqrgQZkxnOSxr_9GjNOzhC9ur8BSUWIhZvzW3wLM0iHKb9WQDHDd10U9in44qgjW25IHLyP3EQXOdU4vF87Y3DqTT9nhxKoMg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Ns2bUvs06Zveq8JufTg9ayy2Qh6s2gTdObJgu6DwipCLVzT0kzc5GDNwXycqv7ViXUvDCGgiNx6VPsiPk9eMfh0OPCrMe3CYU_UQwdAwu2pr7-P0yXCBsTkBtm2ognevFOEN2xToI9LNs7X-rCm-9ZRH4b9_7aCZsQq33hwxgt3Q-IkgxbQGbq7_Nlcrp6CzzcKw56xJ7HA54gmcwLTw01msra46oGEH0q0Aeu1ga2HyditSG0QWMTZe9mFU4_eS1W0T8Y2DI0JWOrENtROx0yKVYa2yA7YyAUP5-S-QfSE3GSWBXYbcRCxIGh5cMpyYqoh3ntWYcOlnXivfAd9PZw.jpg" width="400"><br>
 
 هیات‌رییسه مجمع عمومی جامعه مدرسین حوزه علمیه قم، روز چهارشنبه ۱۱ آذر ۱۴۰۵، با انتشار بیانیه‌ای مرجعیت علمی و فقهی «مجتبی خامنه‌ای»، سومین رهبر جمهوری اسلامی را اعلام کرد.
 این بیانیه پس از چند روز انتشار دست‌نوشته‌های شماری از روحانیان در حمایت از مرجعیت او منتشر شده است؛ رهبری که حدود ۹ ماه است در انظار عمومی ظاهر نشده است.
@@ -174,7 +349,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-02 17:18:16
 
-<img src="https://cdn4.telesco.pe/file/vqim3hurjYr8-oJ8bhxaJBK8RbAFPKKFZQB3cNIpszD9_LXU_g1xEB1cUljKweCntLE3sq0ItW813beHt64VIVGEJsjD8NXhmrxBv7SNb20Zl8hHMoNIR2NsIp7Km3eLIB03SF1DTpOSiE7_SajG_7Rqki1HGRqhg0cRQ3kRlTCNI8iiO--UcbzCpQRVbEfgAEbIqaAP-FhECaei-_aPhOTv3r7x5Uu1cS4My2uLHsBukCKzAuLq5Iws_O3P-cbkmbULPzK4UVS28934QdAvTdC1a5gPryVY6C23b6Gozzdn_tUcL2vrbvGyvcyI-hV6i9JGGBa-WMcdnsnGOYAajQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/LiTDgObyvf4k-IQQ56R_P_3iJ1idAqKYRzphC8TZvTYNS-7mirqtxshGyNDcuzzmuBnD5n3mYIQyXEi27MLcXOMWPMVwra_B7WcPCCsC0hdy_dnTr3NxShApzcV2D1zh6B_VpFT8PPyREBXXiYHiBnHi_J96GHJvPummzQ8dpur2yJ1dpKmGkXuyLq9ppKqRgsZpzPhZQExL4O9Ufjs2Kg6Wge7f3_rMDoQBkDW3HaF7mr_556qaQfk8g8kZCUY4qjqxvAQPkiSGIJ4BeUjeRh06w9F-dCAiNAN_h0dym_acL_lhdO34JIgA-lTc1pPojRCQMEAwjeyYUhG17gQThw.jpg" width="400"><br>
 
 سازمان اطلاعات سپاه استان اصفهان روز چهارشنبه ۱۱ آذرماه با انتشار بیانیه‌ای اعلام کرد گروهی از بهائیان را به اتهام «شبکه‌سازی در مهدکودک‌ها و مراکز آموزشی» بازداشت کرده است.
 در این بیانیه به تعداد بازداشتی‌ها، زمان دستگیری و محل نگهداری آن‌ها اشاره‌ای نشده است.
@@ -192,7 +367,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-02 17:16:39
 
-<img src="https://cdn1.telesco.pe/file/lFXnRx2PkFVOxdUeJIIb6pxfBEyfs0pODTJV6F-FhpIdstbcUGOBhSSOWVzSrlCGw6fBEjIbkaDsaM81Rcuv1Gx9O4IbvsuK7lH9ZCD-1Uf_3bPHvS8NzeNXVFhuQMC7y416qjw3Yy5LEksXDzDcRZp9er5A8X8i2V5IKs9NrEOYtEI-H8f-uEVcHeOJVD1dXxSCoNEa3o6HJvGEfnHNz9BcM_9WFnrvmRHXDWGek3klP1k4CI8aEfU5rH3M9HI5St97G4Sm3CiQF8TZ2_rTDzIO2-1MD1akoPtevY2Xz9TQ7vLOuSoJNRgBckw4fybbKT79HG5xo8oCsAeFQyrd8A.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/jxcD0RC-ZwRM5rlvf8cV1j_SyK8TxkYFG8IJrIMhhhwbbeIXtM6SdFWdAG2UzTO0VkgiVxYvkUwd3BgX2_0jg8YL5QuS_zG3_hBwlZFGH8U-d1sWvFYByR7O31xUQzW0pfC1fhvpopIccuxB3vt0END5Sh7vMc4TDfc6kcoi_4bmK9r--5AwN3fulFAufpX6v0j0BSfTLomsfcxprOGb_Belpb2sjEWMFIutJ9UqiP6Gq3uu4UJmfW1rlh51RMoDy86OZ-u8f0QHX6xwbOOHtDXbjvnE5pjTnl2swttxyOqBfeA7pgPb44CkKZ1USuDW_ZIbPqBPtg9qkpAnNhA7xw.jpg" width="400"><br>
 
 حکم اعدام مهنام نواب صفوی، ۲۲ ساله، خواننده رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه، در دیوان عالی کشور تایید شده است.
 نواب صفوی پیش‌تر از سوی شعبه پنجم دادگاه انقلاب اصفهان به ریاست قاضی همتی‌نژاد، با اتهام «محاربه از طریق مشارکت در تخریب اموال عمومی، تبلیغ علیه نظام و اجتماع و تبانی» به اعدام محکوم شده بود.
@@ -279,110 +454,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79329)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-01 18:28:57
-
-<img src="https://cdn1.telesco.pe/file/UlcK0Hg97wc2N-ec5F9c_GRhys96nB4kkyl_OL06hLPBeKiIEcrrflfkt9_GR3Qyo9NsHCV3zovqwhiZoqV5orxw9JlNayjUNvpAWSV2ro7s1G3vBlA5utys_PZkS89sHk5xrZmWhJza2Vg9e_lyL6toF6g062RI4teD6RcCg4-w9Q28nhhNAfbtzNk-nJytDg9pI5wvGFoPL9CfOOh0VNY7vSqmMy8kMuNy1OHcoR-qzBI8WxDuSJjJxlVStD0OLLSrIR6wQAQhueslks_kFk-ZHz7NNbw4wU2SosRztRCB0AJxQLc_FRtUMwDRzIBxpCWmYC_pHx8NTXkROI2Ryw.jpg" width="400"><br>
-
-دونالد ترامپ، رئیس‌جمهوری آمریکا، روز سه‌شنبه ۱۰ آذر در گفتگویی کوتاه با وب‌سایت خبری «آکسیوس» اعلام کرد که گفتگوی تلفنی «بسیار خوبی» با گادی آیزنکوت، رهبر حزب «یاشار» و رقیب اصلی بنیامین نتانیاهو، داشته است؛ فردی که ممکن است به‌زودی جایگزین نتانیاهو در مقام نخست‌وزیری اسرائیل شود.
-ترامپ با اشاره به اینکه این تماس به درخواست آیزنکوت انجام شده، گفت: «او تماس گرفت. گفتگوی بسیار محترمانه‌ای بود. به نظر می‌رسد مرد خوبی است و گفتگوی بسیار خوبی داشتیم.» رئیس‌جمهوری آمریکا به دلیل نامشخص بودن وضعیت سیاسی در اسرائیل، از ارائه جزئیات بیشتر درباره محتوای این تماس خودداری کرد.
-این نخستین گفتگوی تلفنی میان ترامپ و آیزنکوت در شرایطی انجام شد که مذاکرات برای تشکیل دولت جدید در اسرائیل وارد مرحله حساسی شده و این تماس نشان می‌دهد تیم امنیت ملی ترامپ احتمال نخست‌وزیری آیزنکوت را در روزهای آینده جدی می‌داند.
-به گفته یک منبع اسرائیلی، این تماس روز دوشنبه حدود ساعت ۱۳ به وقت شرق آمریکا انجام شد، حدود ۱۰ دقیقه به طول انجامید و جرد کوشنر، مشاور و داماد ترامپ، در هماهنگی آن نقش داشت. یک منبع آگاه نیز تأیید کرد که ترامپ پیش از این تماس، با بنیامین نتانیاهو تلفنی گفتگو کرده بود.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79328)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-01 17:43:14
-
-
-
-به مناسبت روز مادر در ایران، شماری از مادران دادخواه با انتشار ویدیوهایی یاد فرزندانشان را گرامی داشتند و بر ادامهٔ دادخواهی تأکید کردند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79322)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-01 01:29:43
-
-<img src="https://cdn1.telesco.pe/file/gadaC_kxzd9koxGA8w550Da0fC5tr3P_YQHqAEKaTn7ez5BbEv3TiX2yyhMsMDdPvsLyo5Ywj2_I2Mi0_gspihxRDXQtjwXjQBBXJYcF-GQS8oHimV678nZLjN5kBc_vpzfD6nMfKNoqSMgO8_2eOCqqPdDof3d79kf0c2LphJLnpEsChVMZn2Bn3yvlHMCqgj7U3T7E4nD7zuLcnvGr3g4Hsjz_WQ3u9k5ev0qQr5nTHOg7SGskeivc0DLPF9m5qFj10CAPbgZfY_frC5DegH4VdOhG3-1fdMl8XqKUI7DbUM4bb7CeN66kYcZRybvWMgCemm6TDiSTkidrxzjHbQ.jpg" width="400"><br>
-
-پست‌های اسکات بسنت، وزیر خزانه‌داری آمریکا
-ترجمه ماشین:
-هر دلار سه میلیون ریال. تبریک به سپاه پاسداران و سیاستمدارانی که تصمیماتشان ارزش ریال را به پایین‌ترین سطح تاریخ رساند.
-چه دستاوردی!
-SecScottBessent
-بانک سپه، یک بانک دولتی ایران که به نیروهای مسلح رژیم خدمات ارائه می‌دهد، در پی تحریم‌های سازمان ملل متحد و بریتانیا، در بریتانیا سقوط کرده است.
-از همتایان بریتانیایی خود تشکر می‌کنم که تحریم‌ها را با دقت و سنجیدگی بسیار و رعایت دقیق موازین حقوقی اجرا کردند تا از ماندگاری این اقدامات اطمینان حاصل شود.
-ما و شرکایمان به اعمال فشار حداکثری بر این رژیم شرور ادامه خواهیم داد.
-طی دو هفته آینده، شاهد تعطیلی‌ها و توقیف‌های بسیار بیشتری خواهیم بود.
-SecScottBessent
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79321)
-
----
-
-
-
-###### 🔵 Post time: 2026-11-30 21:33:23
-
-<img src="https://cdn1.telesco.pe/file/TTuM08lYHi4HujVRSLRrn1SVkPFTmAwq74lVPiJK3NymSow-DMZ3G4jDitd7_D3EBNrySVumBC1nqNvygunxtsiavwTRG9GhlTiprIbzK73JkuP4lQeQ0LN_hJkaPQKuohJj1WvPenOV8b6sYBsAtH7hEZwBocp79dpbwK-MiUWJYOnVzTw8nhJEJzn3-azuwQAVsqOynVYGGbDvUUy5XHGeixA0UQcrclAfJq_Mv_i-MZq3ab8_ZOkFNC2BTUii7zksTDc2yozcsWH24IvLxZ3lmcmlt5T7wgSPXnm0kaTEZz10tWBSYMzIfjuhSlP0gNaTEEaBB9WbFPDsosf_ZQ.jpg" width="400"><br>
-
-پیام‌های دریافتی ساعت ۲۰:۴۶
-▪️
-چابهار صدای انفجار
-▪️
-الان چابهار صدای بمب
-▪️
-چابهار صدای انفجار اومد. سمت کلانتری گلشهر. معلوم نیست کی زد چی زد
-خبرگزاری فارس:
-دقایقی پیش ساکنان چابهار در استان سیستان‌وبلوچستان صدای انفجار شنیدند. هنوز منشا و ماهیت این صداها مشخص نیست‌.
-از سوی دیگر در جاسک استان هرمزگان نیز صدای انفجار شنیده شده است.گمانه‌زنی‌ها از شلیک اخطار به سمت کشتی‌های متخلف حکایت دارد.
-🔄
-ایرنا:
-معاون استاندار سیستان و بلوچستان اظهار کرد: صدای شنیده شده ناشی از انفجار در مناطق مسکونی گلشهر چابهار بود که موجب نگرانی شهروندان و وارد آمدن خسارت جزئی به سبب شکسته شدن شیشه‌های منازل اطراف گردید.
-علی خلیل‌آبادی با اشاره به احتمال اهداف شوم عوامل این اقدام افزود: گروهک‌های ضد مردمی به تبعیت از سران استکباری خود با هدف ایجاد وحشت میان شهروندان و ضربه زدن به آرامش عمومی دست به چنین اقدامات کوری می‌زنند غافل از اینکه امنیت پایدار منطقه با این تحرکات مذبوحانه خدشه‌دار نخواهد شد. حال وش:
-شامگاه امروز دوشنبه ۹ آذرماه ۱۴۰۵، در پی انتشار خبر وقوع انفجار و آتش‌سوزی در محدوده گلشهر شهرستان چابهار، اطلاعات جدید دریافتی حاکی از آن است که این انفجار ناشی از یک تله انفجاری بوده و در مجاورت کلانتری ۱۲ گلشهر شهرستان چابهار رخ داده است.
-به گفته منابع محلی، در این انفجار سه خودرو نظامی، شامل یک خودروی زرهی ضدگلوله و دو خودروی دیگر از نوع هایلوکس و سمند، در مجاورت کلانتری ۱۲ هدف قرار گرفته‌اند و انفجار موجب وارد آمدن خسارات به خودروها شده است.
-بر اساس اطلاعات دریافتی، تاکنون جزئیات دقیقی درباره وضعیت سرنشینان این خودروها و احتمال کشته یا مجروح شدن افراد در این حادثه در دسترس نیست.
-خبرگزاری فارس:
-دقایقی پیش ساکنان چابهار در استان سیستان‌وبلوچستان صدای انفجار شنیدند. هنوز منشا و ماهیت این صداها مشخص نیست‌.
-از سوی دیگر در جاسک استان هرمزگان نیز صدای انفجار شنیده شده است.گمانه‌زنی‌ها از شلیک اخطار به سمت کشتی‌های متخلف حکایت دارد.
-آپدیت:
-ایرنا: معاون استاندار سیستان و بلوچستان اظهار کرد: صدای شنیده شده ناشی از انفجار در مناطق مسکونی گلشهر چابهار بود که موجب نگرانی شهروندان و وارد آمدن خسارت جزئی به سبب شکسته شدن شیشه‌های منازل اطراف گردید.
-علی خلیل‌آبادی با اشاره به احتمال اهداف شوم عوامل این اقدام افزود: گروهک‌های ضد مردمی به تبعیت از سران استکباری خود با هدف ایجاد وحشت میان شهروندان و ضربه زدن به آرامش عمومی دست به چنین اقدامات کوری می‌زنند غافل از اینکه امنیت پایدار منطقه با این تحرکات مذبوحانه خدشه‌دار نخواهد شد.
-@VahidOnline
-آپدیت:
-حال وش: اطلاعات جدید دریافتی حاکی از آن است که این انفجار ناشی از یک تله انفجاری بوده و در مجاورت کلانتری ۱۲ گلشهر شهرستان چابهار رخ داده است.
-به گفته منابع محلی، در این انفجار سه خودرو نظامی، شامل یک خودروی زرهی ضدگلوله و دو خودروی دیگر از نوع هایلوکس و سمند، در مجاورت کلانتری ۱۲ هدف قرار گرفته‌اند و انفجار موجب وارد آمدن خسارات به خودروها شده است.
-آپدیت:
-رسانه‌های ایران شامگاه دوشنبه ۹ آذر خبر دادند که تله‌ای انفجاری در محدوده‌ای از شهر چابهار منفجر شد که به بخشی از اموال و املاک شهروندان خسارت وارد کرد.
-فرمانده انتظامی شهرستان چابهار با تأیید این خبر، حادثه را به گروه «جیش‌العدل» نسبت داد.
-به گفته او، در این حادثه به هیچ‌یک از شهروندان آسیبی وارد نشد.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79320)
 
 ---
 
