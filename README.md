@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-06 01:08:33 </h5>
+<h5> 🟢 Updated at: 2026-12-06 06:23:22 </h5>
 </div>
 
 
@@ -174,7 +174,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-05 02:39:10
 
-<img src="https://cdn1.telesco.pe/file/cqZmAjKD-2GEwbNT_cXMXtx4Wg2kLuF3lCWXXn7QRTmACqZRmiIFm0UBGe6CMbOkzdiyANLE4xJL6kIimclOk98K6DWwa-VjLvNCq_ZCP0vftbJ3xNisD3iOlQRZXPlTx2aNunllG2_g5IbYbcKZZKoQgpPlzqxViUS8ScIVb930o6yeRiL71yYnGoNVeGWUd6uYonmmdpv8Unx-WUe77oFv5CZ54BHttcg4Df6_BZc3qTFqAWsWKWfp61xpbEmTek1JkDEfQdSokk3JZcjJ6y7gIITMoarS64-0MA1Kr1J9CCE0yKIZkRjim2suG1VsCXyRvp5EvophanCAuAzxew.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/akNzD1K5pkIRp-sVU2XfXqFvchxhvuJYCc-NZIuGqYotnbi9PB4rnpC8HRQqM2MJarLPepyB4keyHof_KJOeG6YafuWuxgi0iphaT54Aslh-A7E1oYdf38rJbXQBhSFar16xPwIWQzcgiCvLvZrkp9m8apEEUoZMPX8ky4B_dxdgAxI8bVo5PrvAkrQm04dbKl2eJ_kSXvx7YrpoQkyO2CHRZs8XlMiQWGe6_OUrGe4N9mi9bMptJBeX0QG4TTfguQ2wZMORVNZgsCX5iTWl1njKYGcjlpaiDE-HEXHn4fZgGa8WQm8GQfhjE23B7QMORhrYH_gCOuM7SL41vS1CmA.jpg" width="400"><br>
 
 ☄️
 وال‌استریت ژورنال: یک جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز سقوط کرد
