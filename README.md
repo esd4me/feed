@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-07 05:07:41 </h5>
+<h5> 🟢 Updated at: 2026-12-07 14:16:24 </h5>
 </div>
 
 
@@ -187,7 +187,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-06 07:50:55
 
-<img src="https://cdn1.telesco.pe/file/D_JKu_CJRsWbiafD30NMsF0L1vI_nFm9hMioTqg1j950Z5zjoSwty2H8HQmetOpDAigsSyQBGVt48WSndW9lXjpigmUHr82Yt-r8hOKfCijspATa0M2oEtzeU814A_oTbbbr82pxcHYn2LNTe_nIgCozQQ8X0IxCpTPGqN3EEbV056t2iG4B1ObwGoVKDDKS8DQ-YlhArBNRSxSsu5zumAcR3hwNfxHbaje55w7nLykd2lHWUU5MqIDRrN7G_cqvQwEL6srx580FOppi_Hy8bQ0GYzcaR9-SzBeUvfbyh_Bnfe5a53vS7mdo3dJxXM6zjtgftoW7UyIi-SgezVneEw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/DFv5NAGp1f6xXKiAKxKIDVfqXSXh5-V-8AhuVG9kRuY0JOge3-YXsS0ZkC_Jzekh3SVtD4jN_IxgtYsqgS3WDW6142fGmVMzZSxzwuzUcKGOOnM2gIJ5yfXunRa72itHAiUDvNm5GsWE0swPMlEHhl4W-yjVa1H80vz7drjA0mYzHIIe5WJ_TE6Y0ZRBHOU51LdzzKOQFOr7wC2D65nI2vIgvydEtCfxLARomG4WiEA_mc7EuVCoGnVwJXCC17VVEhlBF7sqmKOCxD_tvJhuZ811MuIx8szVMSwLm4uuHNgjyW8oC-bpz8yNHwaTXybHzvXEqwsg205bewg1770YFQ.jpg" width="400"><br>
 
 جان رتکلیف، رئیس سازمان اطلاعات مرکزی آمریکا (سیا)، در حاشیه «مجمع دفاع ملی ریگان» تأکید کرد که دونالد ترامپ دیگر نیازی به توافق با ایران ندارد و افزود در سپاه پاسداران فرماندهانی وجود دارند که می‌توان با آن‌ها وارد معامله شد.
 او با اشاره به پیامدهای محاصره اقتصادی و نفتی علیه ایران گفت: «ایران به مدت ۴۷ سال دو کالای صادراتی اصلی داشته است؛ نفت و تروریسم صادر می‌کند. از پایان این ماه، آن‌ها تنها به یک صادرات محدود خواهند شد که آن هم صادرات تروریسم است.»
