@@ -3,8 +3,27 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-08 03:42:10 </h5>
+<h5> 🟢 Updated at: 2026-12-08 15:00:09 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-08 05:58:31
+
+<img src="https://cdn4.telesco.pe/file/H0QfrIIm6MVx_hkWFl1fNvUaap-N7jCWq36uULScpkGQCJ9RA-fbKE92MJhqZI6qkc8_GG7sER_Sw68MuFrLUW-ncsmXoWeshYEspoYDPWHWevT4gyAwMPfwjoHnDEOo-L_iSt73CsoL_oZyOorwOIlJPf2zjAgABrUjIorLW9De36ZIp_iHbmffk7mw5kY2n29orAlqIDu2rsleJsjvwFpbLq6fLLR8z6ZoK4JOxV3QJatEK6J7IS0AocjLT7Oa3ReqqA68MwzM1xMGG_bJ-I7TWWfkSs8ZKMDxcE_c3ibe_Sm-FRkQ0fKRYK39HpGPP5MfZ_yd7Ux0rjpV6GMAAA.jpg" width="400"><br>
+
+دونالد ترامپ، رئیس‌جمهوری ایالات متحده آمریکا، دوشنبه‌شب ۱۶ آذرماه در حاشیهٔ چهل‌ونهمین دورهٔ مراسم سالانهٔ مرکز کندی، در پاسخ به پرسش خبرنگاران دربارهٔ احتمال قطع کمک‌های مالی به اوکراین در صورت تعطیلی دولت فدرال، گفت که در چنین شرایطی پولی برای کمک به اوکراین یا دیگر کشورها وجود نخواهد داشت، اما تعطیلی دولت تأثیر کمتری بر موضوع ایران خواهد داشت، زیرا بودجهٔ مربوط به ایران تا حد زیادی تأمین شده است.
+ترامپ با اشاره به وضعیت اقتصادی و نظامی ایران گفت: «ایران به آخر خط رسیده است. وضعیت کشورشان بسیار بد است، پولی ندارند، نیروی دریایی‌شان از بین رفته، ارتششان از بین رفته، نیروهای نظامی‌شان از بین رفته‌اند، هیچ‌کس حقوق نمی‌گیرد و نرخ تورم آن‌ها ۳۰۱ درصد است.»
+رئیس‌جمهوری آمریکا در ادامه افزود: «دیگر چندان به ایران فکر نمی‌کنم، جز اینکه دیگر نیازی به توافق با ایران نداریم. آن‌ها نفتی ندارند.»
+ترامپ همچنین گفت که تعطیلی دولت آمریکا بر ژاپن، کره جنوبی و تمامی مناطقی که ایالات متحده در آن‌ها حضور دارد، تأثیر خواهد گذاشت.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79394)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-08 02:07:31
@@ -13,6 +32,7 @@
 
 اکسیوس:
 وزیر نتانیاهو در بحبوحه کشمکش بر سر تشکیل دولت، به‌دروغ مدعی حمله قریب‌الوقوع به ایران شد
+‌
 ترجمه ماشین:
 یسرائیل کاتس، وزیر دفاع دولت بنیامین نتانیاهو، نخست‌وزیر اسرائیل، روز دوشنبه در بیانیه‌ای تکان‌دهنده، گادی آیزنکوت، رهبر اپوزیسیون را که در آستانه به‌دست گرفتن قدرت است، به تلاش برای اخلال در حمله مشترک اسرائیل و آمریکا به ایران که قرار بود این هفته انجام شود، متهم کرد.
 مقام‌های آمریکایی وجود چنین برنامه‌ای را رد می‌کنند.
@@ -81,6 +101,8 @@ axios
 عراقچی در بخش دیگری از این مصاحبه از آمادگی تهران برای تعامل با آژانس بین‌المللی انرژی اتمی در آینده سخن گفت و بر ضرورت ایجاد ساختار امنیتی جدید در منطقه تاکید کرد. به گفته او، کشورهای حوزه خلیج فارس باید با مشارکت ایران، پادشاهی‌های عربی و عراق، یک معماری امنیتی منطقه‌ای جدید ایجاد کنند.
 @
 VahidHeadline
+عراقچی: شرط اصلی ما تضمین عدم تکرار جنگ است، آماده گفتگو با تیم جی‌دی ونس هستیم
+بعضی از اظهارات عراقچی در گفتگو با تاکر کارلسون
 📹
 @
 AiSegaro
@@ -351,7 +373,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-06 07:50:55
 
-<img src="https://cdn1.telesco.pe/file/DFv5NAGp1f6xXKiAKxKIDVfqXSXh5-V-8AhuVG9kRuY0JOge3-YXsS0ZkC_Jzekh3SVtD4jN_IxgtYsqgS3WDW6142fGmVMzZSxzwuzUcKGOOnM2gIJ5yfXunRa72itHAiUDvNm5GsWE0swPMlEHhl4W-yjVa1H80vz7drjA0mYzHIIe5WJ_TE6Y0ZRBHOU51LdzzKOQFOr7wC2D65nI2vIgvydEtCfxLARomG4WiEA_mc7EuVCoGnVwJXCC17VVEhlBF7sqmKOCxD_tvJhuZ811MuIx8szVMSwLm4uuHNgjyW8oC-bpz8yNHwaTXybHzvXEqwsg205bewg1770YFQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/bnvGQjjsvplVMroDuZVCjozW3Hz2SVmyCuU2hpmJCVqGskMQxxaFV3tQ6vJ_E71Ex9c3UuiFwWgaQUvFHJ9Qy6EcYGfeAoo1NpFxKeQSH4Ge-mgw92DNEeVbuL7NEN_h5Ls1BGrgYiS0q1aJUIwEHnNesQsLw21JTjeUaSsotDGtdA1XM0xTN2KKfFYhGDDbN0784pBNF-i89HuyipUNgxEEw8vqYx9TVDFc2LjAJz1J3P2c_Qj3fi-l4pd2hYJX2Du4x7ggkHYi9kvPDDdGI0WTKzBApUOhGYqVB5O0XMRgfNBuGt8RPo0jRWuZJKlbTaQEkt76p-LR--CQ-6ZT2A.jpg" width="400"><br>
 
 جان رتکلیف، رئیس سازمان اطلاعات مرکزی آمریکا (سیا)، در حاشیه «مجمع دفاع ملی ریگان» تأکید کرد که دونالد ترامپ دیگر نیازی به توافق با ایران ندارد و افزود در سپاه پاسداران فرماندهانی وجود دارند که می‌توان با آن‌ها وارد معامله شد.
 او با اشاره به پیامدهای محاصره اقتصادی و نفتی علیه ایران گفت: «ایران به مدت ۴۷ سال دو کالای صادراتی اصلی داشته است؛ نفت و تروریسم صادر می‌کند. از پایان این ماه، آن‌ها تنها به یک صادرات محدود خواهند شد که آن هم صادرات تروریسم است.»
