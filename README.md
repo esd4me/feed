@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-09 02:20:24 </h5>
+<h5> 🟢 Updated at: 2026-12-09 10:52:09 </h5>
 </div>
 
 
@@ -159,7 +159,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-08 05:58:31
 
-<img src="https://cdn4.telesco.pe/file/H0QfrIIm6MVx_hkWFl1fNvUaap-N7jCWq36uULScpkGQCJ9RA-fbKE92MJhqZI6qkc8_GG7sER_Sw68MuFrLUW-ncsmXoWeshYEspoYDPWHWevT4gyAwMPfwjoHnDEOo-L_iSt73CsoL_oZyOorwOIlJPf2zjAgABrUjIorLW9De36ZIp_iHbmffk7mw5kY2n29orAlqIDu2rsleJsjvwFpbLq6fLLR8z6ZoK4JOxV3QJatEK6J7IS0AocjLT7Oa3ReqqA68MwzM1xMGG_bJ-I7TWWfkSs8ZKMDxcE_c3ibe_Sm-FRkQ0fKRYK39HpGPP5MfZ_yd7Ux0rjpV6GMAAA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Kaa2t_8wCS8JCww0HqBJicUoEYEH2gAgniY-pn6cf3iMQ-hnCt9mhpJncYgJCr7AHt6JFgeApp4_2QgRyDcGlXwi8Kmr2UW9BoUtN6JrR6i9dYdvXrBWrW7GIxkZo6UIVc89Ao52RnrYPLBtdYFndEi12HOdwanimsqrpSMVUms2tk3UAMUSbowXLXYoEYLjCD7KuaCgrtJTkhrMlXY9yGwJdhUcPnJoRwTXWo0QCn49Np75WTeN1EbPjWlMAumAk29bdLamhVzsA7Swpgg_BzqbcGuHlBw7DvYOPW1ZtstTVuwx0Ov8DGlRvHA7_qiUUagUTuzwpdGUAAmtvRIdcw.jpg" width="400"><br>
 
 دونالد ترامپ، رئیس‌جمهوری ایالات متحده آمریکا، دوشنبه‌شب ۱۶ آذرماه در حاشیهٔ چهل‌ونهمین دورهٔ مراسم سالانهٔ مرکز کندی، در پاسخ به پرسش خبرنگاران دربارهٔ احتمال قطع کمک‌های مالی به اوکراین در صورت تعطیلی دولت فدرال، گفت که در چنین شرایطی پولی برای کمک به اوکراین یا دیگر کشورها وجود نخواهد داشت، اما تعطیلی دولت تأثیر کمتری بر موضوع ایران خواهد داشت، زیرا بودجهٔ مربوط به ایران تا حد زیادی تأمین شده است.
 ترامپ با اشاره به وضعیت اقتصادی و نظامی ایران گفت: «ایران به آخر خط رسیده است. وضعیت کشورشان بسیار بد است، پولی ندارند، نیروی دریایی‌شان از بین رفته، ارتششان از بین رفته، نیروهای نظامی‌شان از بین رفته‌اند، هیچ‌کس حقوق نمی‌گیرد و نرخ تورم آن‌ها ۳۰۱ درصد است.»
