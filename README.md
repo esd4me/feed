@@ -3,8 +3,26 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-10 02:27:03 </h5>
+<h5> 🟢 Updated at: 2026-12-10 14:34:01 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-10 02:32:58
+
+<img src="https://cdn4.telesco.pe/file/ry38YgXf1GrF5KOb5rGq-r0h-vENvpulEANH9p0lhO0YmXG6aNbpCBg5P7mAOrwraO6evZzjCKBT8NtRbw9ME81b92Lis7kzyvm-2DSvRHJAthWOmpMuHyjB5Vp_m51rR_P7jcOqIGLbrDtwT4vCkHioW66nP9oJRRMAb4BvH0x7iAJu1pKnONz1G5jUSqn5KNikZCgzQ9uyCHhgia973s5dmIK6KYG2cIrdadLApLNCaaQ-IERlQ8BGFjCgw03aLlTpNpqPicW_B6ci_NVTrFThDQZD-RKR7FvDMdwEHdQthoPNIfo33mAHEl-tKwFhtnzh4JC6Nnug-5MHdSvVIg.jpg" width="400"><br>
+
+دونالد ترامپ، رئیس‌جمهوری ایالات متحده آمریکا، روز چهارشنبه ۱۸ آذرماه در مراسم جشن حنوکا در کاخ سفید، با اشاره به حملات آمریکا به تأسیسات ایران، از احتمال اقدام علیه هدفی دیگر به نام «کوه کلنگ» سخن گفت.
+ترامپ گفت: «تسلیحات آن‌ها را از بین بردیم و تأسیساتی را هدف قرار دادیم که هیچ‌کس تصور نمی‌کرد قابل دسترسی باشند. آن‌ها دیگر از بین رفته‌اند. شاید یک مورد دیگر هم باقی مانده باشد؛ کوه کلنگ.»
+رئیس‌جمهوری آمریکا در ادامه تأکید کرد: «اکنون به‌عنوان رئیس‌جمهوری به شما تضمین می‌دهم که ایران سلاح هسته‌ای نخواهد داشت. به شما اطمینان می‌دهم.»
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79414)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-10 01:01:45
@@ -137,7 +155,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-09 17:57:26
 
-<img src="https://cdn4.telesco.pe/file/WDaLgSb-YWzCDEqNf1UrIJvBW5HfVUEQN35Qmohv196UWoklInY2rWFV3KMq8ix-eTu3mvJvLsGbUxNEflOpc_WHIfHyJwnRM_XxoP_LfjsRm6uxnJUBfgwNrirTK0LvVLVONOjIY1pAUOyalmh5FZ_K6eEHs1ug858KUoip98dc82mIVTuDQ6KSs65vz5gf2vbx-8Eb8Ijm3VyqwtTL2oV1kplnvQEsaUEncioUH-JMdc9-Vc1BAu2wxRsaFVrzNBoxfN_M0_6dGb07pDDB9U5Fye0vGsILU5CYzcW0433Glrg_uwb5fIZFTA5GPG8ItYRpr1tuTbIeNOYNYZDCEA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/WONknrUa2qy_QFynumJTsesyplHLytSdpSA3PhsXkbrK8DI8iGlasTUouFBTwL9BJcQp4se63clr_J9Zx44HrGpvygMXsBhANuo6mmyr8yAEEFP7yNOgTF5DXTuTuYtJIHxX7m6N2evVOQ92AOENbYlBhyDG2tzjzMRbjfAphSI9SOnQlY5qptQGNp42VaySE1kjha6rXgs5cdG9z6tgd-V53Rn1oBoFr3CIsS6_s3wBJWfZoIm46uI8lTevdz-05dF6Y4ZwFIQF2Jf493c7NP3cU3X_OwQ60DkxaItYnRSehVTCGiiH1R9ASaKMml2qcort9KneEHVW0wps6DyJ4Q.jpg" width="400"><br>
 
 اسماعیل دولت‌آبادی‌نژاد و فردی با نام خانوادگی رمضانی‌پور، از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴، توسط شعبه اول دادگاه انقلاب مشهد به اعدام محکوم شدند. این دو شهروند هم‌اکنون در زندان وکیل‌آباد مشهد محبوس هستند.
 به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، این حکم به ریاست قاضی غلامرضا اکبری و بابت اتهاماتی از جمله «اقدام علیه امنیت کشور» و «تخریب اموال عمومی» صادر شده است.
@@ -250,7 +268,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-08 16:56:10
 
-<img src="https://cdn1.telesco.pe/file/bZOznglRsZgmxCVrtbw2c-4aWQoXjROTCxd5BJIUWCXMojy0Hk5ZTUIDrzrQ2dP8Wp1smWP72LJYbw4pode0EXbLWKZRJqhrqkGjhhxSMUVjRWP2nCOVMW9EVtcibfbVuPWbye4AnRQQZHQtX03lf6iYujq5LfPJTQOsOBylUu_eXDZgPjWC8Fq_dmJkq60kl9CGpC13CczdlMPhDZYNoA3teihmVELlRiEgbu4vM4T-d_Q-qzyJfzycNxnNoV3UfxncYhdtXEtaovBGkToRn-sieuK5pCjnVM0V71D-6u73dYNrWEy7qd6hEQF1xeZTQ5Hhq5G0vunI3VhwFC4_ew.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/FGEMNeDtP0dE5sh2mRMr5QP1JBacmN0duICQ7ju6SeVyDWPAX_03nkmoVMk-6kAJN0XxDHCrbSJWOVNz-jrD_IfDvv9LycxKTJf2pvDXGEknl6wRuhzyqEx4yPIdqzaJA_imzyhE8dgnBhli7n-bGw7474dq1bIXnLqBInMzcZUZK-6MHsuKvBnhKTjybTW5aTR7mTt2i96KTG3DB_Cdsn5gnEF5ujg03vm_DJUfkYs-XxxG33U1maiM-OU_2xEmZKTHTA-_TLEDN6q6OShMhq-ax9KO2TqUheUD9gTVJDk_QJZ8JqjzM_6q4R0f6RiXzeuA1z95adWhEb9ZRy7Jeg.jpg" width="400"><br>
 
 وزارت امور خارجه قطر روز سه‌شنبه ۱۷ آذر، با انتشار بیانیه‌ای، با محکوم‌کردن حمله به کشتی حامل گاز طبیعی مایع «ام‌صلال»، جمهوری اسلامی را مسئول این اقدام معرفی کرد.
 وزارت خارجه قطر، این حمله را تهدیدی جدی علیه امنیت کشتیرانی، آزادی تجارت بین‌المللی و ثبات عرضه جهانی انرژی دانست.
@@ -297,25 +315,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79395)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-08 05:58:31
-
-<img src="https://cdn4.telesco.pe/file/Kaa2t_8wCS8JCww0HqBJicUoEYEH2gAgniY-pn6cf3iMQ-hnCt9mhpJncYgJCr7AHt6JFgeApp4_2QgRyDcGlXwi8Kmr2UW9BoUtN6JrR6i9dYdvXrBWrW7GIxkZo6UIVc89Ao52RnrYPLBtdYFndEi12HOdwanimsqrpSMVUms2tk3UAMUSbowXLXYoEYLjCD7KuaCgrtJTkhrMlXY9yGwJdhUcPnJoRwTXWo0QCn49Np75WTeN1EbPjWlMAumAk29bdLamhVzsA7Swpgg_BzqbcGuHlBw7DvYOPW1ZtstTVuwx0Ov8DGlRvHA7_qiUUagUTuzwpdGUAAmtvRIdcw.jpg" width="400"><br>
-
-دونالد ترامپ، رئیس‌جمهوری ایالات متحده آمریکا، دوشنبه‌شب ۱۶ آذرماه در حاشیهٔ چهل‌ونهمین دورهٔ مراسم سالانهٔ مرکز کندی، در پاسخ به پرسش خبرنگاران دربارهٔ احتمال قطع کمک‌های مالی به اوکراین در صورت تعطیلی دولت فدرال، گفت که در چنین شرایطی پولی برای کمک به اوکراین یا دیگر کشورها وجود نخواهد داشت، اما تعطیلی دولت تأثیر کمتری بر موضوع ایران خواهد داشت، زیرا بودجهٔ مربوط به ایران تا حد زیادی تأمین شده است.
-ترامپ با اشاره به وضعیت اقتصادی و نظامی ایران گفت: «ایران به آخر خط رسیده است. وضعیت کشورشان بسیار بد است، پولی ندارند، نیروی دریایی‌شان از بین رفته، ارتششان از بین رفته، نیروهای نظامی‌شان از بین رفته‌اند، هیچ‌کس حقوق نمی‌گیرد و نرخ تورم آن‌ها ۳۰۱ درصد است.»
-رئیس‌جمهوری آمریکا در ادامه افزود: «دیگر چندان به ایران فکر نمی‌کنم، جز اینکه دیگر نیازی به توافق با ایران نداریم. آن‌ها نفتی ندارند.»
-ترامپ همچنین گفت که تعطیلی دولت آمریکا بر ژاپن، کره جنوبی و تمامی مناطقی که ایالات متحده در آن‌ها حضور دارد، تأثیر خواهد گذاشت.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79394)
 
 ---
 
