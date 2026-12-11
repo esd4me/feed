@@ -3,19 +3,261 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-10 14:34:01 </h5>
+<h5> 🟢 Updated at: 2026-12-11 08:29:56 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-11 04:26:40
+
+<img src="https://cdn1.telesco.pe/file/nbwCxZv4oFaZKQVdRMhAkohX9Lt0gMHveZoTyupw2wxxv0-1g9_54nuJ0upzhzP-59pkekNaUu-MsCdEZ0zZ_hsrQOy_9TGrAA_CkK-CB6F234m91s-ZD-p8kkuwT0aNGFUTvlaoGRx5tDVGHRMlGfQN5HMTQs0SL3rp1btPU03bijjOk9dbNHtsoroPRfoAcguX-3QuqbOyYEePtHpmRVxjPLmhMXVjxLn4NXHtE2D9N9EKByuutTVIhTNOD5VsI6zp1iJkD8UU6SAZKcAyg_9JyRCpWfceUUlan2SI1UNw0dPweqFpx9oHALye50PC23ux6T5tzalBQS8iZ2wwdQ.jpg" width="400"><br>
+
+زمین‌لرزه
+بنا بر پیام‌های دریافتی از تبریز، ارومیه، مرند، شبستر، عجب‌شیر و...
+‌
+آپدیت:
+زمین‌لرزه به بزرگی ۴٫۲ در عمق ۶ کیلومتری زمین
+شبستر در آذربایجان شرقی
+تصویر بالا: کانال مرکز لرزه‌نگاری کشوری در پیام‌رسان‌های داخلی
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79426)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-11 03:06:24
+
+<img src="https://cdn4.telesco.pe/file/aEbe8L-g46Z_ShqESc6nsuvrwbATPDY9G3Jb32DhJ8LLYimtJD0RD3s-Nn8kkrd7gy82k_zU88oczwTekt-AY4f-Em64HC2UupOGMwk4GoMerOC6Ejvsl8kvbmhUIgTxq19VQYNKBwVHO0WZfwLwwFJp7gOVZxPCra38V_1GD2cE8OJAh6EaX1k9lQueVL91VMqUy3q5aNqHv1PsaP3qPD-_UfvrRqIeKiyCG5OL7JwydSxyUGdDKeDNexxhFLsitCw9Jlt-Xq72GngsQwH9LhOGDFvK1aYdd7hWwIo4-1dFzzw-IdrpxggEIho977-aWSCzZhDoLFNWYk8FFpg2fQ.jpg" width="400"><br>
+
+بنیامین نتانیاهو پس از برکناری از مقام نخست‌وزیری، در نخستین مصاحبه خود به استودیوی شبکه ۱۴، که از رسانه‌های نزدیک به اوست، رفت و گفت: «روز سختی است، اما روز خوبی است.»
+نتانیاهو وعده داد که مسیر بازگشت او به قدرت «طولانی نخواهد بود».
+او گفت: «سرنوشت این دولت فاجعه‌بار، سقوط است. راه دیگری وجود ندارد.»
+نتانیاهو همچنین گفت به دولت گادی آیزنکوت برای مقابله با چالش‌های پیش روی اسرائیل اعتماد ندارد.
+او با اشاره به انتخابات اخیر و تحولات پس از آن گفت: «اتفاق وحشتناکی رخ داد. این افراد با دروغ، فریب و نقض اعتماد عمومی، مردم را فریب دادند و انتخابات را دزدیدند.»
+نتانیاهو گفت در تظاهرات شنبه‌شب علیه دولت جدید شرکت خواهد کرد.
+نتانیاهو درباره احتمال حمله به ایران گفت که «هنوز برای انجام این حمله دیر نشده است».
+او افزود: «به آن‌ها گفتم حمله کنند. من کاملاً از این اقدام حمایت می‌کنم.»
+نتانیاهو توضیح داد: «باید درک کنیم که بقای ما به توانایی‌مان برای متحد شدن در برابر یک تهدید وجودی بستگی دارد. ما در گذشته چنین کاری کرده‌ایم و اکنون نیز همین کار را می‌کنیم.»
+او درباره عملیات دولتش در ایران گفت: «ما برای چندین سال تهدید را مهار کردیم. اما اکنون کار تمام نشده است. تا زمانی که رژیم سقوط نکند، این ماجرا تمام نخواهد شد. اگر مجبور باشیم به‌تنهایی اقدام کنیم، این کار را خواهیم کرد؛ اما اقدام می‌کنیم.»
+نتانیاهو گفت فردا در نشست انتقال قدرت، اطلاعات بیشتری درباره تهدیدهای پیش روی اسرائیل در اختیار آیزنکوت قرار خواهد داد، اما جزئیات بیشتری ارائه نکرد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79425)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-11 01:39:07
+
+<img src="https://cdn1.telesco.pe/file/o5C15vZBR0Qk2zt43oVMxdpjUPMBvIqwt4BTxbgATRBbhQ-gOLDrMf8Qh3PlMhpqvyrwbZdk2akXWzxTf2DbH2cmi_dtVkAT2tgTHh96PURNck5IxHqIJSavPeDQvz9PQ_SW2PrhwPMkKJL53IRm7uK-nIUdOE2QkLRxC-FRTZodlLub-51V63N0-k9tY04XuYEGmrFelXlGmkBgDMumJ0OZiXlQd1BWWpbwaxLyZaX7bd_fhgRvakK-8LJ0I0iSOwcQLbgi9DrwD1kSCXT0SwobWvYU7o7Td2LoR4M_HkaEWHOqRYjw5n_FT6h4W4HIsb88edNqWiJFPPZlahnX5w.jpg" width="400"><br>
+
+پست یسرائیل کاتز، وزیر دفاع پیشین اسرائیل در شبکه اجتماعی X، ‌خطاب به گادی ایزنکوت نخست‌وزیر اسرائیل
+ترجمه ماشین:
+نخست‌وزیر آیزنکوت – حالا مسئولیت با توست!
+وقتی گفتم که برای اعلام «موفق به تشکیل دولت شدم» عجله کردی و از ترس خروج احزاب عربی، امکان حمله مشترک آمریکا و اسرائیل به ایران را از بین بردی، انکار کردی.
+اکنون بار دیگر هشدار می‌دهم: تهدیدهایی که از سوی ایران علیه مردم اسرائیل در حال شکل‌گیری هستند، از نظر شدت بی‌سابقه‌اند و مسئولیت اقدام بر عهده توست.
+ارتش اسرائیل برای انجام این مأموریت آماده و در حالت آماده‌باش است.
+اگر اقدام کنی، از حمایت کامل مردمی و پارلمانی ما برخوردار خواهی شد و اگر اقدام نکنی، تاریخ تو را نخواهد بخشید و ما دست از سرت برنخواهیم داشت؛ تا زمانی که مردم حقیقت را دریابند و تو و همراهانت را از مسند قدرت کنار بزنند.
+Israel_katz
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79424)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-11 00:52:50
+
+<img src="https://cdn4.telesco.pe/file/pRpVCSVnRlYyiKv8rV7KIXjnphAMAT2fP2CpvOt0pNFdgqLOJUOSjcp4AZRKAGyg8Mr40AHlkW5ZfPuR3WHYiJ0mfxIZiB7bu7bE0lHX_g6S8V92bwsKzi0gGxKJIuoOK5r-LkN__Zj3X4uZPK59j16GOAPIaWKZnsOC6uoUuao2sVHLNZ99ZA4abqQbUD1ud4nA3ts-6fMwjw27bl6olxsQbmldW6v1qdXMSccPvmm75ah7E09n0xt_io_G2qfAQdzShRbagsM8_s5pUFvlASuAjSyTwanKSvVeZAVKMte0I0QsFhAWBvKHDhYBXMmbojMr_A1ofyqbMaZWSFXX9A.jpg" width="400"><br>
+
+بر اساس اعلام وزارت آموزش و پرورش جمهوری اسلامی، مدارس دست‌کم ۲۹استان ایران در پی تشدید مشکلات تامین انرژی و گسترش شیوع آنفلوانزا، برای دوره‌هایی متفاوت غیرحضوری شده‌اند و در بسیاری از این استان‌ها دانشگاه‌ها و مراکز آموزش عالی نیز فعالیت حضوری خود را تا پایان آذرماه متوقف کرده‌اند.
+همزمان گزارش‌هایی از اعتراض دانشجویان ساکن خوابگاه در منابع مستقل دانشجویی منتشر شده است. گفته می‌شود دانشجویان خوابگاهی باید خوابگاه‌های محل سکونت خود را در دوران تعطیلی دانشگاه‌ها ترک کنند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79423)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-11 00:25:48
+
+<img src="https://cdn4.telesco.pe/file/TAV_ZbezltjVGJNUlDCSeZTSc2Nq9E3QmmQ46jmFOD0UCHhkVZ5nMNwv1QD3kRyjGeJPp3C2Bf2gqJrb1zyLcPXIY5lQCq9VmAt-Tj-dRRA8LyMOdSkkCorqkZWy4I1aq_YdQ9Ac6KVWzCMJ0aWcZMLCkJFnqF_AFVnyvuqWPNPVqzcrrgdr2Ck7iuBhOEqYVvZ5gIkhEhbOIUybQmcSYIPuHZmuc-ePMWmzrWYWB2H2WXTKVo8_DubV9KedzMF77lukqAsHRzdy1_t0XWQ5UthQ8TZoRBVPa5c9iKFYBWSMUdrAUZKYe2NRSe6EO7M1DntT5tv1to9OGA-ouztCOQ.jpg" width="400"><br>
+
+گادی آیزنکوت، رهبر حزب «یاشار» و رئیس پیشین ستاد کل ارتش اسرائیل، با کسب رأی اعتماد پارلمان (کنست) به‌عنوان نخست‌وزیر جدید اسرائیل جایگزین بنیامین نتانیاهو شد.
+کابینه پیشنهادی آیزنکوت که سی‌وهشتمین دولت اسرائیل به شمار می‌رود، در رأی‌گیری روز پنجشنبه ۱۹ آذر کنست توانست ۵۸ رأی موافق در برابر ۵۰ رأی مخالف به دست آورد و باقی نمایندگان از میان ۱۲۰ عضو پارلمان رأی ممتنع دادند.
+پس از اعلام نتیجه رأی‌گیری، گادی آیزنکوت در برابر نمایندگان پارلمان سوگند یاد کرد و پس از او دیگر اعضای کابینه جدید نیز مراسم تحلیف را به جا آوردند تا کار دولت جدید رسماً آغاز شود.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79422)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-10 22:43:37
+
+
+
+جلسۀ رأی اعتماد پارلمان اسرائیل به دولت جدید این کشور روز پنجشنبه ۱۹ آذر با سخنرانی گادی آیزنکوت، مأمور تشکیل دولت جدید اسرائیل و سپس بنیامین نتانیاهو، نخست‌وزیر کنونی، آغاز شد؛ جلسه‌ای که در صورت کسب رأی اعتماد آیزنکوت، به بیش از دو دهه نخست‌وزیری نتانیاهو در دوره‌های مختلف پایان خواهد داد.
+بنیامین نتانیاهو در این جلسه تاکید کرد که به مبارزه علیه دولت چپ‌گرای اسرائیل  تا سرنگونی آن ادامه خواهد داد.
+گادی آیزنکوت هم گفت که اسرائیل به رهبری تازه‌ای نیاز دارد؛ رهبری‌ای که شکاف‌ها و دودستگی‌ها را به پایان برساند و فصل تازه‌ای در تاریخ اسرائیل آغاز کند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79421)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-10 21:35:31
+
+<img src="https://cdn1.telesco.pe/file/cNPI52fxYFqGifTSMUiDxPlTvaIM3Fi0exFezbW-dOBgHMHKKj68dMeD4L6UiR6XdGo3dlGajX9bpfWk77rqr4K4KEc1fsB85Klg_vAkJ31B1ZgCAkLRxoeIL8LbjL6w-8_1h4zHoV9AeNc2kTy7tOYPtwwBOyg00W7ehz9JeEZ99v-xzeTMX7TNPtpSootrsRVf4wXIIHmEdv9nbxMwE_PwvvqIAI2H0J3UfpXJz_YZh12To1MxK_k-bMNgmc2i9ToWD1TTCoXFiEhJaEgjfE2gpl7BcAc2F4OwyNV1qcgLp-cGheTy8MKceU5PFeHbNATeAqgSXctZ4TzXtYPw5Q.jpg" width="400"><br>
+
+ولادیمیر پوتین، رئیس‌جمهور روسیه، گفت مسکو در گذشته انواع تسلیحات و سامانه‌های نظامی را در اختیار ایران قرار داده، اما رهبران جمهوری اسلامی در مقطعی خرید سامانه‌های پدافند هوایی پیشنهادی روسیه را ضروری ندانسته بودند.
+رئیس‌جمهور روسیه روز پنج‌شنبه ۱۹ آذر در نشست سالانهٔ پرسش و پاسخ خود گفت: «ما در گذشته انواع تسلیحات و سامانه‌های نظامی را در اختیار ایران قرار می‌دادیم. سامانه‌های مختلفی را نیز پیشنهاد کردیم، از جمله سامانه‌های پدافند هوایی. ایران برخی از اجزای این سامانه‌ها را در اختیار دارد و رهبران ایران در آن مقطع معتقد بودند که تهیهٔ چنین سامانه‌هایی ضرورتی ندارد.»
+پوتین در ادامه گفت: «روسیه اکنون سامانهٔ پدافند هوایی کارآمدی دارد، اما در حال حاضر تا زمانی که تمامی نیازهای خود را تأمین نکرده‌ایم، چنین سامانه‌هایی را به بازارهای خارجی عرضه نمی‌کنیم.»
+او همچنین گفت همکاری‌های ایران و روسیه در حال گسترش است و تحت تأثیر شرایط بیرونی قرار نمی‌گیرد.
+رئیس‌جمهور روسیه به نوع تسلیحات تحویل‌داده‌شده به ایران، مدل سامانه‌های پدافند هوایی پیشنهادی و زمان ارائهٔ این پیشنهادها اشاره نکرد.
+پوتین خرداد سال گذشته، در جریان جنگ ۱۲روزهٔ ایران و اسرائیل، نیز ادعای مشابهی مطرح کرده و گفته بود که تهران در گذشته از پیشنهاد مسکو برای همکاری در زمینهٔ پدافند هوایی استقبال چندانی نکرده بود.
+این در حالی است که خبرگزاری بلومبرگ در خرداد ۱۳۹۸ به‌نقل از منابع آگاه گزارش داده بود که پوتین شخصاً درخواست ایران برای خرید سامانهٔ پیشرفتهٔ پدافند هوایی اس‌۴۰۰ را رد کرده است.
+روابط تهران و مسکو از زمان آغاز تهاجم گستردهٔ روسیه به اوکراین در سال ۲۰۲۲ گسترش یافته و روسیه نیز در جریان جنگ ۴۰روزه به ارائهٔ تصاویر ماهواره‌ای و اطلاعات نظامی به ایران برای کمک به حملات علیه نیروهای آمریکایی در خاورمیانه متهم شد. مسکو این موضوع را رد کرده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79419)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-10 20:14:50
+
+
+
+دونالد ترامپ، ترجمه ماشین:
+در ایران هم خیلی خوب عمل می‌کنیم، چون ایران هرگز سلاح هسته‌ای نخواهد داشت. این را به شما می‌گویم، ایران حالا به‌شدت متزلزل شده است. هرگز چنین ضربه‌ای نخورده بودند.
+آن‌ها در ۵۳ سال گذشته بزرگ‌ترین حامی دولتی تروریسم بوده‌اند و هیچ‌کس با آن‌ها درنمی‌افتاد. ما این کار را کردیم و حالا به کشوری کاملاً متفاوت تبدیل شده‌اند؛ کشوری کاملاً متفاوت.
+داریم نفت بیرون می‌کشیم، در حجمی که حتی قبلاً هم سابقه نداشت. هفته گذشته بیش از پیش از آغاز این ماجرا نفت بیرون کشیدیم.
+آن‌ها به‌شدت خواهان توافق‌اند، اما ما فقط توافقی می‌کنیم که نتیجه‌بخش باشد. آن‌ها هرگز سلاح هسته‌ای نخواهند داشت.
+ببینید چه کرده‌ایم. ارتش ما فوق‌العاده است. محاصره‌ای دریایی برقرار کردیم؛ بزرگ‌ترین محاصره دریایی تاریخ. هیچ‌کس تا به حال چنین چیزی ندیده است. از زمان آغاز محاصره، حتی یک کشتی ایرانی هم از آن عبور نکرده است.
+کشورشان حالا دیگر پولی ندارد، حقوق سربازانش را نمی‌دهد، به مردمش هم پولی نمی‌دهد و در آشفتگی کامل به سر می‌برد.
+بعد تصمیم می‌گیریم که چه کار کنیم. دوست دارم با ملایمت رفتار کنم، اما گاهی ملایمت با این‌ها جواب نمی‌دهد. آن‌ها آدم‌های خشنی بوده‌اند. سربازان بسیار زیادی، آمریکایی‌های زیادی و افراد زیادی را کشته‌اند.
+آن‌ها ۷۵ هزار نفر را کشتند. امروز کسی به من گفت که شاید این تعداد به حدود ۸۱ هزار نفر رسیده باشد. ۸۱ هزار معترض. می‌توانید تصور کنید؟ در یک سال گذشته کشته شده‌اند.
+آن‌ها معترضانشان را می‌کشند. برای همین است که اعتراضی نمی‌بینید. چه کسی می‌تواند معترضان را سرزنش کند؟
+ظاهراً طبق تازه‌ترین آمار، آن‌ها دست‌کم ۸۱ هزار معترض را کشته‌اند. فکرش را بکنید؛ ۸۱ هزار کشته در یک سال گذشته.
+اما حالا با نیرویی روبه‌رو شده‌اند که هرگز نظیرش را ندیده بودند. ارتش ما فوق‌العاده است. ارتش ما فوق‌العاده است و نیروهای مجری قانون ما هم فوق‌العاده‌اند و با همکاری یکدیگر، شکست‌ناپذیرید.»
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79418)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-10 19:44:49
+
+
+
+قاری قرآن مجلس شورای اسلامی: خفه‌شو ...کش!
+00:45
+ویدیویی از مشاجره و درگیری لفظی در جلسه مجلس شورای اسلامی در روز یکشنبه اول آذر که به لغو جلسه علنی انجامید، منتشر شد.
+این ویدیو که رجانیوز آن را منتشر کرده، مشاجره مهدی کوچک‌زاده، نماینده تهران، با فردی را نشان می‌دهد که در گزارش‌های رسانه‌ای محمدحسین سبزعلی، قاری شناخته‌شده قرآن، معرفی شده است.
+در این ویدیو، فرد مقابل کوچک‌زاده با اشاره به امیرحسین ثابتی، نماینده تهران، می‌گوید: «ثابتی آدم نیست، من می‌شناسمش.» کوچک‌زاده نیز در پاسخ می‌گوید: «ثابتی شرف دارد به تو.»
+این مشاجره در ادامه با ردوبدل شدن توهین‌ها و ناسزاهای رکیک میان دو طرف شدت می‌گیرد.
+@
+VahidOOnLine
+رجانیوز ویدیو رو با این شرح منتشر کرده:
+یک دروغ دیگر حامیان قالیباف افشا شد/ انتشار ویدئوی لحظات منتهی به تعطیلی جلسه مجلس در اول آذر ماه
+در این ویدئو اهانت به نمایندگان مجلس و تشنج‌آفرینی از سوی یک شخص غیر نماینده، منجر به تعطیلی جلسه علنی مجلس می‌شود.
+این فیلم نشان می‌دهد که روایت رسانه‌های حامی قالیباف از وقایع آن روز کاملاً دروغ بوده است.
+دقایقی پیش مرکز فلان مجلس شورای اسلامی هم واکنش نشون داده:
+مرکز ارتباطات، رسانه و امور فرهنگی مجلس شورای اسلامی: درباره ویدیوی تقطیع‌شده از جلسه ۱ آذر ۱۴۰۵ مجلس شورای اسلامی که به دلیل اعتراض برخی نمایندگان برگزار نشد به استحضار می‌رسد؛ انتشار غیرقانونی این ویدیو موضوعی است که توسط متولیان ذی‌ربط درحال رسیدگی است و همانطور که در اطلاعیه روز ۱ آذر این مرکز توضیح داده شد، اعتراض‌ها و تلاش‌ها برای مدیریت شرایط و برگزاری صحن مجلس، حدود یک ساعت و نیم به طول انجامید و طبیعتا برای درک دقیق و کامل از این ماجرا باید ویدیو کامل آن مورد توجه قرار گیرد.
+البته وظیفه حفظ وحدت با توجه به تاکیدات روز گذشته رهبر معظم انقلاب مبنی بر اینکه «باید هوشیارانه مراقب عوامل و عناصر مزدور یا ناآگاهِ تفرقه‌افکن در هر لباسی باشیم و از هر انگیزه و رفتاری که توجّه ملّی را از دشمن اصلی به سمت تعارضات داخلی منحرف می‌کند حذر کنیم» ایجاب می کند ضمن پرهیز از انتشار عمومی، مستندات برای بررسی به مراجع ذی‌صلاح داده شده تا در یک فضای کارشناسی مورد بررسی قرار گیرد.
+مجلس شورای اسلامی با جدیت موضوع را از سوی این مراجع پیگیری خواهد کرد و تکمیل فرایند قانونی و بررسی ابعاد موضوع، در دست انجام است.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79417)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-10 19:33:59
+
+
+
+«برد کوپر»، فرمانده سنتکام، ستاد فرماندهی مرکزی آمریکا، روز پنجشنبه ۱۹آذر۱۴۰۵ بر ادامه تلاش‌های شبانه‌روزی نیروهای آمریکایی برای اجرای محاصره دریایی ایران و تشدید فشار اقتصادی بر سپاه پاسداران و تمامی بخش‌های اقتصاد جمهوری اسلامی تاکید کرد و گفت: «کار ما هنوز به پایان نرسیده است.»
+به گفته برد کوپر، محاصره دریایی آمریکا تاکنون مانع دستیابی جمهوری اسلامی به بیش از ۳۵میلیارد دلار درآمد نفتی شده است. او مدعی شده که این منابع، توسط سپاه پاسداران برای بازسازی توان نظامی خود و تامین مالی فعالیت‌های نیروهای نیابتی‌ جمهوری اسلامی مورد استفاده قرار می‌گرفت.
+فرمانده سنتکام به تاثیر فشارهای اقتصادی آمریکا بر سپاه پاسداران اشاره کرد و گفت درحال حاضر بدهی مربوط به مستمری بازنشستگی نیروهای نظامی ایران از سه میلیارد دلار فراتر رفته و بانک دولتی ارایه‌دهنده خدمات به سپاه نیز حدود دو هفته پیش فروپاشیده است.
+به گفته فرمانده سنتکام، شمار فزاینده‌ای از نظامیان و بازنشستگان نظامی ایران با مشکلات دریافت حقوق مواجه‌اند و جمهوری اسلامی بودجه سال ۲۰۲۷ را بدون درآمد‌ها نفتی خواهد نوشت.
+برد کوپر در بخش دیگری از سخنان خود تاکید کرد که هم‌زمان با اجرای سخت‌گیرانه محاصره دریایی ایران، فشار بر تمامی بخش‌های اقتصاد این کشور روزبه‌روز شدیدتر می‌شود.
+او همچنین با اشاره به فعالیت کارگروه ویژه «دروازه آهنین» تاکید کرد که این کارگروه برای جلوگیری از استفاده جمهوری اسلامی از مسیرهای زمینی و دریای خزر برای انتقال تسلیحات پیشرفته، فناوری‌های دومنظوره، اقلام مشمول تحریم و منابع مالی غیرقانونی تلاش می‌کند.
+به گفته برد کوپر سنتکام به دولت آمریکا کمک می‌کند تا به‌طور نظام‌مند توانایی سپاه پاسداران برای تامین مالی تروریسم، بازسازی کارخانه‌های تولید تسلیحات و احیای توان نظامی خود را از بین ببرد.
+او همچنین گفت تمامی مسیرهای اصلی تردد در تنگه هرمز همچنان عاری از مین‌های دریایی هستند و نیروهای سنتکام در ماه‌های اخیر از بیش از چهار هزار و ۵۰۰ کشتی در این مسیرها محافظت کرده‌اند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79416)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-10 18:55:49
+
+
+
+عباس عراقچی در گفت‌وگو با تاکر کارلسون مدعی شد که نام تمامی جان‌باختگان اعتراضات دی‌ماه ۱۴۰۴ منتشر شده و گفت اگر حتی یک نام خارج از فهرست رسمی ارائه شود، آمار بالاتر را خواهد پذیرفت.
+تحقیقات منوتو اما نشان می‌دهد که نام بسیاری از جاویدنامان در فهرست رسمی دولت جمهوری اسلامی نیست.
+آقای عراقچی، گفتید یک نام کافی است. ما نام‌های بسیاری داریم.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79415)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-10 02:32:58
 
-<img src="https://cdn4.telesco.pe/file/ry38YgXf1GrF5KOb5rGq-r0h-vENvpulEANH9p0lhO0YmXG6aNbpCBg5P7mAOrwraO6evZzjCKBT8NtRbw9ME81b92Lis7kzyvm-2DSvRHJAthWOmpMuHyjB5Vp_m51rR_P7jcOqIGLbrDtwT4vCkHioW66nP9oJRRMAb4BvH0x7iAJu1pKnONz1G5jUSqn5KNikZCgzQ9uyCHhgia973s5dmIK6KYG2cIrdadLApLNCaaQ-IERlQ8BGFjCgw03aLlTpNpqPicW_B6ci_NVTrFThDQZD-RKR7FvDMdwEHdQthoPNIfo33mAHEl-tKwFhtnzh4JC6Nnug-5MHdSvVIg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/jOrNVx6IrGNoI2l0g2UCiOKW7xnku7n2SXAYheg1vooRWuj4G-nJQxsqMI-x534Ayr6YO5Eg2LUkJWKXC_ZECxfa8TLxHchJofE1crfhF-ZW_U3Ojz1eCdw8VqGqHRKotrs9PI2wfaN8U4YObqypC3L2GjWI1O53-suuAq6LkIIBsqdDba20FD6yM71AB2M9sK4Y--XteYAGK-_jMEvDikiOvUjLfFM8VZ8wXs5lvzHaA4BMMEHjm0pQCyeyTAQ1b5IrUAbBiSU5GczKxgDzurA6OBkhPTpCsqV82ANmdOD6P888Mr73SYCno87rP5LvhjdTLf2IUU2FR5PqDWeB5Q.jpg" width="400"><br>
 
 دونالد ترامپ، رئیس‌جمهوری ایالات متحده آمریکا، روز چهارشنبه ۱۸ آذرماه در مراسم جشن حنوکا در کاخ سفید، با اشاره به حملات آمریکا به تأسیسات ایران، از احتمال اقدام علیه هدفی دیگر به نام «کوه کلنگ» سخن گفت.
 ترامپ گفت: «تسلیحات آن‌ها را از بین بردیم و تأسیساتی را هدف قرار دادیم که هیچ‌کس تصور نمی‌کرد قابل دسترسی باشند. آن‌ها دیگر از بین رفته‌اند. شاید یک مورد دیگر هم باقی مانده باشد؛ کوه کلنگ.»
 رئیس‌جمهوری آمریکا در ادامه تأکید کرد: «اکنون به‌عنوان رئیس‌جمهوری به شما تضمین می‌دهم که ایران سلاح هسته‌ای نخواهد داشت. به شما اطمینان می‌دهم.»
 @
 VahidOOnLine
+پست ترامپ، ترجمه ماشین:
+ما در مسیر پیروزی در جنگ با ایران هستیم و دموکرات‌ها خواستار آن هستند که نیروهایمان را به کشور بازگردانیم و جنگ را رها کنیم. اما نمی‌توانیم چنین کاری کنیم، زیرا ایران هرگز نباید سلاح هسته‌ای داشته باشد و نخواهد داشت!
+رئیس‌جمهور دونالد جی. ترامپ
+realDonaldTrump
 📡
 @VahidOnline
 
@@ -69,7 +311,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-10 01:00:07
 
-<img src="https://cdn4.telesco.pe/file/jcsg9cvD_4AEUIqNapz8N4N0PWobe7_sdaby7NkD4F7GX6GCBPG6gLWaGP7nsb7uy_nv3NP0_enrKBG5EYsL2tUPRXmQ4f1DGBRxDkT_mWLXI5yaiojVwfCZtfJFo1HoR8Ni-UnxImU1-ztjw-tcpGR1YFEzwRccuheYFNjwvzsA-abPOtwxbsOxFTN05JS4gcll4f4mm7GgVwC9S4hze6sBRSkZRmVZHCdj-R15txo6FCW3ISSDqtW4OTYL-VQ8sDSo9pfyYMMiWzTVjOqYVp4NN7BPu67GSVz_yL6OVC0kSEeQB5ZS54saQCcaxUhEi1rbcIYM5mUUV4EG4guVVA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/A7nbhi5zk2asxE1Y3i8YtaHhGDbKQf3yeX-zNnSQ5roNTmMWICV7ATR1J2kK4C0Af6zXXnHKrHFGMLS3K7aXyzj5VU4Hq7ok_fGHgp0ZtDImMTP529WQ2WYTAVpiUwhK2gh01HmGPNd8wfeGIvUwUQzZkoVv0RqWXWw4xKt-IAWQ8O21-GYVS_FZhdeDEPxs5Co_4j9uL6xWEMJQTf6EXPxR9IKbj5itnCWFzl-C3y3OKSHVDeas3dGIPqUKr988-i6FyzwmIpvAUAmGv9InLqFYhYHiZlsRd26CVJ27hr-D53b_Tr6tURRWa0b5IrSAweCeXECf6UU5hdSs0LdGoA.jpg" width="400"><br>
 
 بنیامین نتانیاهو، نخست‌وزیر اسراییل، با هشدار درباره ادامه حیات جمهوری اسلامی گفت اگر اسراییل حکومت ایران را سرنگون نکند، این حکومت اسراییل را نابود خواهد کرد. او تاکید کرد ماموریت باقی‌مانده برای اسراییل، برانداختن جمهوری اسلامی است.
 نتانیاهو روز چهارشنبه ۱۸ آذر، در مراسم تقدیر از برگزیدگان سال ۲۰۲۶ سازمان موساد در اقامتگاه رییس‌جمهوری اسراییل در اورشلیم، گفت اسراییل تاکنون دو بار به ایران حمله کرده و از راه‌های دیگری نیز بارها علیه جمهوری اسلامی اقدام کرده است، اما حکومت ایران با وجود آسیب‌دیدن همچنان پابرجاست.
@@ -90,7 +332,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-09 18:02:41
 
-<img src="https://cdn4.telesco.pe/file/lZ3u7bLO0BOyvOGXNdaw0TnEUmtrOoo4if8-u0fasrhC6ro3mPXecEru4WkrAjpuPY8N6taF1ILk1mmRmjyoo95HTmtTXqAx4JvHPzrCCPXOlwm1JK6pyd2MhlxtAHN7BtuWnSaDMW1x0D4AbIW8KPpHlZRyjKAX69xlRsqZRiJqSgvWtSFHHkiyfLSWxSJh5gOMH9SLig5pwQCE6UV4T-qawnz9Dd-eoe54WCyUXsWgl3EnYeKFsn_weEO4iQRhP80atEo0u6ylx4RgjqUDxItCgiyJowA9nj89OTbigdLT9EQzMcc_SDvQtKpoVjubklCTm34lPHbvZtbVepE-NQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/WCUqY8e3bfBy0un9kV2rmUM_0LzUQyWDmsENSLoHHZiczoUgvvlxplQYbxdNz13GEji8k_A78fyc1k7aJ6FXRR7kRi9PPpVCmsqWaLaehxXVZ5THtaz3lbG_YYCB3BZxBpi-VXOpgTwKGVvuyJGLc1-fesrjF2M0HDaZLgzIzs35iJz255GV-xOVuvWrlS9BBsPbjUfv0JP6Qx7BW4jcfUimEjNmztjb1BI2BCvigdoXse7_4jA4I3nQgxlNOLjQu5cBJ_YpGmwtH-ukfGycJw-YPe75wXkQhJCrgBluuAoE64-yM0KjNq70rtTEad2CgV-wAQ9J-JQb5zSqJW6EDw.jpg" width="400"><br>
 
 بریتانیا پس از طرح اتهام زیر نظر گرفتن کارکنان وزارت خارجه این کشور به سود سرویس‌های اطلاعاتی جمهوری اسلامی، سفیر ایران در لندن را احضار کرد.
 دادستانی بریتانیا چهارشنبه ۱۸ آذر ۱۴۰۵ اعلام کرد که «سیاوش راستینی‌فرد»، شهروند ۴۵ ساله ایرانی‌بریتانیایی، در ارتباط با این پرونده تحت پیگرد قرار گرفته است.
@@ -114,7 +356,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-09 18:01:23
 
-<img src="https://cdn4.telesco.pe/file/Knm4R5JKj-UFkATJOSTxCXbI2p6zhgGvXy3HbMfk2MSFsOBucGs9ExFWTHlAeeNRJKd0Bw9LuJYKQtfu11HggJs4IDhfnwojH7RDnDYbAWEBVByTRQhkCUzqcmIsBJAS6z86unIybRqsofss_kzo-nyoOkNYbLkzTFuCxaOu6oCxO_nIEkEokQpCsVHFtodbwdJd2_TkFCSW5grySh_tLBXsT20kN7FFkSRMGWdk5XRHyV4HSKSuSO9-sHqJt64-9oj8Es0TU4fNgwm8xLOzg-c4MwEj1Cn_qTIvKn5x8_S3HQSKS31-OrBuJKFjFt5HJvPfaxodEoGr5VPV5qFGVQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/LT328mQIW-H08oeTLU4W0_PXpcmk1NZiVjV0kJT6esVy-q8HYYSbry91xLhaUhAwhWyH6XIaB5a0JLb4z90wRDGsbYveKvVITzGP2rM0989DzDrq8mrUFuVDuCymgwxrkWhMm8KaAP5MMoN58V7H4PDZR8-vVBf4yNF0jVIwBCuUyO867BxMB6rDSZhHPV7dMrF_oZPVj2g8vOC-Vfb9ELb_B2eivqAPrHdwoxV51UaD2DA6EkHo3ft8BlnFA4rwSby_wlKtrIPnWQUZ989blcZo5wiRXBiNQ2iwPLXlxdAu-wzqhOF5-c4O15TO2LcxRvTEKnP8-omru_vm6JHWBg.jpg" width="400"><br>
 
 در تازه‌ترین حملهٔ حوثی‌های یمن، مورد حمایت جمهوری اسلامی ایران، به پایتخت عربستان سعودی، «مركز المملكة»، یکی از مشهورترین آسمان‌خراش‌های ریاض، هدف قرار گرفت و ۱۳ نفر زخمی شدند.
 سازمان دفاع مدنی عربستان سعودی بامداد چهارشنبه ۱۸ آذر اعلام کرد در پی حملهٔ حوثی‌ها به یکی از برج‌های ریاض، هفت شهروند سعودی و شش تبعهٔ خارجی زخمی شده‌اند و خسارت‌هایی نیز به ساختمان وارد شده است.
@@ -134,7 +376,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-09 17:59:54
 
-<img src="https://cdn4.telesco.pe/file/WXn2mpqFo3_PQDSLXx5xpeRVo0s5vNPuSH6yfq9yh_W_TXkh9lV2JAPxTGHP4zdUsT3PcyYOR4ssud80839028_oH4zWRR6sgx4z8m-_rPlw-o83Mdv_ahny80P85MjJk8X-0bscYnjplyjeM48ku5Nm3AcZ3Ah7HSOONwIOZ6t4q9tP7vHZv6aaFBYJDqqWTI2MTlvv07Vhn6riYPy_zip6ED88rh1NDMnEUyq0xwejHrUwVSR9q9OFBWJxmR-sKSD9N-V0e31zSgwm2GCuC1Rji600mWLK8LLcunYcZBfMo-oXdKcFZeccmawF4lq--RVfQz6A5B14kTuREEUYow.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/AQpJIQO3e489iXD1nWgGEjzhHM7WkRzGhPSG0HMnunI_j9b5wAhB9OQD6H3bR8ryc3GaoMqn3hFCg3UaX3ayXCkqeFZ6TBXws73FuTpskIdl_3fUYvRro5323whz5jnmVdoVh4O5bwgHJrfusmvjsZqz2aj6Eaqfw8GguRVSYRtmNNQbVbI27I68cWhHQX62EXQrtAvoAfKdSjNpg55BdE0dZOxYxkOyuIQUtmVi8hS8INdtxrdS8xUMt0CwHqSgigcgCv74dI6HnVJZjrvgdTNElRuzJgMOebQvrOCFekIc7YfEec9RE5exydK4iOqULZ1pqydhvwugjUxw-tfX_A.jpg" width="400"><br>
 
 «شیرین پنجو»، زن ۳۰ ساله اهل کلاکسر آمل، در جریان سفری به ییلاق چلاو به دست شریک عاطفی خود کشته شد. متهم به قتل این زن بازداشت شده و به ارتکاب قتل اعتراف کرده است.
 هیرکانی و هرانا خبر دادند که شیرین پنجو به همراه شریک عاطفی خود به ییلاق چلاو، واقع در شهرستان آمل در استان مازندران، سفر کرده و دو شب در آن منطقه اقامت داشتند.
@@ -155,7 +397,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-09 17:57:26
 
-<img src="https://cdn4.telesco.pe/file/WONknrUa2qy_QFynumJTsesyplHLytSdpSA3PhsXkbrK8DI8iGlasTUouFBTwL9BJcQp4se63clr_J9Zx44HrGpvygMXsBhANuo6mmyr8yAEEFP7yNOgTF5DXTuTuYtJIHxX7m6N2evVOQ92AOENbYlBhyDG2tzjzMRbjfAphSI9SOnQlY5qptQGNp42VaySE1kjha6rXgs5cdG9z6tgd-V53Rn1oBoFr3CIsS6_s3wBJWfZoIm46uI8lTevdz-05dF6Y4ZwFIQF2Jf493c7NP3cU3X_OwQ60DkxaItYnRSehVTCGiiH1R9ASaKMml2qcort9KneEHVW0wps6DyJ4Q.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/HZZERnj3FGqUVQidHfGcDcZo1pMaXdsq5SOBWdKV7CHqBILb1k_psHZX7F4Vr8h1Tj-MlAz_DOjcMCqMXODP8Ky-LXoMNa2_tfiBrALd6aL6WlKvkFx3hqvb3BqqTyToFoBqtzjlSd93QsuzhnQL2LXaeLYUErB9qSLRhj9DQZ_mRSj70Gs-gVaSeg4U3C6zc98bN7JhnIdOmakvK9T2xw58XW5v1cenk0iru7RYMNAl_b5YfyjXTtq66K2J5Ai3rrEQYOSIp5pc_VR9f_RMBuQuKvI_uH9nHQRwaJDJ5hApF6chnhGBTsCMP3hfi_PC7MHENR6EBYOsOtUbJpI7Bg.jpg" width="400"><br>
 
 اسماعیل دولت‌آبادی‌نژاد و فردی با نام خانوادگی رمضانی‌پور، از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴، توسط شعبه اول دادگاه انقلاب مشهد به اعدام محکوم شدند. این دو شهروند هم‌اکنون در زندان وکیل‌آباد مشهد محبوس هستند.
 به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، این حکم به ریاست قاضی غلامرضا اکبری و بابت اتهاماتی از جمله «اقدام علیه امنیت کشور» و «تخریب اموال عمومی» صادر شده است.
@@ -225,96 +467,6 @@ VahidHeadline
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79407)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-08 20:08:56
-
-<img src="https://cdn4.telesco.pe/file/Kygf9cMzRQXYSiwTiGTch94FkuKmmI4bySMMBu6eURvlxMCI9qvafmBRsaHd9uGU-KhunZxebqW1NaufnnWvXNMTYIR6PsxS6XioFxFYA_D6x24MJeggVxhM9C3hUsXLksoLKgX1xa2kaddbq2kVGDm4p72zrnCAszh9hCihUZKc-rJQxyTjhW7vKIydPqnUQgCHxErz8_HBb3HmtWOJXw-Z-SmoWyDYHaoWsH3KLfs7im2Z6nDafp9G25_LSeEJnVz17MzYh4OXFLHrhvcMMG1GudKmGU7Boxeu5V2H5i9ZlYrSdQO_B0FaTnGDAaOLcoGvAOCtY5z-bQF7sVeDUA.jpg" width="400"><br>
-
-خبرگزاری رویترز در گزارشی اختصاصی فاش کرده است که پنج متخصص چینی در ژانویه ۲۰۲۶، حدود یک ماه پیش از آغاز جنگ اسفندماه، برای نصب تجهیزات پیشرفته در کارخانه یک شرکت هوافضایی مرتبط با صنایع نظامی جمهوری اسلامی به ایران سفر کرده‌اند.
-به گفته منابع آگاه، هدف این همکاری احیای ظرفیت تولیدی آسیب‌دیده در جنگ ۱۲روزه بوده است. وزارت امور خارجه چین در واکنش به این گزارش اعلام کرد که از این موضوع اطلاعی ندارد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79400)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-08 16:57:06
-
-<img src="https://cdn4.telesco.pe/file/L75Ixg5NbtcPtgDMEq_Dv4s5USIqzI0OYrpWXSjKCeJ3KttccOr80XWEAx1vujqJUGtvmIBtT1rIiuoPBGR6X2gBDfVmk3KHZEOQFLhIqwIcb60Kxa6yCmPkukEG1FLUJbrTtlJBbGJ2TMP8Rld1R4TR0icQKogR2UjWV9lmPIvBQKS2QEiiTmHsj4Z0algm3uYjb3v0U6PERpg9tVzD68pxz1OZIAVWVK4Xs50RkfbEylBeVCrykaUhnCcv-FSRF825a7_comcqoD-swfpurPmoJfrk2HZDAgnnYXwiGHWZ6lFFWdn-exD8yyWTXHEYAuSNM5cFNaLX9H9iYreA_A.jpg" width="400"><br>
-
-دولت پزشکیان چهارشنبه ۱۸ آذر را تعطیل عمومی اعلام کرد
-فاطمه مهاجرانی، سخنگوی دولت مسعود پزشکیان روز سه‌شنبه ۱۷ آذر اعلام کرد با تصمیم هیأت دولت تمام مدارس و ادارات دولتی ایران در روز چهارشنبه تعطیل خواهند بود.
-مهاجرانی، شیوع بیماری آنفلوانزا و صرفه‌جویی در مصرف سوخت را دلیل این تصمیم اعلام کرد.
-مدارس بسیاری از استان‌های ایران از هفته گذشته و در پی شیوع آنفلوانزا تعطیل شده بودند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79399)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-08 16:56:10
-
-<img src="https://cdn1.telesco.pe/file/FGEMNeDtP0dE5sh2mRMr5QP1JBacmN0duICQ7ju6SeVyDWPAX_03nkmoVMk-6kAJN0XxDHCrbSJWOVNz-jrD_IfDvv9LycxKTJf2pvDXGEknl6wRuhzyqEx4yPIdqzaJA_imzyhE8dgnBhli7n-bGw7474dq1bIXnLqBInMzcZUZK-6MHsuKvBnhKTjybTW5aTR7mTt2i96KTG3DB_Cdsn5gnEF5ujg03vm_DJUfkYs-XxxG33U1maiM-OU_2xEmZKTHTA-_TLEDN6q6OShMhq-ax9KO2TqUheUD9gTVJDk_QJZ8JqjzM_6q4R0f6RiXzeuA1z95adWhEb9ZRy7Jeg.jpg" width="400"><br>
-
-وزارت امور خارجه قطر روز سه‌شنبه ۱۷ آذر، با انتشار بیانیه‌ای، با محکوم‌کردن حمله به کشتی حامل گاز طبیعی مایع «ام‌صلال»، جمهوری اسلامی را مسئول این اقدام معرفی کرد.
-وزارت خارجه قطر، این حمله را تهدیدی جدی علیه امنیت کشتیرانی، آزادی تجارت بین‌المللی و ثبات عرضه جهانی انرژی دانست.
-در این بیانیه آمده است که حمله، «تشدید خطرناک تنش» و مغایر با اصول حسن همجواری است و تلاش‌ها برای کاهش تنش و تقویت امنیت منطقه را تضعیف می‌کند. قطر خواستار توقف فوری اقدامات خصمانه جمهوری اسلامی علیه کشورهای همسایه شد و تاکید کرد حق اتخاذ تدابیر لازم برای حفاظت از امنیت و منافع خود را محفوظ می‌داند.
-«ام‌صلال» کشتی حمل گاز طبیعی مایع متعلق به شرکت قطری «ناقلات» است. بیانیه وزارت خارجه قطر جزئیاتی درباره محل حمله، میزان خسارت یا وضعیت خدمه ارائه نکرده است.
-@
-VahidOOnLine
-جاسم محمد البدیوی، دبیرکل شورای همکاری کشورهای عربی خلیج [فارس]، حمله به کشتی حامل گاز طبیعی مایع قطر، «ام‌صلال»، را محکوم کرد و آن را «اقدامی آشکار از تجاوز و تهدیدی مستقیم علیه امنیت دریانوردی و عرضه جهانی انرژی» خواند.
-این واکنش پس از آن صورت گرفت که وزارت امور خارجه قطر، جمهوری اسلامی را مسئول حمله شامگاه دوشنبه ۱۶ آذرماه به این کشتی در تنگه هرمز معرفی کرد و خواستار توقف فوری اقدامات خصمانه تهران علیه کشورهای همسایه، منابع و منافع آنها شد.
-البدیوی روز دوشنبه نیز در کنفرانس بین‌المللی «حفاظت از انسانیت در جنگ» در اردن، حملات جمهوری اسلامی به کشورهای عضو شورای همکاری خلیج فارس و اردن و حملات حوثی‌ها به عربستان سعودی و یمن را نقض آشکار حاکمیت این کشورها خوانده و خواستار اقدام جامعه بین‌المللی برای توقف این حملات شده بود.
-شرکت ناقلات قطر، مالک کشتی ام‌صلال، آسیب‌دیدگی این کشتی را تأیید کرده و اعلام کرده است هیچ‌یک از خدمه مجروح نشده‌اند.
-@
-VahidHeadline
-آپدیت:
-وزارت امور خارجه عربستان سعودی روز سه‌شنبه ۱۷ آذر با صدور بیانیه‌ای رسمی، هدف قرار گرفتن یکی از نفتکش‌های متعلق به شرکت «قطر لنقل الغاز المحدودة» (ناقلات) را به‌شدت محکوم کرد.
-ریاض این اقدام را «عملی خصمانه و نقض قوانین بین‌المللی و منشور سازمان ملل متحد» خواند و تأکید کرد که چنین حملاتی امنیت دریانوردی، آزادی تجارت بین‌الملل و ثبات عرضه جهانی انرژی را تهدید می‌کند.
-عربستان سعودی در ادامه این بیانیه، مخالفت قاطع خود را با تداوم حملات جمهوری اسلامی ایران علیه کشورهای همسایه اعلام کرد و بار دیگر خواستار توقف فوری تمامی این حملات و پایبندی تهران به قوانین بین‌المللی و اصول حسن همجواری شد.
-وزارت خارجه عربستان سعودی همچنین بر ضرورت فراهم کردن فرصت برای تلاش‌های دیپلماتیک به‌منظور دستیابی به صلح و حل‌وفصل بحران از طریق مذاکره، در راستای حفظ امنیت و ثبات منطقه و ملت‌های آن تأکید کرد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79397)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-08 16:50:50
-
-<img src="https://cdn1.telesco.pe/file/hXQTYmwYyv9d6N0aK3EpPHZtaUf1w_3O9x-Zf_xmk8FxmsQOU-eMfI891LAJFr2487Pdcuxv5RYMhOOY3nNFhciD3rcZxR8lC_AAxTF62fo8n4nKn_ehCWz1c_3H7NmDqrfTPjs9mixO75mr_vQhbIaim47NS00INnmUKU9VkMwSgd-BGiXow_MxQ9-UkIFyF60kMRFLPBQrPorxAxzwf1oZ61E4CByetAhb2mA-6-3hEo5g4syEO_ngBHO10ZF0gu_Lfo-3mPeebWOCyZE-A574ViMplgQgj6fksFXfvf7b0GXtenI3JdP3TN3LR4kgDfh1LSML5ULfW0LxzkF5Qw.jpg" width="400"><br>
-
-با نزدیک شدن به سالگرد کشتار معترضان در ۱۸ و ۱۹ دی‌ماه ۱۴۰۴، فشارهای امنیتی بر خانواده‌های جان‌باختگان افزایش یافته است.
-احضار به دادسرا، مسدودسازی حساب‌های بانکی و سیم‌کارت‌ها، حذف صفحات شبکه‌های اجتماعی و تهدید به بازداشت در صورت برگزاری مراسم سالگرد، از جمله این فشارهاست.
-شماری از خانواده‌های جان‌باختگان پس از احضار به دادسرا، تحت فشار قرار گرفته‌اند تا صفحه‌های اینستاگرام خود را حذف یا غیرفعال کنند و تعهد دهند که هیچ پست یا استوری درباره عزیزان کشته‌شده خود منتشر نکنند.
-همچنین از برخی خانواده‌ها خواسته شده است از به‌کار بردن واژه «جاویدنام» خودداری کنند و در صورت درج این عبارت بر سنگ مزار عزیزانشان، پیش از سالگرد آن را پاک کنند.
-بر اساس گزارش‌های دریافتی، ماموران امنیتی با مراجعه به منازل شماری از خانواده‌ها، تلاش کرده‌اند آنان را وادار کنند تا عزیزان کشته‌شده خود را به‌عنوان «شهید» معرفی کنند و مسوولیت کشته‌شدن آن‌ها را به اسرائیل و آمریکا نسبت دهند. خانواده‌هایی که در برابر این درخواست مقاومت کرده‌اند، به صدور حکم جلب تهدید شده‌اند.
-@
-VahidOOnLine
-, @
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79395)
 
 ---
 
