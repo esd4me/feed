@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-12 01:20:23 </h5>
+<h5> 🟢 Updated at: 2026-12-12 15:07:53 </h5>
 </div>
 
 
@@ -65,6 +65,10 @@
 دولت ترامپ را در جریان
 آنچه می‌شنوند قرار می‌دهند.
 axios
+آپدیت:
+اسماعیل بقائی، سخنگوی وزارت امور خارجه جمهوری اسلامی، بامداد شنبه ۲۱ آذر در گفت‌وگو با خبرگزاری ایرنا، گزارش‌ها درباره پیشنهاد ارسال دارو از سوی آمریکا به ایران را تکذیب کرد و گفت اساسا هیچ پیشنهادی برای ارسال محموله‌های دارویی یا دیگر اقلام بشردوستانه مطرح نشده است که نیازی به تایید یا رد آن باشد.
+@
+VahidOOnLine
 📡
 @VahidOnline
 
@@ -220,7 +224,7 @@ https://www.iranrights.org/fa/memorial/story/28412/mohammad-jafar-puyandeh
 
 ###### 🔵 Post time: 2026-12-11 04:26:40
 
-<img src="https://cdn1.telesco.pe/file/nbwCxZv4oFaZKQVdRMhAkohX9Lt0gMHveZoTyupw2wxxv0-1g9_54nuJ0upzhzP-59pkekNaUu-MsCdEZ0zZ_hsrQOy_9TGrAA_CkK-CB6F234m91s-ZD-p8kkuwT0aNGFUTvlaoGRx5tDVGHRMlGfQN5HMTQs0SL3rp1btPU03bijjOk9dbNHtsoroPRfoAcguX-3QuqbOyYEePtHpmRVxjPLmhMXVjxLn4NXHtE2D9N9EKByuutTVIhTNOD5VsI6zp1iJkD8UU6SAZKcAyg_9JyRCpWfceUUlan2SI1UNw0dPweqFpx9oHALye50PC23ux6T5tzalBQS8iZ2wwdQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/KzhDV5yiyOPl5FYyuc2V3s9PeCjsWHoMkfF-QQG_5UbT4qDjlg9q9xWtyIKtyFAX1OtHOZR3qMfLeUfJNyXwMfgI_blC34ddI6tmuY3qtxkYYEcMd2nvklRmT7XM-GIJ3o7USL0W8yeL9qdbuHJby-Gd9TthmEwZ0c8XTWUVbi2EWq6tAdYibk7aiz6LhmtHYLG4kvIyVi0LA7BOJjgXVu_GGavE3gcgplRbHGnobQWdCL6S0IFMCFwZc4t2UItoSyD2xLpc2vypX9R5YT8FMnd2XTKdly7wqekMs7E46Ab15ftyH34-oOuma5hU2Vy4MCdW7SpwTy4T8xORkMf5Pw.jpg" width="400"><br>
 
 زمین‌لرزه
 بنا بر پیام‌های دریافتی از تبریز، ارومیه، مرند، شبستر، عجب‌شیر و...
@@ -240,7 +244,7 @@ https://www.iranrights.org/fa/memorial/story/28412/mohammad-jafar-puyandeh
 
 ###### 🔵 Post time: 2026-12-11 03:06:24
 
-<img src="https://cdn4.telesco.pe/file/aEbe8L-g46Z_ShqESc6nsuvrwbATPDY9G3Jb32DhJ8LLYimtJD0RD3s-Nn8kkrd7gy82k_zU88oczwTekt-AY4f-Em64HC2UupOGMwk4GoMerOC6Ejvsl8kvbmhUIgTxq19VQYNKBwVHO0WZfwLwwFJp7gOVZxPCra38V_1GD2cE8OJAh6EaX1k9lQueVL91VMqUy3q5aNqHv1PsaP3qPD-_UfvrRqIeKiyCG5OL7JwydSxyUGdDKeDNexxhFLsitCw9Jlt-Xq72GngsQwH9LhOGDFvK1aYdd7hWwIo4-1dFzzw-IdrpxggEIho977-aWSCzZhDoLFNWYk8FFpg2fQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/AvE8NWjpBg-jNCD2UrSHHlls4wTUTkQmYjpUNCsLQAVWRDQpaqLYH75sUsOrgjeR_r9lyr_us68_29nra7-9TjGVtfSWsFUHpYFNjPyy907KcHqFIbwLD63prW_od8T-3tF8ePvjoJ1uKFdnBoZ_BPf-ipMAgWDaor5RH1vqgGYPDJVWUebzm-TPmpe7SKmtYQD8PlvUzZGPMOKDvTUd7On_-kvKbksGvHcSLeocx2V6CtdOPatCoIVY8e-hRp_Aml0dNLvLNGxb_0ZrPnarj3Wg4SV-Qprt2g-mcV2KPB5nPhQ0rvHC4pfEOzr2slZTDe_KxqY2d0S-l2mTd-cTgg.jpg" width="400"><br>
 
 بنیامین نتانیاهو پس از برکناری از مقام نخست‌وزیری، در نخستین مصاحبه خود به استودیوی شبکه ۱۴، که از رسانه‌های نزدیک به اوست، رفت و گفت: «روز سختی است، اما روز خوبی است.»
 نتانیاهو وعده داد که مسیر بازگشت او به قدرت «طولانی نخواهد بود».
@@ -266,7 +270,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-11 01:39:07
 
-<img src="https://cdn1.telesco.pe/file/o5C15vZBR0Qk2zt43oVMxdpjUPMBvIqwt4BTxbgATRBbhQ-gOLDrMf8Qh3PlMhpqvyrwbZdk2akXWzxTf2DbH2cmi_dtVkAT2tgTHh96PURNck5IxHqIJSavPeDQvz9PQ_SW2PrhwPMkKJL53IRm7uK-nIUdOE2QkLRxC-FRTZodlLub-51V63N0-k9tY04XuYEGmrFelXlGmkBgDMumJ0OZiXlQd1BWWpbwaxLyZaX7bd_fhgRvakK-8LJ0I0iSOwcQLbgi9DrwD1kSCXT0SwobWvYU7o7Td2LoR4M_HkaEWHOqRYjw5n_FT6h4W4HIsb88edNqWiJFPPZlahnX5w.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/S1KsJYwyVZPy2VM8EnPqEK-VmO88LWWKtXtUGBTMtShKHZHWcDR1Jo6jt5YfVnHmq9wTzMBZVUc-ed-I6PigXZG7BhEge9U4h6Kg4qb2T6x_j8_WKqHFt0qyWlGSDjQGoSBgMN4YeKb9GJou53lxL13DxQ-t9ufmwXvSB8n1UWbYk43t09LRjFHBUBshfzLrjcx-_K-rIqZv27aICsrLSNtV-m7vZxFNCxUXts1Je92WLhTGhW3JZqVAkeOARPzGqWlyZtUyTnhOjb_CBv66MzBhimW68wfPp8W8cprL592NPRFRLRCE4J24WL5dOyjCuue2LmAchq1OR33QcFB7nQ.jpg" width="400"><br>
 
 پست یسرائیل کاتز، وزیر دفاع پیشین اسرائیل در شبکه اجتماعی X، ‌خطاب به گادی ایزنکوت نخست‌وزیر اسرائیل
 ترجمه ماشین:
