@@ -3,8 +3,83 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-13 22:10:57 </h5>
+<h5> 🟢 Updated at: 2026-12-14 11:54:14 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-14 07:08:54
+
+<img src="https://cdn4.telesco.pe/file/ZVRPm3h705KnoGg6m9Y4TdfucMSuBdMQRVsh2pgPtr2HsWch8Gkw3i5ynwpimzvCqAMjxqOxWUJbqZ5SMg4SGlWBMvmodJ-AitEDqsmdcSM6jO3gOu29sRaZ_CixNMY0eKs73btVuBkQycgADlPHWn3h5ZAvI62g2Qv6PCUWESRqHt04WEdhtCngb6CD9kAyzvkYtjKk-C_nmRwPRD96RfK6vqmI5ArpA8dvypa9UdWsXpQJX2n6rYFZLKf_VNVwSqfMnLhs0Nh3-luJXh3npmNcczdB3OhLjw3qQrrCXxs_z8MKbEFRC5SZzW_Rf1DFmKd4wwIibMPFuWwLarGTIA.jpg" width="400"><br>
+
+سپاه پاسداران انقلاب اسلامی بامداد دوشنبه ۲۳ آذر با انتشار بیانیه‌ای اعلام کرد که نیروی هوافضای سپاه در حملات موشکی و پهپادی، مرکز ارتباطات و هدایت رادیویی پهپادهای آمریکایی در پایگاه علی‌السالم کویت را هدف قرار داده و منهدم کرده است.
+سپاه اعلام کرد که این حملات در پاسخ به حمله هوایی آمریکا و اسرائیل به یکی از دکل‌های مخابراتی جزیره هنگام در ساعات پایانی شب گذشته صورت گرفته است؛ حمله‌ای که سپاه آن را «ناموفق» توصیف کرد.
+سپاه پاسداران همچنین اعلام کرد که نیروی دریایی این نهاد همچنان به کنترل تنگه هرمز ادامه می‌دهد و هشدار داد که هرگونه تجاوز به حریم هوایی ایران با پاسخی شدیدتر مواجه خواهد شد.
+سپاه در این بیانیه، پهپادهای آمریکایی را به حمایت از آنچه «قاچاق نفت» خواند، متهم کرد و درباره پیامدهای ادامه این اقدامات هشدار داد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79468)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-14 06:25:34
+
+<img src="https://cdn1.telesco.pe/file/tLV_1LToAqkTf3mZ2zeXR8m4HiyMCRDM0kGXN5TP2IOABJZOMyg51x8PZSinw2UxvGjzQooX9F_UNXEuOABNMlxn5MB3LqdacBvIr1FCUtcStFy0uF23B__blUBnN8QBJiFxOWRmO0tIbLQZr5MvvaOZduUtzEeTRV96j7gxsF2uE_wBQwAeoGh_n6m12IaMz-nUm4Yma6Nqi1JpZc-NN3IKUaI1_PgfdMccrhGILH3SmDFwthDW7peufMJ-yEVOzj3yD_JO5XnPxdWqfkGubihIFUnZxqXdO9KKacMfICCiW1uioUbbpK-XK9WFxRGRFbEY_8xHn1JEUT1av2t2ow.jpg" width="400"><br>
+
+اکانت ارتش کویت، ترجمه ماشین:
+پدافند هوایی کویت در حال مقابله با حملات پهپادی دشمن است.
+ستاد کل ارتش کویت اعلام می‌کند که صداهای انفجار، در صورت شنیده شدن، ناشی از رهگیری حملات دشمن توسط سامانه‌های پدافند هوایی است.
+از همگان خواسته می‌شود دستورالعمل‌های امنیتی و ایمنی صادرشده از سوی مراجع ذی‌صلاح را رعایت کنند.
+KuwaitArmyGHQ
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79467)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-14 05:20:21
+
+
+
+دونالد ترامپ در پاسخ به پرسشی درباره احتمال ازسرگیری حملات اسرائیل به ایران گفت که تصمیم‌گیری در این زمینه بر عهده اسرائیل است.
+ترامپ با اشاره به وضعیت ایران گفت: «ایران در وضعیت بسیار ضعیفی قرار دارد. اقتصادشان از بین رفته، ارتششان به‌شدت آسیب دیده، موشک‌های زیادی برایشان باقی نمانده است، پهپادهای بسیار کمی دارند و ظرفیت تولیدشان در وضعیت بسیار نامناسبی قرار دارد.»
+رئیس‌جمهوری آمریکا همچنین درباره گادی آیزنکوت گفت که به اعتقاد او، دیدگاه‌های آیزنکوت به دیدگاه‌های بنیامین نتانیاهو شباهت دارد.
+ترامپ با اشاره به کشته شدن یکی از پسران آیزنکوت و جراحت شدید پسر دیگرش در حادثه‌ای که به گفته او تصادف رانندگی عنوان شده است، احتمال داد که این حادثه تروریستی بوده باشد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79466)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-13 23:20:15
+
+
+
+پست سنتکام، ترجمه ماشین:
+🚫
+ادعا: سپاه پاسداران انقلاب اسلامی ایران مدعی است که امروز پنج کشتی تجاری هنگام عبور از مسیرهای بین‌المللی کشتیرانی در تنگه هرمز با مین‌های دریایی برخورد کرده‌اند. این ادعا نادرست است.
+✅
+واقعیت: تاکنون هیچ کشتی‌ای هنگام عبور از مسیرهای کشتیرانی به‌رسمیت‌شناخته‌شده بین‌المللی در تنگه هرمز با مین دریایی برخورد نکرده است. تمامی مسیرهای اصلی عبور از این تنگه در اوایل سال جاری میلادی توسط نیروهای آمریکایی از مین‌های دریایی پاک‌سازی شده‌اند و همچنان عاری از مین هستند.
+CENTCOM
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79465)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-13 21:59:55
@@ -73,7 +148,7 @@ VahidOnLive
 
 belataklif2000
 📡
-@VahidOnli
+@VahidOnline
 
 [View Post](https://t.me/VahidOnline/79460)
 
@@ -120,7 +195,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-13 17:21:53
 
-<img src="https://cdn1.telesco.pe/file/XcPGuFalH1os_JQvL7NkYIIQFOnXbIYTxqJ5hBo5W4vPLgG76Kxldm3VyI-tJARPH8D1VnykmjtJN9WR_tG55SiT0kq1bjIrbMy57mrkTp43aG2oQlOjMxw3CwfFHB7jZeqflObap9O6fV5baKquMFkXummItATAAuuu9OpMCPNe-xVrpEIgPfp0IDq9guBwpby8fDCIBdQE7QvmJSdOnOzv07t3IhGjGZGvMeDGUkGLQcxy0CTSD4gNkMh4j_GozfKbvHs1iEvLasXZsPNepDLnEhf0gg5CiCoOAKGkDTA7ve7ZYZ9zD6pckeM_OGOVj6QAxsFP2ur85zua_SkZ0Q.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/VdsepPtdwBNybSvfc_wHUdXinXcUyNImXTMd5fsujgsRyfn_9N4MDOPqrwjgW1SxHefQ3h8H0HUPjwkBk8d2wsblillRZLyh0j8idimako0J4CWK8BQbG0AS2-uHFYd4SEAyg16ssfeW1IO5fSnDfLp3sMapKCeP1D13tkpaHRwsjR_UYmGNgtFXLqowa8f0VdcCLKgHopOJoo-48bSOdBxikwH2Ne2gbVVX9J_wYZ2LR6Ld54Uo8Rl_ip-JPxEqiiiQGBHYwqF0fxKEYmSPyC1eGhZxJVjVa2szuYQfKdWp0wsxeoaytGqmYoE1ndAZ5Bu6ym5HTVsNVGRV6tKTkA.jpg" width="400"><br>
 
 یائیر لاپید، وزیر خارجه جدید اسرائیل، در شبکه اجتماعی ایکس نوشت: «ما با حماس، حزب‌الله و قطعاً با ایران خواهیم جنگید، اما هدف ما این است که روزی اسرائیل با همسایگان خود، با لبنان، سوریه و فلسطینیان، در صلح زندگی کند.»
 او تأکید کرد که اسرائیل بدون تردید به دشمنان خود حمله خواهد کرد و آنچه موجودیت اسرائیل را تضمین می‌کند، نه سخنرانی‌ها در سازمان ملل، بلکه قدرت ارتش این کشور است.
@@ -188,7 +263,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-13 08:35:44
 
-<img src="https://cdn4.telesco.pe/file/aU3xdpKPsooTFO2p9tduFrYPOEiykXZx57J9yIU9FdNe_7ussKfh8CYfc9r1VH5ga8aOoGWO68k-bi7a7W108xcQ4Bf1UvS0xXe8Uq1URILwr2uA0cWG1W7Mjsg49Q9-MBNSqnHiFuYCxrAco9w-NG4RCxts8VjKFvEWxwjlcEyq_eVQML3k0nm2BOB8CCCY2hkBVK14kjrpXxqcvy8kvohBTAVA58sRTnXJKAh8M_7MpaZ_mqVrRinD8kIqNlZ-puQHarvDi1a3He72jBKQkCeffaxpQOV1ZOTMW9o52sCY0mhemyGKij5Wc3KqneB1DseTOcfJM7OYJsgL6pEZKQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/aM112FcCBQ6R-zT320YIhPS-B7qoc2bVXk1y-TH0JCqaayN3T-pBsO6Ul5FWBhjWbPJet1h15xnF3aRzFe7QtfhtaRyvNDWTJawnNaNdS_GtfhaxJhfIQwvUQtexqaM1h47u7cEcv5OXl38b_avADZ7fx47Koctkgv93frBkNXYppg2_ARL_uN34r_V53BRtBNaeRe2k115-WBcnfyGmj-r9UwZlRYEnLy3ztEQlgrIZq7ipZZqrqWF5EvvanBSta8kXUDIbHugY1ia1in6llzNz6STOyZWv0ceVn_e32wLEEOfqONtG1OVoPms5ZU4SxtoX0bdgjFKdUDH1_slBqg.jpg" width="400"><br>
 
 به گزارش شبکه خبری «آی۲۴»، تجمع اعتراضی در تل‌آویو علیه دولت جدید اسرائیل به ریاست گادی آیزنکوت، شنبه‌شب ۲۱ آذر به درگیری با نیروهای پلیس و بازداشت ۳۰ معترض منجر شد. به گفته پلیس اسرائیل، ماموران برای متفرق کردن معترضانی که بزرگراه ایالون را مسدود کرده بودند از ماشین‌های آب‌پاش استفاده کردند و در جریان این درگیری‌ها چهار مامور پلیس زخمی و به مراکز درمانی منتقل شدند. تصاویر منتشرشده همچنین نشان می‌دهد ایتامار بن‌گویر، وزیر پیشین امنیت ملی اسرائیل که در این تجمع سخنرانی کرده بود، با نیروهای پلیس درگیر شده است. همزمان بنیامین نتانیاهو با حمایت از این تظاهرات، دولت جدید اسرائیل را «خطرناک‌ترین دولت در تاریخ این کشور» توصیف کرد و گفت: «تازه شروع کرده‌ایم. به انبوه مردم اسرائیل که امروز به خیابان آمدند افتخار می‌کنم. امشب مبارزه برای بازگرداندن کشور اسرائیل به ملت یهود و شرکای وفادارش آغاز شد.»
 @
@@ -197,33 +272,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79449)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-12 17:54:28
-
-<img src="https://cdn1.telesco.pe/file/ewpB8Ko1Oh0ifqRvaztiUurW0IZyrV3o_-Su409_WQl3Pfm3O-sQcXFQWjH5sBA2jq62KaDN9kL3qcLSsPOSDuxp7gauiRemA3RPuwtO34aQ-NafdVu0zzGDGqKpQFbP_uoiv3AVgf__qA3rE8NgeZuFHUKcgmzexdflA9SpbRLxZNCt8ZcQfwke6-y8wBnKdLLVc1ZMZUz31pIfvmwPsLc1rug4l5SacJlGNNb2NqohZNPoWku-D7k7k4A1O-43xD3EPt-K9WOQjid-IN7u6yEXgK-puthisoLkbs3Ni141luhD7U_vLRgavcqqskntF9IP9aBOQxUQsKGAlg45tA.jpg" width="400"><br>
-
-رسانه‌های ایران از درگذشت رشید مستقیم، خواننده پیشکسوت موسیقی ایرانی و از نخستین هنرمندان تاریخ تلویزیون ایران، در ۹۵ سالگی در آمریکا خبر دادند.
-رشید مستقیم در سال ۱۳۳۸، در نخستین سال‌های فعالیت تلویزیون ایران که به ابتکار حبیب‌الله ثابت، معروف به ثابت پاسال، راه‌اندازی شده بود، مقابل دوربین آواز خواند و نامش به‌عنوان نخستین خواننده تلویزیون ایران ثبت شد.
-از شناخته‌شده‌ترین آثار رشید مستقیم، ترانه محلی مازندرانی «رعنا» با تنظیم علی تجویدی و کلام عبدالله بهزادی است که از طریق برنامه «گل‌های صحرایی» به شهرت رسید.
-@
-VahidHeadline
-نام رشید مستقیم با نخستین سال‌های فعالیت تلویزیون در ایران و برنامه «بزم سخن» پیوند خورده است؛ برنامه‌ای که از سال ۱۳۳۸ تا ۱۳۴۲ بیش از ۲۰۰ قسمت آن به‌صورت زنده پخش شد.
-در هر قسمت از این برنامه، آثار یکی از شاعران ایرانی معرفی و با اجرای آواز و موسیقی همراه می‌شد. داریوش صبور، حسن ناهید، رضا وهدانی، عبدالکریم مهرافشان و محمد موسوی از جمله هنرمندان و چهره‌های فرهنگی همکار این برنامه بودند.
-کامبیز محمودی، از مدیران وقت تلویزیون ایران، از این برنامه به‌عنوان نقطه عطفی در معرفی شعر و موسیقی ایرانی به عموم مردم یاد کرده است.
-رشید مستقیم مدتی نزد ادیب خوانساری آواز آموخت و با اجرای ترانه گیلکی «رعنا» با تنظیم علی تجویدی و کلام عبدالله بهزادی به شهرت رسید.
-@
-VahidHeadline
-عکس آخر بالا رو سه سال پیش ازشون گرفته بودم. چند ثانیه پیش از
-این توییت
-.
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79444)
 
 ---
 
