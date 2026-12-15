@@ -3,13 +3,130 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-14 11:54:14 </h5>
+<h5> 🟢 Updated at: 2026-12-15 09:25:23 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-15 01:09:40
+
+
+
+ترجمه ماشین:
+ترامپ: خب، من با آن گفته موافقم. همه جنگ‌ها باید پایان یابند. از این حرف خوشم می‌آید. اما گاهی باید برای پایان دادن به یک جنگ، وارد جنگ شد.
+برای مثال، در مورد ایران، آنها نباید سلاح هسته‌ای داشته باشند. ما ضربه بسیار سختی به آنها زدیم. آنها دیگر آن کشور سابق نیستند. کشورشان با آنچه شش ماه پیش یا یک سال پیش بود، بسیار فرق کرده است. علاوه بر این، ما به آنها ضربه زدیم.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79474)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-15 01:04:06
+
+
+
+محسن رضایی، دبیر شورای عالی امنیت ملی در جمهوری اسلامی، شامگاه دوشنبه ۲۳ آذر ۱۴۰۵، دونالد ترامپ، رییس‌جمهور آمریکا و گادی آیزنکوت، نخست‌وزیر جدید اسراییل را تهدید کرد و گفت در صورت آغاز جنگ از سوی آمریکا، تهران ترامپ را «به خاک سیاه می‌نشاند».
+رضایی در مصاحبه با صداوسیما گفت: «ترامپ مطمئن باشد اگر جنگ بعدی را آغاز کند، او را به خاک سیاه می‌نشانیم.»
+او همچنین نخست‌وزیر جدید اسراییل را تهدید کرد و گفت: «اگر نخست‌وزیر جدید اسراییل اقدام نظامی انجام دهد، بلایی بر سرش می‌آوریم که دولتش ساقط شود؛ همان‌طور که دولت نتانیاهو ساقط شد.»
+دبیر شورای عالی امنیت ملی جمهوری اسلامی درباره احتمال مذاکره با آمریکا نیز گفت موضع تهران تغییری نکرده و واشنگتن برای بازگشایی تنگه هرمز باید هفت شرط جمهوری اسلامی را به‌صورت مکتوب و عملی بپذیرد.
+رضایی همچنین مدعی شد ستاد کل نیروهای مسلح به نیروهای مسلح دستور داده است در صورت نزدیک شدن ناوهای آمریکایی به فاصله‌ای مشخص، بلافاصله به آن‌ها حمله کنند.
+@
+VahidHeadline
+محسن رضایی در یک گفت‌وگوی تلویزیونی گفت:
+ما محاصره را هم نوعی جنگ می‌دانیم، پس در حال حاضر هم در جنگ قرار داریم.
+ترامپ مطمئن باشد اگر جنگ بعدی را آغاز کند، او را به خاک سیاه می‌نشانیم.
+نیروهای مسلح ما الان قادرند پرنده‌های دشمن را سالم روی زمین بنشانند و در اختیار بگیرند.
+پس از خروج ترامپ از توافق اسلام‌آباد تصمیم گرفتیم از خوش‌بینی دست بکشیم و دور باطل مذاکره و جنگ را به اتمام برسانیم.
+اگر آمریکا دوباره جنگ را آغاز کند، از همه مرزهای جغرافیایی عبور خواهیم کرد.
+@
+VahidOOnLine
+اگر جنگ فراجغرافیایی و فرامنطقه‌ای شود، یک بحران اقتصادی بزرگ در آمریکا و اروپا پیش خواهد آمد.
+همین جنگ در تنگه هرمز، وضع تورم، نرخ سود بانکی و بازارهای مالی آمریکا را به این روز بسیار بد انداخته است.
+ما نمی‌خواهیم به مردم آمریکا و اروپا فشار اقتصادی وارد شود و در تنگنا قرار بگیرند، اما برای دفاع از خود مجبوریم اقداماتی انجام دهیم.
+@
+VahidOOnLine
+عملیات شکستن محاصره آغاز شده است و ما این محاصره را نوعی جنگ می‌دانیم.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79473)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-14 21:39:10
+
+<img src="https://cdn1.telesco.pe/file/GDmLxw_Oe0-coopEc_CoY_1VPd7uegSO5I2aTlRoTTagcLbiKA0XGhLk3qDlF5Ry_Y8nswkvsr_IZwZifNR0Fru0U0iKxwtU2U2P7qIMdCjsva48u-116Z38DpUo4KV189puc5LUaO8ORhgjYDWURqnvvfmDgk1mUckATHFYDJ2ULBhfze0PR0dUyNJJwk_mTm2BzZARa-i_L118cA3I-aaqo04tv12n5I0eDG5Bg9ew52NXwP-LdpFT-4HwB-d-YGF2eZUL-J3HV4etqWcVwTRXvqIno80Hl53lphRJsFHphjOtWI_mMXOCFxWLnlA3Uc6LQgiw23_AEV9dcH0lEw.jpg" width="400"><br>
+
+رئیس‌جمهوری آمریکا روز دوشنبه ۲۳ آذر در آغاز نشست رهبران گروه ۲۰ در میامی گفت دولت او در حال مقابله با تهدیدهای مشترک علیه ثبات و شکوفایی بلندمدت جهان است و جلوگیری از دستیابی جمهوری اسلامی ایران به سلاح هسته‌ای را یکی از این اقدامات دانست.
+دونالد ترامپ گفت: «تحت رهبری من، ایالات متحده همچنین در حال مقابله با تهدیدهای مشترک علیه ثبات و شکوفایی بلندمدت سیارهٔ زمین است، از جمله با اطمینان از اینکه ایران هرگز به سلاح هسته‌ای دست نخواهد یافت.»
+او با تأکید بر اینکه قدرت تخریبی سلاح‌های هسته‌ای بسیار زیاد است، گفت: «ما هرگز نمی‌توانیم به ایران اجازه دهیم سلاح هسته‌ای داشته باشد.»
+ترامپ در ادامه افزود: «همان‌طور که احتمالاً دیده‌اید، ما در قبال ایران بسیار خوب عمل می‌کنیم. اما فلسفهٔ این موضوع بسیار ساده است: ایران نمی‌تواند سلاح هسته‌ای داشته باشد.»
+رئیس‌جمهوری آمریکا همچنین گفت ممکن است برخی از رهبران حاضر در نشست با این موضع موافق نباشند، اما دستیابی ایران به سلاح هسته‌ای قابل قبول نیست.
+@
+VahidOOnLine
+محمد بن سلمان، ولیعهد عربستان سعودی که به صورت مجازی در نشست رهبران گروه ۲۰ شرکت و سخنرانی کرد بر ضرورت عادی‌سازی روند عبور و مرور کشتی‌ها در آبراه‌های حیاتی منطقه از جمله تنگه هرمز تأکید کرد و خواستار بازگشت وضعیت به شرایط پیش از جنگ شد.
+@
+VahidOOnLine
+دونالد ترامپ در پایان حضور مجازی بن سلمان با آرزوی سلامتی برای ولیعهد سعودی گفت: «در امان باشید. ما در کنار شما هستیم.»
+@
+VahidOOnLine
+بلومبرگ دوشنبه ۲۳ آذر به نقل از سه منبع آگاه گزارش داد مقام‌های عربستان سعودی برای خرید حداکثر ۴۸ جنگنده اف‌ـ۳۵، «نامه پیشنهاد و پذیرش» را امضا کرده‌اند.
+به گزارش بلومبرگ، امضای این سند آخرین مرحله پیش از آغاز مذاکرات قراردادی با شرکت لاکهید مارتین، سازنده جنگنده‌ها، و آر‌تی‌ایکس، تامین‌کننده موتور آن‌هاست. ارزش بسته فروش ممکن است به ۲۴ میلیارد و ۳۰۰ میلیون دلار برسد، اما قرارداد نهایی هنوز امضا نشده است.
+واشینگتن پیش‌تر در سپتامبر، طرح فروش احتمالی این جنگنده‌ها را به کنگره اطلاع داده بود. شمار جنگنده‌ها و برآورد ارزش بسته در سند رسمی آمریکا نیز آمده است.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79471)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-14 18:52:04
+
+
+
+دونالد ترامپ، رئیس‌جمهور آمریکا روز یکشنبه ۲۲ آذر در اظهارات تازه‌اش در پاسخ به سئوالی درباره احتمال حمله اسرائیل به ایران گفت: «تصمیم در این باره به خودشان مربوط است اما ایران در وضعیتی بسیار ضعیف‌ قرار دارد».
+ساعاتی پیش از این اظهارات، یک مقام ارشد اسرائیلی خبر داده بود که گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، قرار است در هفته پس از ۲۰ دسامبر (۲۹ آذر) در فلوریدا با رئیس‌جمهور آمریکا دیدار کند.
+یک مقام آمریکایی در گفت‌وگو با خبرگزاری رویترز برگزاری این دیدار را تأیید کرد و گفت که این ملاقات در مارلاگو در پالم بیچ برگزار خواهد شد؛ جایی که رئیس‌جمهوری آمریکا تعطیلات خود را در آن سپری می‌کند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79470)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-14 18:51:09
+
+<img src="https://cdn4.telesco.pe/file/IA31UyhKJNdQ0yd_r66rxpZSgsjaUBCSEA3RS1O8UJPSJ9_dZJLEYGkCaW_7NG-Ta3gYwV0V6b9bt1SEUhm7jN0NsL6tixb9Yq52SCvVmEaaYYJWvADL3DLPVzQtLNsmrnMmXhzNt0RiUAaDy26K_T_c6UmTjeByV5BEUBEM7FFqEjx6tXSaS-no2uYMvuCK2msy-0l2SxAx0dO41jeDvf3vKnPocV7SN2mWIT6qGdIPe_E7zE_Y--mduqRCroy5uDBAcQowXbc6M3Jbe1pCnarGBQ32knhMb10TxqJ_Ek6a0Aq5YbSm61sHDzD2JsjmWjgj_MeDE0MI-usRhf1U2Q.jpg" width="400"><br>
+
+نسیم غلامی سیمیاری، زندانی سیاسی و از بازداشت‌شدگان مرتبط با خیزش «زن، زندگی، آزادی»، پس از تحمل سه سال و هفت ماه حبس بدون برخورداری از حتی یک روز مرخصی، با تودیع وثیقه ۱۰ میلیارد تومانی از زندان اوین آزاد شد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79469)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-14 07:08:54
 
-<img src="https://cdn4.telesco.pe/file/ZVRPm3h705KnoGg6m9Y4TdfucMSuBdMQRVsh2pgPtr2HsWch8Gkw3i5ynwpimzvCqAMjxqOxWUJbqZ5SMg4SGlWBMvmodJ-AitEDqsmdcSM6jO3gOu29sRaZ_CixNMY0eKs73btVuBkQycgADlPHWn3h5ZAvI62g2Qv6PCUWESRqHt04WEdhtCngb6CD9kAyzvkYtjKk-C_nmRwPRD96RfK6vqmI5ArpA8dvypa9UdWsXpQJX2n6rYFZLKf_VNVwSqfMnLhs0Nh3-luJXh3npmNcczdB3OhLjw3qQrrCXxs_z8MKbEFRC5SZzW_Rf1DFmKd4wwIibMPFuWwLarGTIA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/iaOtdmpHb1zQh0IE0CBd-RmWK5AF5tXTtpXm2vpOMrymWBA4eY-TaPyg3Nd6rhM6kzH6UFrJySNRIB4JszKDjDWVfeZP3vBFY0RYn6oUpRLjOy-XzG1DPSwcC98UVdF1XJkMySYd4bWcR_6oODhzTEoRnEYMEQfL9yczwaGzSE1qnIXMFxF3qBLx5rnyHVaWV-8oNxDP4ADVccHCtYpTwAY0Hrq7pY7Gv4EPWiBwuV9RDdfEcKqAIBtY6HADjmUwg_ogM8ZneL3LvpBX3XSWFRbrkfFk8FPxDFulcwaKXkXviIWP2jdM_2uaADwnrDIBXKBs2oORUTC0vVPNh-BGBg.jpg" width="400"><br>
 
 سپاه پاسداران انقلاب اسلامی بامداد دوشنبه ۲۳ آذر با انتشار بیانیه‌ای اعلام کرد که نیروی هوافضای سپاه در حملات موشکی و پهپادی، مرکز ارتباطات و هدایت رادیویی پهپادهای آمریکایی در پایگاه علی‌السالم کویت را هدف قرار داده و منهدم کرده است.
 سپاه اعلام کرد که این حملات در پاسخ به حمله هوایی آمریکا و اسرائیل به یکی از دکل‌های مخابراتی جزیره هنگام در ساعات پایانی شب گذشته صورت گرفته است؛ حمله‌ای که سپاه آن را «ناموفق» توصیف کرد.
@@ -28,7 +145,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-14 06:25:34
 
-<img src="https://cdn1.telesco.pe/file/tLV_1LToAqkTf3mZ2zeXR8m4HiyMCRDM0kGXN5TP2IOABJZOMyg51x8PZSinw2UxvGjzQooX9F_UNXEuOABNMlxn5MB3LqdacBvIr1FCUtcStFy0uF23B__blUBnN8QBJiFxOWRmO0tIbLQZr5MvvaOZduUtzEeTRV96j7gxsF2uE_wBQwAeoGh_n6m12IaMz-nUm4Yma6Nqi1JpZc-NN3IKUaI1_PgfdMccrhGILH3SmDFwthDW7peufMJ-yEVOzj3yD_JO5XnPxdWqfkGubihIFUnZxqXdO9KKacMfICCiW1uioUbbpK-XK9WFxRGRFbEY_8xHn1JEUT1av2t2ow.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/Teb2-Y5p8z8IjBTtHxpwI3HzC3Jnv3OyRGzldMYIUn1qEwMQuS7PioWQMqHmncDX1Ou6lNq06yagU_I_EWKCUi12Iy_jcgnpBwJto-7WyGL3I16doWVqfPgxjAYTAv1nOwpsljc38Q682pSPSAJyEXbM1JdGfE4VhYyIgOA8fL9G1yhCZDjjLG4w-hZtg4otzIofahTdK6ru4iZb3nxhn4VEtfFBfzWwovZDXELgcPxjGFP78vQlcn_VH0-l8hRdUZXjTaF12e8zAXoFBQK4wt9fEPuq6eMbkdd0Y_aeK6QRkkDjgvTdB1VleRWJthzcBGE1c1CAuAgGgOzeTv5EEA.jpg" width="400"><br>
 
 اکانت ارتش کویت، ترجمه ماشین:
 پدافند هوایی کویت در حال مقابله با حملات پهپادی دشمن است.
@@ -84,7 +201,7 @@ CENTCOM
 
 ###### 🔵 Post time: 2026-12-13 21:59:55
 
-<img src="https://cdn1.telesco.pe/file/JIodkMfE96sNugwaMXJ4Q72sxxMkAyrSY1DbNFNnqHeAQ94LhBF38GTpIvoed-11doqL7lH0vnAQOq-182ZSgAZqreotfmpKokbGPu6ArPd8YjorrvpXGfOq79-boxxDvG5h8MT3w1DR-mQ__LL4HDlyxqtj-Zn77P9okWOYjzgCforD_yDvtdDQUmJ7ozZ0SERW1DzRf7h2yTYKfS43yGYeNuweZ21j-L34oen-lw0Wguz7iIt1wOBY0-mGq9OB6_IyTQecmy4orcJC2Ia7MOMreR62VSM1bH398oUTf-nYr9WAzJiUaAFOJiUhHcox_CW5V63fKSjanK-2rnhlcw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/q_me1L3rsT_rsxIrq8U1PgB6E3EGRxidswtdmNEIIO-zwo2kwCH8x55QRq95azvrZWL1fZKPcSOqp_bS0R2xKNdWHrvn_m9BUaxNMQYXJxMjOL7jx1Q7DSUkO3LYiYPSAD5MAefIHe64UoL4jmdANX_Nwb3bnCQKOWIj58PH7ZiqEV4_Dr7I5HYc2SzaO9S0r1PxakK3TISh5VG4ICuqyFhdvEnjS1DLwfEvFgOlGxDoLbu9ekPgJEZGduOQUtjiGQVD6vsTzt7VN1PII3eaaCw_ElTkbc5rvLO56L6FgGd7-U6o6PsnVZrBas2cH180qMrdnfWfsUowCglZVj-ibQ.jpg" width="400"><br>
 
 تارنمای خبری آکسیوس روز یکشنبه ۲۲ آذر به نقل از یک مقام ارشد سعودی گزارش داد که شاهزاده خالد بن سلمان، وزیر دفاع عربستان سعودی، قرار است امروز در شهر میامی با دونالد ترامپ، رئیس‌جمهوری آمریکا، دیدار کند و از او بخواهد تنش‌ها با ایران را کاهش دهد.
 بر اساس این گزارش، شاهزاده خالد بن سلمان حامل پیامی از شاهزاده محمد بن سلمان، ولیعهد عربستان سعودی و برادرش، برای ترامپ است. او همچنین قرار است با مارکو روبیو، وزیر خارجه آمریکا، دیدار و درباره تحولات منطقه‌ای و همکاری‌های دفاعی و نظامی دو کشور گفت‌وگو کند.
@@ -102,7 +219,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-13 18:55:06
 
-<img src="https://cdn1.telesco.pe/file/Q-xOcTrkRac-MkerGB9b8-TC70PDlhSSXrxGeaNnf3vPWcJE5L-NVe_q-baH7exRxIn3e6Yb7iUQVBAVRGGVNMFnd0tYDWe5l1TMOTUq7SaBDJNERpzcKcTd8eGhoa8FGY6kP2imml33gqQ2Ix2eiRKBHqwcciYymYGbGVMI8VUvfvpCPwvQPotAWAs8BKHFKIR2PDvkhjX_pfzAuJ7p95beOFpJGRpIiIX_dU9YrVI9p77TuzorQCA-eutCs2RBCSydTof7pOiz-9MwedBkVxtrBKahyNdB-kMaEQzzJt8WEahO9Ev-SXhSofMBLSa4hr8ALdg2SMNpXGIuv4ya0Q.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/VEC7mPV9ysVaXcqS9hg5XGLUjILnaxtwnH1uAfM--F-7lAw771Mg7J8g1rGP-WrmbS5VEf-QtSWdRem2pYtqDzpb8aVlMDEkvnsiHraDvMthomxfxzWNG6xmUKsAY93VsSkyMvyodPiGV-zaIlSXJpKsgPl4-IUTA80R2X8ly4AujhJngHmNUCOjqiILcV4s3xAeIAPNFjOSa6bN8LI6HTuTpZZClBUjV9npHehLDV0ht19PYsZenFMRKUAmo0520JhmU-ftrEmqWMjvzgguWp05tlIF4EcN0upcg2sGhQYC8fPC_QgCbmk2iQmHfLR9Iuuc9Yvu0sBDbdxTEx17Jg.jpg" width="400"><br>
 
 بازداشت «مهری طالبی دارستانی» از حامیان حجاب اجباری
 میزان، خبرگزاری قوه قضائیه، می‌گوید «م - د، فعال فضای مجازی» به دلیل «عدم رعایت قرار نظارتی قضایی که چندین مرتبه به وی تفهیم شده بود»، بازداشت شده است.
@@ -118,6 +235,10 @@ VahidOOnLine
 مهری طالبی دارستانی، از حامیان حجاب اجباری و از مسئولان پیشین ستاد امر به معروف و نهی از منکر و از مطرح‌کنندگان طرح جنجالی «کلینیک ترک بی‌حجابی» است.
 @
 VahidOnLive
+آپدیت فردا: آزاد شد
+مهری طالبی دارستانی، رییس پیشین اداره خانواده و حجاب ستاد امر به معروف و نهی از منکر تهران و از حامیان حجاب اجباری، یک روز پس از بازداشت با تودیع وثیقه آزاد شد.
+@
+VahidHeadline
 📡
 @VahidOnline
 
@@ -175,7 +296,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-13 17:24:49
 
-<img src="https://cdn4.telesco.pe/file/PG7CMCY2I02D_PQyNHyUUrxX6PGDPIAaKGS3Iwc-ZtNK1NinnaSkHx2W6onHLOkPXenOB1zee4gy80iUunRPwojbVupjPApkgM28OLb7XcT7h3ZlFF_Z4JwCzzPMbPyVqosKcLM4MTUAFJE9NxMXxqbZ6NhsbLoOJM2oO6TS_aWT_e1txQ5e3BeOZMTxz-ISDtZbkza-9oUmZfkbasoM1Zahqts4WZybDzsraeQYMHwTrBXt6CuxEExM1KaQvC3Z05sPywS1SfXkUEGNWzxmzpO5PlHt6oFezEW4wzjZ6QDyg8xIMYRYV3QY-Q3HA59GajguD4_rV0d0WUZSrv491Q.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/u1sax42AWsgRP9aimVN8mQMUA-gg0YUd_TrloldVwC_S9k4TWXa2TJ30zBv7DGpoxi2EkwBr5nIQsxVZ7TGnkQmVsICLdTFnvpeo39DmIlujpfc2tFq2fQAbxLKMqclPiv7heN-dv3aaaRU3NzRLJ_88UZZ232Wz7F88umMFtyIO3791V3pkNwhMHQVW1RxXWbuUWCNieocryTd5MCQ8I-1jdJf41cvBssiACqj1MEzZ-vb-4YglhslZ_KfPowHCH_tSC92PcTDOa40xqrnq6TKJzQGwcSPU5LIV8ltxFl9zd6a7rUWii4KXYWb0COi707BSujLdTTGMLx2eWw8jUg.jpg" width="400"><br>
 
 به گزارش رسانه‌های ایران، گاز ایران‌مال، بزرگ‌ترین مرکز خرید ایران و همچنین مرکز خرید پالادیوم در شمال تهران قطع شده است.
 دلیل آن «عدم رعایت الگوی مصرف» عنوان شده است.
@@ -195,7 +316,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-13 17:21:53
 
-<img src="https://cdn1.telesco.pe/file/VdsepPtdwBNybSvfc_wHUdXinXcUyNImXTMd5fsujgsRyfn_9N4MDOPqrwjgW1SxHefQ3h8H0HUPjwkBk8d2wsblillRZLyh0j8idimako0J4CWK8BQbG0AS2-uHFYd4SEAyg16ssfeW1IO5fSnDfLp3sMapKCeP1D13tkpaHRwsjR_UYmGNgtFXLqowa8f0VdcCLKgHopOJoo-48bSOdBxikwH2Ne2gbVVX9J_wYZ2LR6Ld54Uo8Rl_ip-JPxEqiiiQGBHYwqF0fxKEYmSPyC1eGhZxJVjVa2szuYQfKdWp0wsxeoaytGqmYoE1ndAZ5Bu6ym5HTVsNVGRV6tKTkA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/kJv2M4FvpYTP37QKn2MSpOG2gumc1pCx9V8c8MixV1A6-Wdn2rgYYYdI4A3DvdxQ11fa3ll_KjtAhH3ZcQf0z1X7KCWp-RirO2I-3YWXQPG7gn7nnuiW9g0wSclxchRXYpf0B5CwLkBsuJTp_E0kQODVmmRuIaw4o503zCXjyWfQRFi1zD8liK15m6QnF9c7V17LFW0wrSrSMtnVzLwlF5cZv8sc1IWZIj12A-2xB02OMKZBaadWzPnwLzZPbDMO9TggLK7qtihbAjR1pbFC13CMVYGyZz5zbqoUkfu0ergS6KU87zsAJoZbyYQlA1_Il6niGUlkUe-5R6aPay2fvw.jpg" width="400"><br>
 
 یائیر لاپید، وزیر خارجه جدید اسرائیل، در شبکه اجتماعی ایکس نوشت: «ما با حماس، حزب‌الله و قطعاً با ایران خواهیم جنگید، اما هدف ما این است که روزی اسرائیل با همسایگان خود، با لبنان، سوریه و فلسطینیان، در صلح زندگی کند.»
 او تأکید کرد که اسرائیل بدون تردید به دشمنان خود حمله خواهد کرد و آنچه موجودیت اسرائیل را تضمین می‌کند، نه سخنرانی‌ها در سازمان ملل، بلکه قدرت ارتش این کشور است.
@@ -216,62 +337,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79453)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-13 17:20:55
-
-<img src="https://cdn1.telesco.pe/file/hjiVqOaC0zUJjw8zmO3u5khZBC3_WMfIiCYtnurF_4KUcC-cPNW76cnnsczT-sF3GunuAl6JkUBdOb8-q7i83p14nE30FDdm21_4UwofocKTNDp9x_PG0FxL3yKIOumWVZCZlXEcJ87WfIphOOzI9wFm__BJ9RcghxeloMzE0nAMZjDBFovUrHA624wI-zGJCI0s3EtJU63bncl8u0Ln-E5Hdeg1zeGztFkDao6509sW8xQqJ7Y4pT0RQMcUlK0LXG48LArQAIXSCv-fqe58W6vAq-P_V5SKk-Yazw_4iu9gUltu6VJQ1M5mK_p0JGIIHGnK5L09qlgtogZkssRXvQ.jpg" width="400"><br>
-
-مجتبی خامنه‌ای، رهبر جمهوری اسلامی، در پیامی مکتوب اعلام کرد طرح موضوع مرجعیت تقلید او را به صلاح نمی‌داند و «به دلیل اشکالاتی» حاضر به پذیرش این جایگاه نیست.
-در پیامی که روز شنبه ۲۱ آذر در وب‌سایت رسمی او منتشر شد، آمده است که شماری از روحانیون و گروهی از مذهبیون در هفته‌های اخیر از سر خیرخواهی، موضوع مرجعیت مجتبی خامنه‌ای را پیگیری کرده‌اند، اما او با این درخواست مخالفت کرده است.
-در این پیام، حضور چند تن از مراجع تقلید باسابقه و معتبر که به گفته او صلاحیت پذیرش این جایگاه را دارند و به فعالیت در این زمینه مشغول‌اند، یکی از دلایل مخالفت با طرح موضوع مرجعیت عنوان شده است.
-مجتبی خامنه‌ای در بخش دیگری از پیام خود تاکید کرده است که حتی در صورت نبود این مراجع نیز به دلیل «اشکالات دیگری» حاضر به پذیرش مرجعیت نبوده و در آینده هم نخواهد بود.
-در پایان این پیام همچنین از مقلدان علی خامنه‌ای، رهبر پیشین جمهوری اسلامی، خواسته شده است برای ادامه تقلید از او به فتوای مراجعی مراجعه کنند که این کار را مجاز می‌دانند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79451)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-13 17:19:59
-
-<img src="https://cdn4.telesco.pe/file/vN0Zv3Txuo0V776s_r5kuyHTv0Ded3YSgkwuqyiPwVcHlIw4LSNYLVwKNv95OzpTczISuVuDle8-jczzXKFl_v_cDjacDFOHwCE1Xb6aY5dPo22X-fGVYfXXevXDI71ZYENEB9Nkcy4OaLVbXxEX2_1yj80O2-dXQv2VhNbPibvc94NGH0FWVvnZocf8EVJKGvUX0rGg3sP8K_Q932Xssjww9MOrbpDq5jVM5RA9bXgBU1bMxVSV4mOZSVu0VPMfClTGWghEGVqcdKZqdsC5jOqFJsYSQ8ZTN_CfArZ43owPoKooWAcjqRqWAVeHrh7ctIoqzg7JsS6LSSHIjQFSXA.jpg" width="400"><br>
-
-رئیس سازمان اورژانس کشور از افزایش ۲۵ درصدی موارد مسمومیت با گاز مونوکسید کربن در پاییز امسال خبر داد و اعلام کرد از ابتدای فصل پاییز تاکنون، هزار و ۷۵۵ نفر در ایران دچار مسمومیت با این گاز شده‌اند که ۱۰۴ نفر از آنها جان خود را از دست داده‌اند.
-بر اساس آمار اعلام‌شده، تنها در ۱۰ روز گذشته ۷۴۳ نفر دچار مسمومیت شده و ۴۷ نفر جان باخته‌اند.
-به این ترتیب، بیش از ۴۲ درصد موارد مسمومیت و ۴۵ درصد مرگ‌های ناشی از استنشاق مونوکسید کربن در پاییز امسال، تنها در ۱۰ روز اخیر ثبت شده است.
-بر اساس آمار پیشین وزارت بهداشت که روز جمعه ۲۰ آذر منتشر شد، ۷۹ درصد موارد مسمومیت و ۷۴ درصد مرگ‌های ناشی از مونوکسید کربن در منازل مسکونی رخ داده است.
-همچنین نقص در لوله‌کشی و اتصالات بخاری و آبگرمکن، عامل ۹۲ درصد موارد مسمومیت در منازل مسکونی اعلام شده است. استان‌های خراسان رضوی، تهران و آذربایجان غربی نیز بیشترین شمار مسمومان را داشته‌اند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79450)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-13 08:35:44
-
-<img src="https://cdn4.telesco.pe/file/aM112FcCBQ6R-zT320YIhPS-B7qoc2bVXk1y-TH0JCqaayN3T-pBsO6Ul5FWBhjWbPJet1h15xnF3aRzFe7QtfhtaRyvNDWTJawnNaNdS_GtfhaxJhfIQwvUQtexqaM1h47u7cEcv5OXl38b_avADZ7fx47Koctkgv93frBkNXYppg2_ARL_uN34r_V53BRtBNaeRe2k115-WBcnfyGmj-r9UwZlRYEnLy3ztEQlgrIZq7ipZZqrqWF5EvvanBSta8kXUDIbHugY1ia1in6llzNz6STOyZWv0ceVn_e32wLEEOfqONtG1OVoPms5ZU4SxtoX0bdgjFKdUDH1_slBqg.jpg" width="400"><br>
-
-به گزارش شبکه خبری «آی۲۴»، تجمع اعتراضی در تل‌آویو علیه دولت جدید اسرائیل به ریاست گادی آیزنکوت، شنبه‌شب ۲۱ آذر به درگیری با نیروهای پلیس و بازداشت ۳۰ معترض منجر شد. به گفته پلیس اسرائیل، ماموران برای متفرق کردن معترضانی که بزرگراه ایالون را مسدود کرده بودند از ماشین‌های آب‌پاش استفاده کردند و در جریان این درگیری‌ها چهار مامور پلیس زخمی و به مراکز درمانی منتقل شدند. تصاویر منتشرشده همچنین نشان می‌دهد ایتامار بن‌گویر، وزیر پیشین امنیت ملی اسرائیل که در این تجمع سخنرانی کرده بود، با نیروهای پلیس درگیر شده است. همزمان بنیامین نتانیاهو با حمایت از این تظاهرات، دولت جدید اسرائیل را «خطرناک‌ترین دولت در تاریخ این کشور» توصیف کرد و گفت: «تازه شروع کرده‌ایم. به انبوه مردم اسرائیل که امروز به خیابان آمدند افتخار می‌کنم. امشب مبارزه برای بازگرداندن کشور اسرائیل به ملت یهود و شرکای وفادارش آغاز شد.»
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79449)
 
 ---
 
