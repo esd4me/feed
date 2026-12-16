@@ -3,8 +3,93 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-15 09:25:23 </h5>
+<h5> 🟢 Updated at: 2026-12-16 05:19:44 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-16 03:18:21
+
+
+
+دونالد ترامپ بار دیگر درباره برنامه هسته‌ای تهران هشدار داد و تأکید کرد که ایالات متحده آمادگی حمله مجدد به تاسیسات زیرزمینی، از جمله سایت «کوه کلنگ» در نزدیکی نطنز را دارد.
+رئیس‌جمهوری آمریکا روز سه‌شنبه ۲۴ آذر در گفت‌وگو با خبرنگاران در حاشیه اجلاس رهبران گروه ۲۰ در فلوریدا،  با اشاره به حملات پیشین آمریکا به تاسیسات هسته‌ای ایران گفت: «ما توان هسته‌ای آن‌ها را از بین بردیم و دوباره هم این کار را خواهیم کرد. اگر لازم باشد. من کوه کلنگ را خواهم زد. به شما می‌گویم آن‌ها هیچ کاری از دستشان برنمی‌آید.»
+ترامپ همچنین با اشاره به نظارت اطلاعاتی و ماهواره‌ای واشنگتن بر این مجموعه افزود: «در صورت نیاز این کار را انجام می‌دهیم. تا این لحظه هم تمام ابزارهای جست‌وجو و انواع دوربین‌ها را روی تک‌تک درهای آنجا متمرکز کرده‌ایم.»
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79479)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-16 00:59:20
+
+<img src="https://cdn4.telesco.pe/file/UI-Jyi0rI0J6tDONN1AsrhIw-ZLmHQIVbMlZpsPfWHLZg7r5OL_TJOII1f6tL0htmowOuRbHRmahmd_shk4-ITHJH6jwvDcRBsI0Z187FTiYo9_Oa0mGap3lY1FPubvYbQmJx8PrH_M9Enf1w0dbCwI1lwec2rhn80qCXRWqtsfLUabiBL4OvvRR5RjGcTOLfv8bHdRZMH09hsDfbdENstYoiCYmXczHs-SUAtCyGAw9VPVcau8nde5PnamrMyt6M53-etTqMrjS_eSh18RADyjdoWZtwnI3qSv9BOm9igaUFV3uM8fCNM-wv1pw4pBAcuxBpNFi3V4oIBwwYwbkKA.jpg" width="400"><br>
+
+محسن رضایی، دبیر شورای عالی امنیت ملی جمهوری اسلامی ایران، روز سه‌شنبه با انتشار پیامی در اکس از آغاز اقدامات عملیاتی برای «شکستن محاصره» دریایی خبر داد و اعلام کرد که نیروهای مسلح دستورات لازم را در این زمینه دریافت کرده‌اند. او در این پیام نوشت: «در کنار اقداماتی که برای خنثی‌سازی محاصره در جریان است، گام‌هایی برای شکستن آن نیز هم‌اکنون آغاز شده است.» رضایی گفت: «نیروهای مسلح دستورات خود را دریافت کرده‌اند و گام‌های بعدی مطابق با یک جدول زمانی از پیش تعیین‌شده اجرا خواهد شد.»
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79478)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-15 19:42:32
+
+
+
+بخش‌های مرتبط با ایران در سخنان ترامپ
+دومین روز نشست اجلاس گروه ۲۰ در فلوریدا
+ترجمه ماشین:
+🔘
+نخست‌وزیر جدید [اسرائیل] اجازه نخواهد داد ایران به سلاح هسته‌ای دست پیدا کند. این را می‌توانم به شما بگویم. او [آیزنکوت] هم به همان اندازه [نتانیاهو] قاطع است. هر دو در این مورد موضع یکسانی دارند.
+🔘
+آنها نفتی ندارند. آنها اصلاً نفتی ندارند. کمتر از یک هفته برایشان باقی مانده است. در واقع، قرار است همین هفته تمام شود. چه کسی می‌داند؟ چه کسی می‌داند این به چه معناست؟ تعریف کردن آن بسیار دشوار است.
+🔘
+درباره حمله به ناو لینکلن: با موجی از حملات مواجه شدیم؛ ۱۱ موشک از پیشرفته‌ترین نوع که با سرعتی حدود ۶ تا ۷ هزار مایل در ساعت حرکت می‌کردند. می‌دانید، سرعت بسیار زیادی است. موشک‌هایی از پیشرفته‌ترین نوع.
+۱۱ موشک در مدت بسیار کوتاهی، حدود ۱۷ دقیقه، به سمت یک کشتی می‌آمدند و از آن ۱۱ موشک، هر ۱۱ موشک سرنگون شدند.
+🔘
+تا اطمینان حاصل شود که ایران هرگز به سلاح هسته‌ای دست پیدا نخواهد کرد. هیچ‌کس دور این میز نمی‌تواند خواهان دستیابی ایران به سلاح هسته‌ای باشد. فکر نمی‌کنم... تقریباً می‌خواهم بگویم دستتان را بالا ببرید، اما کمی نگرانم که این کار را بکنم، چون ممکن است کسی دستش را بالا ببرد. خیلی تعجب خواهم کرد.
+اما ایران نباید سلاح هسته‌ای داشته باشد. آنجا جای بسیار بی‌ثباتی است، با افرادی که به‌شدت بی‌ثبات هستند.
+هیچ کشتی‌ای حتی نتوانسته است به ورود به آنجا نزدیک شود.
+پیش از آغاز درگیری، رژیم روزانه دو میلیون بشکه نفت از راه دریا صادر می‌کرد. اکنون صادراتشان مطلقاً صفر است.
+کشورهای دیگری که به این نفت وابسته بودند، اکنون منابع جدیدی برای تأمین نفت پیدا کرده‌اند و در واقع، نفت را با قیمت بهتری تهیه می‌کنند.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79477)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-15 19:41:51
+
+<img src="https://cdn1.telesco.pe/file/X3JWKGgAP_G-ZxVYilyyqy0h4VTf6l9E8hd9vz6FTFzw_I9ItLVsg4WYvRn3h5z0EZWyHW_Acest4bq8G7Unq2w9pozgTtOCqWpsWvRpKgd4DEVW_e7--3M6eL2RToJay_8Wj2krpL1dGgnKm7dXY8BJ2eosWJtNFyi2VfpRe8Vn1N8gu6u53z0ScJlkh9AZ4I-dS4kQLufDcJ7rxBHEBsW86sduxkLkhRTKlFET2g6c6SFvl-FeQqmV6LcucVo5RW79OnSpWSIQ6EzXR54bwKSGy-SdYS1V7l3ql6YDEn9_L468Fe4lNeSmck8zHao4QDXeiGEsNCf5Frf1rGNneQ.jpg" width="400"><br>
+
+احکام «معصومه حیدری»، خواهر «جواد حیدری»، از کشته‌شدگان اعتراضات سراسری ۱۴۰۱، در سه پرونده تایید شد.
+این احکام در مجموع شامل چهار سال و ۱۱ ماه حبس تعزیری، دو سال ممنوعیت فعالیت در فضای مجازی، ممنوعیت خروج از کشور و ۸۰ میلیون تومان جزای نقدی است.
+پیش‌تر حکم چهار سال و دو ماه و یک روز حبس تعزیری «آروین (محمدرضا) ایران‌دوست»، فرزند معصومه حیدری، نیز به اتهام‌های «اجتماع و تبانی علیه امنیت داخلی» و «فعالیت تبلیغی علیه نظام» تایید شده بود.
+@
+VahidHeadline
+در ادامه فشارهای قضایی و امنیتی بر خانواده‌های دادخواه، احکام زندان «زهرا سعیدیان‌جو» و «امید سعیدیان‌جو»، خواهر و برادر «میلاد سعیدیان‌جو»، از جان‌باختگان اعتراضات «زن، زندگی، آزادی» در ایذه، در مرحله تجدیدنظر تایید شد.
+امید سعیدیان‌جو با انتشار مطلبی در حساب کاربری خود در اینستاگرام اعلام کرد که خواهرش زهرا به دو سال و خودش به سه ماه حبس محکوم شده و احکام صادرشده در مرحله تجدیدنظر نیز تایید شده‌اند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79475)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-15 01:09:40
@@ -61,7 +146,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-14 21:39:10
 
-<img src="https://cdn1.telesco.pe/file/GDmLxw_Oe0-coopEc_CoY_1VPd7uegSO5I2aTlRoTTagcLbiKA0XGhLk3qDlF5Ry_Y8nswkvsr_IZwZifNR0Fru0U0iKxwtU2U2P7qIMdCjsva48u-116Z38DpUo4KV189puc5LUaO8ORhgjYDWURqnvvfmDgk1mUckATHFYDJ2ULBhfze0PR0dUyNJJwk_mTm2BzZARa-i_L118cA3I-aaqo04tv12n5I0eDG5Bg9ew52NXwP-LdpFT-4HwB-d-YGF2eZUL-J3HV4etqWcVwTRXvqIno80Hl53lphRJsFHphjOtWI_mMXOCFxWLnlA3Uc6LQgiw23_AEV9dcH0lEw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/EaRhfUNN_cFMvTXYqRhhIz_PmAgQooeFMJ24PJyNH4gfcr1JfW0Z0ifcPsfdhlPIRSynDIKam26Ra9KGmcrUUvX4t394RuGzcOt1Faa0X4lqoCxNsQzIA_6Ra3wyQ9NLtH3lpa84wFtWUfn7GToAhOM3nHwmnKCwfrL8USYrDr_2cEaQzYN8oReX24KZ1nzE4YtK9VJFNzefWTTfgVfeXJM46d0-4z1d4xXQJvl5f85_nqiODjaUDLpn5mqxO_CaaMEV0EN4d3-zv00rK-W5iQJL58ZIeC5Y65hED9XVF9h7EiKrMsuqE-IwaRJSCStag8d3z-PpO_bShI0_iKAY7A.jpg" width="400"><br>
 
 رئیس‌جمهوری آمریکا روز دوشنبه ۲۳ آذر در آغاز نشست رهبران گروه ۲۰ در میامی گفت دولت او در حال مقابله با تهدیدهای مشترک علیه ثبات و شکوفایی بلندمدت جهان است و جلوگیری از دستیابی جمهوری اسلامی ایران به سلاح هسته‌ای را یکی از این اقدامات دانست.
 دونالد ترامپ گفت: «تحت رهبری من، ایالات متحده همچنین در حال مقابله با تهدیدهای مشترک علیه ثبات و شکوفایی بلندمدت سیارهٔ زمین است، از جمله با اطمینان از اینکه ایران هرگز به سلاح هسته‌ای دست نخواهد یافت.»
@@ -110,7 +195,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-14 18:51:09
 
-<img src="https://cdn4.telesco.pe/file/IA31UyhKJNdQ0yd_r66rxpZSgsjaUBCSEA3RS1O8UJPSJ9_dZJLEYGkCaW_7NG-Ta3gYwV0V6b9bt1SEUhm7jN0NsL6tixb9Yq52SCvVmEaaYYJWvADL3DLPVzQtLNsmrnMmXhzNt0RiUAaDy26K_T_c6UmTjeByV5BEUBEM7FFqEjx6tXSaS-no2uYMvuCK2msy-0l2SxAx0dO41jeDvf3vKnPocV7SN2mWIT6qGdIPe_E7zE_Y--mduqRCroy5uDBAcQowXbc6M3Jbe1pCnarGBQ32knhMb10TxqJ_Ek6a0Aq5YbSm61sHDzD2JsjmWjgj_MeDE0MI-usRhf1U2Q.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/oWTMccwg9HVw6Db-VYYNVnosdzETMLz8BpaCIECnTZXSWSdxCmda9FmBljYNclVxCjVh5IhMzJsPtLleffe89XnBSTDENZ0j2CzvXV7yMio24k9EYW59udv2xRKjngWs95K0giJJN3EMb9W0IM6-3ne7kCIzRzVP2eSR71vxmvtx2quwyrwqYJkiMa82-P_Uew-cXb-2XfyENgMSU0_jSbWww9nRaZbgBuBX2IyNBhQ-CHapt7vn5NsnBiLoeq9VCrST1DzWgfOMCWRuhDPuAhF4rYQpFCcW63_d1K7G-nRGAwFBD00YUzKVsQc7-fb0USnLpnFEumdLu534BDpb0g.jpg" width="400"><br>
 
 نسیم غلامی سیمیاری، زندانی سیاسی و از بازداشت‌شدگان مرتبط با خیزش «زن، زندگی، آزادی»، پس از تحمل سه سال و هفت ماه حبس بدون برخورداری از حتی یک روز مرخصی، با تودیع وثیقه ۱۰ میلیارد تومانی از زندان اوین آزاد شد.
 @
@@ -201,7 +286,7 @@ CENTCOM
 
 ###### 🔵 Post time: 2026-12-13 21:59:55
 
-<img src="https://cdn1.telesco.pe/file/q_me1L3rsT_rsxIrq8U1PgB6E3EGRxidswtdmNEIIO-zwo2kwCH8x55QRq95azvrZWL1fZKPcSOqp_bS0R2xKNdWHrvn_m9BUaxNMQYXJxMjOL7jx1Q7DSUkO3LYiYPSAD5MAefIHe64UoL4jmdANX_Nwb3bnCQKOWIj58PH7ZiqEV4_Dr7I5HYc2SzaO9S0r1PxakK3TISh5VG4ICuqyFhdvEnjS1DLwfEvFgOlGxDoLbu9ekPgJEZGduOQUtjiGQVD6vsTzt7VN1PII3eaaCw_ElTkbc5rvLO56L6FgGd7-U6o6PsnVZrBas2cH180qMrdnfWfsUowCglZVj-ibQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/T98QP4rGsRLm_pV9raWqJ4PZbYIHdzS1unkbOfmuKFyakDQFw1lc99El4cI2f0YnaS1vM1FY-gw098uRj3_DOsO29EL8bGaw4Khea7YJG327UFH2-9aMniIM0qTseZIjTgCBTEDHkSgVxcsxq9lY46SOzbmJ7U11HBv9tTefRI0-qogyTQeBCyQCIMBD1tY96pOfptlIGyI1KNMKLQVL1BYJKdu7e1PVexbqSyni8HKcgnLhz7iGTbyD_59QeRrq6PAdjlHY4GmPEW-XS1dsBQFBoUXYQI1gVqq4TeOdoukv4n4tHwP20x5YkXPCE78H86GJ0MIGunofpwFeAz8Wpw.jpg" width="400"><br>
 
 تارنمای خبری آکسیوس روز یکشنبه ۲۲ آذر به نقل از یک مقام ارشد سعودی گزارش داد که شاهزاده خالد بن سلمان، وزیر دفاع عربستان سعودی، قرار است امروز در شهر میامی با دونالد ترامپ، رئیس‌جمهوری آمریکا، دیدار کند و از او بخواهد تنش‌ها با ایران را کاهش دهد.
 بر اساس این گزارش، شاهزاده خالد بن سلمان حامل پیامی از شاهزاده محمد بن سلمان، ولیعهد عربستان سعودی و برادرش، برای ترامپ است. او همچنین قرار است با مارکو روبیو، وزیر خارجه آمریکا، دیدار و درباره تحولات منطقه‌ای و همکاری‌های دفاعی و نظامی دو کشور گفت‌وگو کند.
@@ -219,7 +304,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-13 18:55:06
 
-<img src="https://cdn1.telesco.pe/file/VEC7mPV9ysVaXcqS9hg5XGLUjILnaxtwnH1uAfM--F-7lAw771Mg7J8g1rGP-WrmbS5VEf-QtSWdRem2pYtqDzpb8aVlMDEkvnsiHraDvMthomxfxzWNG6xmUKsAY93VsSkyMvyodPiGV-zaIlSXJpKsgPl4-IUTA80R2X8ly4AujhJngHmNUCOjqiILcV4s3xAeIAPNFjOSa6bN8LI6HTuTpZZClBUjV9npHehLDV0ht19PYsZenFMRKUAmo0520JhmU-ftrEmqWMjvzgguWp05tlIF4EcN0upcg2sGhQYC8fPC_QgCbmk2iQmHfLR9Iuuc9Yvu0sBDbdxTEx17Jg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/WZL5_5mAI-LT-hEwn-IfVt-KDdIf83FLom1fG3dloiTGvojstvDul3Jvuv-zAOAeeU3HujOiR3_da_xHvEgxm7-WrbqTTNjRmVWF7J-Jy4RYHGmkq5-LAMoTVsvDVLM5sVwHUtaJY8_azyq2bZUmYh6GG8MYrxcBnT_T3QnHJnAnOdnEZqVCs3EqwUZQFEdW9dogtR5B-1ZMP7XMz-1Kbrw70KDvd8zZEZ8zactD1tCOFBCQBXT6kMUNBsPd_t6fPwHAdy1aq7BQ0IGkI0uGRjDCaeJo2H_2zKXy-KTHf9Bo4Pdfpb4hw7YcB-YF09HplOX3Ox8aTHPiiCFKriCG0A.jpg" width="400"><br>
 
 بازداشت «مهری طالبی دارستانی» از حامیان حجاب اجباری
 میزان، خبرگزاری قوه قضائیه، می‌گوید «م - د، فعال فضای مجازی» به دلیل «عدم رعایت قرار نظارتی قضایی که چندین مرتبه به وی تفهیم شده بود»، بازداشت شده است.
@@ -272,71 +357,6 @@ belataklif2000
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79460)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-13 17:27:21
-
-
-
-مالک
-یک گلخانه گوجه‌فرنگی با نشان دادن محصولات یخ‌زده خود توضیح می‌دهد که قطع شبانه گاز باعث شده تمام محصول گلخانه‌اش از بین برود.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79459)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-13 17:24:49
-
-<img src="https://cdn4.telesco.pe/file/u1sax42AWsgRP9aimVN8mQMUA-gg0YUd_TrloldVwC_S9k4TWXa2TJ30zBv7DGpoxi2EkwBr5nIQsxVZ7TGnkQmVsICLdTFnvpeo39DmIlujpfc2tFq2fQAbxLKMqclPiv7heN-dv3aaaRU3NzRLJ_88UZZ232Wz7F88umMFtyIO3791V3pkNwhMHQVW1RxXWbuUWCNieocryTd5MCQ8I-1jdJf41cvBssiACqj1MEzZ-vb-4YglhslZ_KfPowHCH_tSC92PcTDOa40xqrnq6TKJzQGwcSPU5LIV8ltxFl9zd6a7rUWii4KXYWb0COi707BSujLdTTGMLx2eWw8jUg.jpg" width="400"><br>
-
-به گزارش رسانه‌های ایران، گاز ایران‌مال، بزرگ‌ترین مرکز خرید ایران و همچنین مرکز خرید پالادیوم در شمال تهران قطع شده است.
-دلیل آن «عدم رعایت الگوی مصرف» عنوان شده است.
-کمبود برق و گاز که دولت آن را «ناترازی» می‌نامد به‌خصوص در روزهای اخیر که موج سرما ایران را فراگرفته است سبب شده دولت به سیاست‌های کاهش مصرف روی آورد.
-برای صرفه‌جویی در مصرف انرژی و همچنین مقابله با همه‌گیری آنفلوآنزا، مدارس و دانشگاه‌ها در سراسر ایران تا آخر آذر غیرحضوری شده‌اند و کلاس‌های درس آنلاین برگزار می‌شوند.
-چهارشنبه و دیروز، شنبه، هم تعطیل رسمی اعلام شدند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79458)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-13 17:21:53
-
-<img src="https://cdn1.telesco.pe/file/kJv2M4FvpYTP37QKn2MSpOG2gumc1pCx9V8c8MixV1A6-Wdn2rgYYYdI4A3DvdxQ11fa3ll_KjtAhH3ZcQf0z1X7KCWp-RirO2I-3YWXQPG7gn7nnuiW9g0wSclxchRXYpf0B5CwLkBsuJTp_E0kQODVmmRuIaw4o503zCXjyWfQRFi1zD8liK15m6QnF9c7V17LFW0wrSrSMtnVzLwlF5cZv8sc1IWZIj12A-2xB02OMKZBaadWzPnwLzZPbDMO9TggLK7qtihbAjR1pbFC13CMVYGyZz5zbqoUkfu0ergS6KU87zsAJoZbyYQlA1_Il6niGUlkUe-5R6aPay2fvw.jpg" width="400"><br>
-
-یائیر لاپید، وزیر خارجه جدید اسرائیل، در شبکه اجتماعی ایکس نوشت: «ما با حماس، حزب‌الله و قطعاً با ایران خواهیم جنگید، اما هدف ما این است که روزی اسرائیل با همسایگان خود، با لبنان، سوریه و فلسطینیان، در صلح زندگی کند.»
-او تأکید کرد که اسرائیل بدون تردید به دشمنان خود حمله خواهد کرد و آنچه موجودیت اسرائیل را تضمین می‌کند، نه سخنرانی‌ها در سازمان ملل، بلکه قدرت ارتش این کشور است.
-لاپید همچنین گفت در سال‌های آینده کشور مستقل فلسطینی تشکیل نخواهد شد و ادامه کنترل حماس بر غزه و حفظ سلاح‌هایش را غیرقابل‌قبول دانست.
-او در عین حال رنج ساکنان غزه را «تراژدی انسانی» خواند که کمکی به امنیت اسرائیل نمی‌کند و تأکید کرد که هیچ کودکی، چه یهودی و چه عرب، نباید در جنگ بزرگسالان کشته شود.
-@
-VahidHeadline
-دولت اسرائیل روز دوشنبه ۲۳ آذر تشکیل کمیسیون تحقیق دولتی دربارهٔ حملهٔ حماس در ۷ اکتبر ۲۰۲۳ را تصویب می‌کند.
-اعضای ائتلاف آیزنکوت وعده داده بودند ظرف دو هفته پس از مراسم سوگند دولت جدید در روز پنجشنبه ۱۹ آذر، کمیسیون تحقیق دولتی تشکیل دهند.
-دولت پیشین از تشکیل این کمیسیون، که عالی‌ترین سطح تحقیق رسمی در اسرائیل به شمار می‌رود، خودداری کرده بود.
-@
-VahidOOnLine
-یسرائیل کاتز، وزیر دفاع پیشین اسرائیل، به کانال ۱۴ این کشور گفت گادی آیزنکوت مانع حمله مجدد به ایران شده است. او همچنین گفت آویگدور لیبرمن، وزیر دفاع جدید این کشور، نیز از بررسی طرح‌های حمله خودداری کرده است.
-هم‌زمان، فایننشال تایمز گزارش داد که آیزنکوت، برخلاف نتانیاهو، احتمالاً با سیاست فعلی ترامپ برای تشدید فشار اقتصادی بر ایران به‌منظور دستیابی به توافق، همسویی بیشتری خواهد داشت.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79453)
 
 ---
 
