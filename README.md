@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-16 05:19:44 </h5>
+<h5> 🟢 Updated at: 2026-12-16 16:29:53 </h5>
 </div>
 
 
@@ -211,7 +211,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-14 07:08:54
 
-<img src="https://cdn4.telesco.pe/file/iaOtdmpHb1zQh0IE0CBd-RmWK5AF5tXTtpXm2vpOMrymWBA4eY-TaPyg3Nd6rhM6kzH6UFrJySNRIB4JszKDjDWVfeZP3vBFY0RYn6oUpRLjOy-XzG1DPSwcC98UVdF1XJkMySYd4bWcR_6oODhzTEoRnEYMEQfL9yczwaGzSE1qnIXMFxF3qBLx5rnyHVaWV-8oNxDP4ADVccHCtYpTwAY0Hrq7pY7Gv4EPWiBwuV9RDdfEcKqAIBtY6HADjmUwg_ogM8ZneL3LvpBX3XSWFRbrkfFk8FPxDFulcwaKXkXviIWP2jdM_2uaADwnrDIBXKBs2oORUTC0vVPNh-BGBg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/t0081k9wVdQrwOcM3zNY3nnac4LxtcHt2IM1JsMxhxmoAclhiIY_P3_k3_OuSCTQ2W8-mTJXb7l6aIEChSLC6i-8qNmsXDfau6fYvRJfWpE9_60vFtKxbcu61Iw1J66DFu1M1G4RIj7S5TEU_dckx_Bo_ttK99E_fqPDQZle97W20_ADzMoSu5akJnwmFxe89ZQxN3P7i5LFUlnWQsA7ijmBRo3JTeBUr7iOyW5njY88ZwpPWM8uuIpmwrMYB8A2fR8eJWpSAS1bjZyg1boFRHebR_gFgVD5Z6L0LeUKfcCoj_si-VNenYI1r8bJL7r0xum1Cw4Lx3ZkyFOw-46fXA.jpg" width="400"><br>
 
 سپاه پاسداران انقلاب اسلامی بامداد دوشنبه ۲۳ آذر با انتشار بیانیه‌ای اعلام کرد که نیروی هوافضای سپاه در حملات موشکی و پهپادی، مرکز ارتباطات و هدایت رادیویی پهپادهای آمریکایی در پایگاه علی‌السالم کویت را هدف قرار داده و منهدم کرده است.
 سپاه اعلام کرد که این حملات در پاسخ به حمله هوایی آمریکا و اسرائیل به یکی از دکل‌های مخابراتی جزیره هنگام در ساعات پایانی شب گذشته صورت گرفته است؛ حمله‌ای که سپاه آن را «ناموفق» توصیف کرد.
@@ -230,7 +230,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-14 06:25:34
 
-<img src="https://cdn1.telesco.pe/file/Teb2-Y5p8z8IjBTtHxpwI3HzC3Jnv3OyRGzldMYIUn1qEwMQuS7PioWQMqHmncDX1Ou6lNq06yagU_I_EWKCUi12Iy_jcgnpBwJto-7WyGL3I16doWVqfPgxjAYTAv1nOwpsljc38Q682pSPSAJyEXbM1JdGfE4VhYyIgOA8fL9G1yhCZDjjLG4w-hZtg4otzIofahTdK6ru4iZb3nxhn4VEtfFBfzWwovZDXELgcPxjGFP78vQlcn_VH0-l8hRdUZXjTaF12e8zAXoFBQK4wt9fEPuq6eMbkdd0Y_aeK6QRkkDjgvTdB1VleRWJthzcBGE1c1CAuAgGgOzeTv5EEA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/e-swaDI16WQPC1qv0Ln_M2-voKf_iyGRnEdmvuEkQUsMjB5tElt5XOIRfE3KYORUqTR2KXFbOQ9yEEPQN3lTtHO_ATX_naIsL8-qZFAftSVGPZbVQuAJhvtqUMOnSSMafYz56hK-pNl9d64J_s2zBZ3AYCiTHSvqQ2O6JJStQ3GIui9HT4jEzGz9FEoD_ok3IqcHVezwnapBHi6elDFVTOj_Uz6eNrXbH6TuvtjyYrFSiNBKA4x-YLIK97tnEFHhX98uImn0Leh1Qr3IrZ0Md8gpQ-DNzrjM96vdnm5pwZX0crfUepZN1aAShM-lwQvVzY4lvZ_Rq3Ghh39QzMu_yA.jpg" width="400"><br>
 
 اکانت ارتش کویت، ترجمه ماشین:
 پدافند هوایی کویت در حال مقابله با حملات پهپادی دشمن است.
