@@ -3,8 +3,76 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-17 19:00:12 </h5>
+<h5> 🟢 Updated at: 2026-12-17 23:40:20 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-17 21:36:34
+
+<img src="https://cdn4.telesco.pe/file/lWhRwkDo4MVgsW1dS6uq30rXuO4VMkjkuCzysRLoU7FZ5XF3jO1Me5H-OY42uLZj_RZx0lN6VWRHMKHB1egF02pQGWDLxn6tR-mzmaczx1-dqCr72DavRJ9LyPK2gO4tXGfiHBlrKpQBGCB4c7WnGnxotxxgDZypRdbt-YpFLrLCdaE8UUfs6Nm69kJjpe8rP8L25Y_Ny4H5RYLzdKUKRe4Tjyf9zYBGGaQ0GUcankxr2_nx9rvba_2WNTzxy1coSeFchj8d_nuY2xbLO61e6g1o2FJasMEfsE73kySXSIaZ1vWDKSnMqheOLjXXEl5iLIYirROGcusciay1ilXrhQ.jpg" width="400"><br>
+
+پزشکیان: در وقایع ۱۸و ۱۹دی مرتکب اشتباهات و غافلگیری‌هایی شدیم
+«مسعود پزشکیان» رییس دولت چهاردهم در نشست با فعالان سیاسی و اجتماعی استان فارس  آنچه در روزهای ۱۸ و ۱۹دی۱۴۰۴ در خیابان‌های ایران اتفاق افتاد را «اشتباه‌ها و غافلگیری‌های» حکومت توصیف کرد و گفت: «مرتکب اشتباه‌ها و غافلگیری‌هایی شدیم، اما همه تقصیرها متوجه ما نبود.»
+او در این سخنان بار دیگر عاملیت شهروندان ایران در اعتراض به سیاست‌های حکومت را به «دشمن خارجی» مرتبط کرد و گفت: «رییس‌جمهور آمریکا شخصاً و به‌صراحت اعتراف کرد که گروهی آشوبگر را هدایت و تجهیز کرده است و متاسفانه تعدادی از افراد بی‌گناه نیز در میان این افراد قرار گرفتند.»
+پزشکیان ادعا کرد شماری از اساتید و دانشگاهیان بنا دارند گزارش‌هایی درباره «ریشه‌ها و علل وقوع اعتراضات دی‌ماه» تهیه کنند و دولت در صدد پیدا کردن «راهکارهایی» است که «مانع تکرار چنین اتفاقاتی شود.»
+او گفت حکومت به‌دنبال «مقصریابی» نیست اما می‌خواهد بفهمد «چرا این اتفاقات رخ داد و چه عواملی موجب شد شرایط به این شکل پیش برود.»
+مسعود پزشکیان اعتراضات ۱۴۰۴ را بخشی از «توطئه‌های دشمنان» خواند و گفت: «همه ما ابتدا باید بپذیریم که در کجا عملکرد مناسبی نداشته‌ایم و چه اقداماتی باید انجام دهیم تا با وجود همه توطئه‌های دشمن، شاهد تکرار چنین حوادثی نباشیم.»
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79498)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-17 21:01:35
+
+<img src="https://cdn4.telesco.pe/file/j0H7RD3o0XT7Y_2EyAsW15uP1Xm_rYQhLA40O5f6xIZMCd9kRgrta6qXHweDAEmbIqilfOeGlLWh0ZClb5qjPN6nMC6SRjMYmdpucSV9166B1YPVYw194TYqjU7qgTOJLAVmmJR2xRAGq8gPmBSwzIrXdZOjb0YL1KjuPmv_Ys5p59_UIkOgvSEYa5Drn9UAbbv_BIrpN1mZdMNwondpzosM6eeEoFxyOytRJ4ApDWTO5GFnt2lmUZCEp2LN5oH3gbrLwn-Ut9G2_fQRXI0Bd4bWHH6FBMCVzZbOXXDXivABWiYNfRKR5f8mfUe-mSmJ6vxCgVNwq0-VGQ3QF9N4Bg.jpg" width="400"><br>
+
+عفو بین‌الملل می‌گوید ارتش آمریکا با انتقال بخشی از نیروهای خود به هتل‌ها و ساختمان‌های غیرنظامی در کشورهای حاشیهٔ خلیج فارس در جریان جنگ با ایران، جان غیرنظامیان را به خطر انداخت و به احتمال زیاد قوانین جنگ را نقض کرده است.
+این سازمان مدافع حقوق بشر روز ۲۵ آذر در یک گزارش تحقیقی اعلام کرد فرماندهان آمریکایی در مواردی با وجود برخورداری از گزینه‌های دیگر، نیروهای خود را به اماکنی منتقل کرده‌اند که غیرنظامیان در آن‌ها زندگی یا کار می‌کردند.
+جمهوری اسلامی از نخستین روزهای جنگ، علاوه بر اسرائیل و پایگاه‌های نظامی آمریکا، هتل‌ها و دیگر ساختمان‌های غیرنظامی را در برخی کشورهای عربی منطقه هدف قرار داد.
+وزیر خارجهٔ جمهوری اسلامی در هفته‌های اول جنگ، آمریکا را به استفاده از شهروندان کشورهای عربی به‌عنوان «سپر انسانی» متهم کرد.
+با این حال، عفو بین‌الملل اعلام کرده شواهد کافی برای اثبات استفادهٔ ارتش آمریکا از غیرنظامیان به‌عنوان سپر انسانی به دست نیاورده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79497)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-17 20:58:40
+
+<img src="https://cdn4.telesco.pe/file/GhfRlTqNSCKLiyv3E0RtO922tZynfqOogiAPfIsO_ixyLsgQ8yuPU0zEUBHPGjtMIzVQITC7jbDl6tzR07Sdih1bOgJhfdam3ANMnwFserqRcG3hZwDIlH1nbi3PpWqjFiGfrtDUk_A_hnekebWMwlYKCfFU4MReatBVtrWmsZcFQv2qxvTOu6RHlZclzWdW6nkMcNrTiAApTpxxlRrbaDTVGkrnZc7zA1IEC7-LBCXfjeTTkJaxpUgGQET-h570q9SDI1cNkv6TSBBZ8f-cOeIMhPothdvypdk8mRkWHHJ46I5mrl8B85sxxCZmYAO_sF0QTQObrrzkxUMrb2Ow8Q.jpg" width="400"><br>
+
+‏
+🔴
+مجمع عمومى سازمان ملل سركوب اعتراضات دى ماه ۱۴۰۴ در ايران را محكوم كرد.
+‏
+🔸
+مجمع عمومی سازمان ملل متحد با ۷۷ رأی موافق، ۲۷ رأی مخالف و ۶۷ رأی ممتنع، قطعنامه‌‌ی پیشنهادی کانادا در محکومیت سرکوب خونین اعتراضات دی‌ماه ۱۴۰۴ در ایران تصویب کرد.
+‏
+🔸
+این قطعنامه که به پیشنهاد کانادا  خواستار توقف اعدام‌ها، آزادی بازداشت‌شدگان خودسرانه و پایان قطع اینترنت شده و نسبت به کشتار معترضان، از جمله کودکان، ابراز نگرانی کرده است.
+‏
+🔸
+پیش از رأی‌گیری، ۱۹ سازمان حقوق بشری ایرانی و بین‌المللی، از جمله بنیاد عبدالرحمن برومند، در بیانیه‌ای مشترک از کشورهای عضو سازمان ملل خواسته بودند به این قطعنامه رأی موافق دهند.
+‏
+🔸
+این بیست‌وچهارمین سال پیاپی است که مجمع عمومی سازمان ملل قطعنامه‌ای درباره نقض حقوق بشر در ایران تصویب می‌کند؛ با این حال، پاسخ‌گویی عاملان سرکوب و تحقق عدالت همچنان مطالبه‌ای بی‌پاسخ مانده است.
+@IranRights
+
+[View Post](https://t.me/VahidOnline/79494)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-17 06:34:41
@@ -55,7 +123,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-17 06:26:29
 
-<img src="https://cdn4.telesco.pe/file/i3ym9mm6jJO-ohJQuzAOMTWd60hsBIzq09Wh1IvwT7Rf37v2TXIRPoKMn90WpOVLtqXZ_Vf9T96jxqOAZKKIPxGrkjAiFdWtb1hdwMVJ5G36Kvo7_Kr101DKoO9BWG_GmP9G0lpeUSJDe4y-uO9hW4FOy0gzo0Txr0_Do4YHdgLH9ZjKpzVioYI0CB0yxCVwFQoHKHJnc61CVQQKcxLjTHh5edrF20w9MaYvsBhCrSWXvkZKuWXrrpZMUNcLR9gcHGU7CD03Wcv4VIMwRAU1vhqTdE32yNKldiD0c6QQ4-kW3_PqU__Gg9gx_MQX0_Oa8q0rCZk-Ekp5f28p-TXhoQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/L_lVuR1AGtxV3kV3uht_ChqRgRGo2-7qTY4CmFOM1uhvmKMjdKJkClq4ncGBWRzsj3lqVuhvTTZXPAKWbd5JCewOCEQjgWe780tBAgtDs9mRObYJYE0hFIVnv8HKb_18VmZygZ0Nu6vW12JsGlu7oaEcls6ylzJ-1MqiPvKBGTeF7ZT12SsEYvfRg3OPKxXMFFORAbFAD3D58VXfgDWMypVYOEjayqn-zwtPOYnCZ_Ur25K0AS6b687OYvd0cJdRB7zTUgZpXHObxs2HOysBZROD1ZfzfzHdB2D_kIXAWBucz8DIe-6BkfxKBn0t3ViAx23ugYGIOMSCU2_shj9DQg.jpg" width="400"><br>
 
 اکسیوس به نقل از سه مقام آمریکایی و یک منبع منطقه‌ای گزارش داد که دولت دونالد ترامپ، گوراو سریواستاوا، بازرگان متولد هند و ساکن آمریکا را که با اتهام کلاهبرداری روبه‌روست، به‌عنوان رابط غیررسمی با مقام‌های جمهوری اسلامی به کار گرفت.
 بر اساس این گزارش، سریواستاوا در هفته‌های اخیر برای گفت‌وگو درباره ایران با جی‌دی ونس، معاون رییس‌جمهوری آمریکا، و اسکات بسنت، وزیر خزانه‌داری، دیدار کرد.
@@ -161,7 +229,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-16 21:15:46
 
-<img src="https://cdn4.telesco.pe/file/NJDkODgnlFGFxgK_uKIoRUEkpLzJMdxeUIfuFRTB02k9HozH4ROeZa_pLEfdOjOn2tWYtD4GUlPtIuoThZ0XJRY5o3aTSedwzzVKIuLjRTl-GiuQtEM88KTJuFMr7dhP47qLDz0ohr4VlrG8aJPK3YWlqZopC8SuGmaRibl-dwjtZLmMX-1ySZ-l4An3nrzbhmpopOJgwXYkoOkomAaCQ5MzXwUsgyZ6DEEyFCxTxjaEiF378xzgBGPuLUlRlFharKwKqhI9n_GdK17RqRFJxWTW1Mhyra6PtU8CfNqxT_Rpn1HHQy5L7k9FS0nbCPWnWRytZP-ZZGwLfnVEQ8gaKw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/fV_Yt4miqETKdZApHxIA7wMN5PvlPpCPkMpZm3LhL1ySTxJ_NO4KN8vZ1zYs1JBoQpxXIDyp7lrs-JR7ICF9wtOc3ntcOfuNX0p5GpKvWIQ43vorAs3KMueGzHMiL0Q8VAfzGLfWDfnoR0z2DqNcIu4ikEi7qJSnpP8ZLwFt21aR95Q0px-TRaVjJzyadk3njuK7Gs6HI8KFY64ETqJiDLtfbBihSx-aRuQyhohgRjXPjKGfndYitVTgmc39qs4sGz9ebW4OizST0scpKe3ZW7ao2_OIxswt15PXrhC8B3n_4fr4S4dASAGiOUDLFjldGpJ2mVgKBYxtKSqY8az6XA.jpg" width="400"><br>
 
 باشگاه تراکتور روز چهارشنبه ۲۵ آذرماه اعلام کرد که «به دلیل برودت و سرمای هوا، دیدار با نساجی از سری مسابقات هفته شانزدهم لیگ برتر در ورزشگاه یادگار امام فقط با حضور هواداران آقا برگزار خواهد شد و بلیت فروشی برای هواداران زن انجام نخواهد شد.»
 به گزارش ایسنا در اطلاعیه بلیت‌فروشی باشگاه تراکتور از هواداران درخواست شده تا با توجه به تأکیدات کمیته انضباطی و دستورالعمل‌های ابلاغی با رعایت ضوابط و مقررات تیم را با شعار “ادب، شرف شعاریمیز، تیراختور افتخاری‌میز” حمایت کنند تا باشگاه از حیث نتیجه متحمل ضرر نشود.»
@@ -241,7 +309,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-16 21:07:45
 
-<img src="https://cdn1.telesco.pe/file/DIoLmLuaGYsEW07HvVptwiIk66NUgPWNUeYeRdarLexbZoowFBnK5mtsHbxBu5jAWZ6f1IYMz2VbgiADbl9vD1CvRwRqKiozWEa_xfCNI73YuKD2X0DOmsy5qaa5-lGnFH5UOjpD8bHFwu1KwWg-sqN2BdR-4kxVhbJZB5DQlA4PAf7spxTFImoY8SUcmlYTHgnOCyGMR2tR3XIRrJ1Miv7Pceg1b8BcYZtBoW9w5aVxaZM6h4APfa0mTvFXY09OKNEwSa3J2p3j-Pm_SE_ymV3FHpckSNzxfgf7LkjHExn0Hcu54NECcgTdeRJM1wa5Q4fl1pf-6zaGkbVuZZodFg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/k96uYvXl_wDaF7L9DO2_9Xw8KvAHUfNoZyCAx4KpfJ8--JtUCuwJgjxX5TarkVepvXQhcOAM73VIoUJiMXK4PAm4G6673tTxl9EvVyMTMyDFyZqiOhRzc6FMWoWE_tcVm3ZcnysrAH_8J5_2e3mjCvTmfeHnekjIhP50PnA9jg9SHlRSvJitZNEQBXdBNvGgadlEmyGMtE2JaJOgZwXUScjJmQA2IkS_qv35bBiEoYrOXZtPEXNs6mF9kQPXKfXLN-4A4UYouKV48b9WPQTJCGlKFP-_Er0-FXpt6X6P2wIOtkHnaYTMv_3kfKNiwVrCgazwZPWcaud1yVJ27DL4zw.jpg" width="400"><br>
 
 حکم اعدام امید جانمی، ۲۸ ساله و از بازداشت‌شدگان مرتبط با اعتراضات دی‌ماه ۱۴۰۴، که در زندان دستگرد اصفهان محبوس است، در دیوان عالی کشور تایید شد.
 به گزارش هرانا مصداق اتهام مطرح‌شده علیه جانمی، تخریب دوربین‌های مداربسته در خیابان شریعتی زرین‌شهر با هدف جلوگیری از شناسایی معترضان عنوان شده است.
@@ -263,7 +331,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-16 21:06:46
 
-<img src="https://cdn1.telesco.pe/file/b0TM0LdJE79gFfJkGFfNUG261agJV1NuZtV5KFS8bO9RkekrK3A2JWK9BFWRehonklosRYbuJzXOWZCWJqRGeEAOFo4nP1E1Wc0rFt3ZwqWr0CC8zG6u0FRXepkMqETXI3vN8-S6NmeHgpfoJSPLkEQdf4_HWmP43cabJwTc1IVEExPQKUecN9llPO1P2TCzzUL4MS27Qjt_s_5Ks-U_244eS_vX9eRnbTASj7pc84eioQ4OLOG5nigIwPuySV9naMjDZkmfR72hhqAQIY27D1qKGmpwS6MetVOBTetMYAkvzkG24x0tSiFVqL4SzbkDSHSNWKRFogoGKPQ2SjxAsg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/dJtl41x8s7_NWGwuEksA4riuur4vVBxDqUnARBZBJE4FBkNL-VjmGSAHc-lYr26Fgws3H6WKDTLTGec1el2dQTur-bKX11FJXsKX-_UJTk1E4jpaLJJaQxWChr_EhM22NSFptFIujeWEHsWV3zjLlhlYaZWGg_HQ2ebneOuFjUR_eiwgGnsZKU5Ivp1ypnP5s6UnxN5K9gx0ojTw1a-nrXOCttF33s7Qj1Anh915Hz3pqVOTVMtQ8x6u83uHC85TPg_NwXlRXSSJWDjMSDmyiVbyUjccdlJJXZZ5BDeTKMbHBk_fOurzyFLJjo2f_LdxNNM5VXfUZjswkl6GTuCh9Q.jpg" width="400"><br>
 
 وکیل آرمان معرفتی، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، از نقض حکم اعدام موکلش در دیوان عالی کشور خبر داد.
 آرمان معرفتی پیش‌تر همراه با «اشکان مالکی» و «مهرداد محمدی‌نیا» در پرونده‌ای مرتبط با آتش‌زدن مسجد جعفری در محلهٔ گیشای تهران به اعدام محکوم شده بود.
@@ -296,89 +364,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79479)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-16 00:59:20
-
-<img src="https://cdn4.telesco.pe/file/h4k6RKwTSpxjECNw4QlYpz2LNzt9DM3UnprAH_8ZvaL9fitG2J-wJImJjbxuxCcc70AGEKfoa2u28w2srun_ufS04m4IpVdx55KQp_ewAGEsOpiBQveeAZKBzH4gUnsdOjUREMx4YVhtIcZl-VIddJrhSgVnqDUdoR4VH4yOZx6cW4XMPv9z7ywg0B_7thU5Yy1g-OIiBqknRaB6sp8G3NmFenmYbMdPgOnw-rzgaaX-mDn-14dA3mALjpnb4xiHftu6ASf7-WHSQ7JIyveNDNxMICltggBPds2kQ9GjYBfRFClNtj8R4qFEj7N2EFkCB8QVqrjGV7eTm1eSnePuGg.jpg" width="400"><br>
-
-محسن رضایی، دبیر شورای عالی امنیت ملی جمهوری اسلامی ایران، روز سه‌شنبه با انتشار پیامی در اکس از آغاز اقدامات عملیاتی برای «شکستن محاصره» دریایی خبر داد و اعلام کرد که نیروهای مسلح دستورات لازم را در این زمینه دریافت کرده‌اند. او در این پیام نوشت: «در کنار اقداماتی که برای خنثی‌سازی محاصره در جریان است، گام‌هایی برای شکستن آن نیز هم‌اکنون آغاز شده است.» رضایی گفت: «نیروهای مسلح دستورات خود را دریافت کرده‌اند و گام‌های بعدی مطابق با یک جدول زمانی از پیش تعیین‌شده اجرا خواهد شد.»
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79478)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-15 19:42:32
-
-
-
-بخش‌های مرتبط با ایران در سخنان ترامپ
-دومین روز نشست اجلاس گروه ۲۰ در فلوریدا
-ترجمه ماشین:
-🔘
-نخست‌وزیر جدید [اسرائیل] اجازه نخواهد داد ایران به سلاح هسته‌ای دست پیدا کند. این را می‌توانم به شما بگویم. او [آیزنکوت] هم به همان اندازه [نتانیاهو] قاطع است. هر دو در این مورد موضع یکسانی دارند.
-🔘
-آنها نفتی ندارند. آنها اصلاً نفتی ندارند. کمتر از یک هفته برایشان باقی مانده است. در واقع، قرار است همین هفته تمام شود. چه کسی می‌داند؟ چه کسی می‌داند این به چه معناست؟ تعریف کردن آن بسیار دشوار است.
-🔘
-درباره حمله به ناو لینکلن: با موجی از حملات مواجه شدیم؛ ۱۱ موشک از پیشرفته‌ترین نوع که با سرعتی حدود ۶ تا ۷ هزار مایل در ساعت حرکت می‌کردند. می‌دانید، سرعت بسیار زیادی است. موشک‌هایی از پیشرفته‌ترین نوع.
-۱۱ موشک در مدت بسیار کوتاهی، حدود ۱۷ دقیقه، به سمت یک کشتی می‌آمدند و از آن ۱۱ موشک، هر ۱۱ موشک سرنگون شدند.
-🔘
-تا اطمینان حاصل شود که ایران هرگز به سلاح هسته‌ای دست پیدا نخواهد کرد. هیچ‌کس دور این میز نمی‌تواند خواهان دستیابی ایران به سلاح هسته‌ای باشد. فکر نمی‌کنم... تقریباً می‌خواهم بگویم دستتان را بالا ببرید، اما کمی نگرانم که این کار را بکنم، چون ممکن است کسی دستش را بالا ببرد. خیلی تعجب خواهم کرد.
-اما ایران نباید سلاح هسته‌ای داشته باشد. آنجا جای بسیار بی‌ثباتی است، با افرادی که به‌شدت بی‌ثبات هستند.
-هیچ کشتی‌ای حتی نتوانسته است به ورود به آنجا نزدیک شود.
-پیش از آغاز درگیری، رژیم روزانه دو میلیون بشکه نفت از راه دریا صادر می‌کرد. اکنون صادراتشان مطلقاً صفر است.
-کشورهای دیگری که به این نفت وابسته بودند، اکنون منابع جدیدی برای تأمین نفت پیدا کرده‌اند و در واقع، نفت را با قیمت بهتری تهیه می‌کنند.
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79477)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-15 19:41:51
-
-<img src="https://cdn1.telesco.pe/file/QN8IYlnHBginwTrpfw08YAY63K4iWtOChP_c3Yi_C8p9o84U6zpE-gPVMdmG3HqZqxgS0zmsEFISGUyeBsGmgHYUsEaWASC_d8FaEtFJFq7KVg_TLPzyJpyitQV0RXKBtCV196qd648BPca_UT7lE2F3eEA1vihr4rom4SH_MeIibtdh93DpxscaeR2PUrJ6CIhmtsRzdrNFJi0tkrmcJ_vDLOGpvCtmOQZ0Z-bO3uPoc5eUA2z8Dtqxcuf1BukQgDhbT-Hw01ZVibrBXmHXOeItc2bp2z9p4OQjLq8UKfmmLGYypgroTiPZr6mPKRehK7qnaaSsTYocYYVwtaQiQg.jpg" width="400"><br>
-
-احکام «معصومه حیدری»، خواهر «جواد حیدری»، از کشته‌شدگان اعتراضات سراسری ۱۴۰۱، در سه پرونده تایید شد.
-این احکام در مجموع شامل چهار سال و ۱۱ ماه حبس تعزیری، دو سال ممنوعیت فعالیت در فضای مجازی، ممنوعیت خروج از کشور و ۸۰ میلیون تومان جزای نقدی است.
-پیش‌تر حکم چهار سال و دو ماه و یک روز حبس تعزیری «آروین (محمدرضا) ایران‌دوست»، فرزند معصومه حیدری، نیز به اتهام‌های «اجتماع و تبانی علیه امنیت داخلی» و «فعالیت تبلیغی علیه نظام» تایید شده بود.
-@
-VahidHeadline
-در ادامه فشارهای قضایی و امنیتی بر خانواده‌های دادخواه، احکام زندان «زهرا سعیدیان‌جو» و «امید سعیدیان‌جو»، خواهر و برادر «میلاد سعیدیان‌جو»، از جان‌باختگان اعتراضات «زن، زندگی، آزادی» در ایذه، در مرحله تجدیدنظر تایید شد.
-امید سعیدیان‌جو با انتشار مطلبی در حساب کاربری خود در اینستاگرام اعلام کرد که خواهرش زهرا به دو سال و خودش به سه ماه حبس محکوم شده و احکام صادرشده در مرحله تجدیدنظر نیز تایید شده‌اند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79475)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-15 01:09:40
-
-
-
-ترجمه ماشین:
-ترامپ: خب، من با آن گفته موافقم. همه جنگ‌ها باید پایان یابند. از این حرف خوشم می‌آید. اما گاهی باید برای پایان دادن به یک جنگ، وارد جنگ شد.
-برای مثال، در مورد ایران، آنها نباید سلاح هسته‌ای داشته باشند. ما ضربه بسیار سختی به آنها زدیم. آنها دیگر آن کشور سابق نیستند. کشورشان با آنچه شش ماه پیش یا یک سال پیش بود، بسیار فرق کرده است. علاوه بر این، ما به آنها ضربه زدیم.
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79474)
 
 ---
 
