@@ -3,13 +3,13 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-17 11:43:29 </h5>
+<h5> 🟢 Updated at: 2026-12-17 19:00:12 </h5>
 </div>
 
 
 ###### 🔵 Post time: 2026-12-17 06:34:41
 
-<img src="https://cdn1.telesco.pe/file/S5SXt6CVXzNmmIzRfQxKGhdsW8eF6oawy-VejUzCz0nsyWZ49WymsVOmY2OmxI0JofYgf-Muic8uhePIXnjsbaVx_JAeFqqxVAkIqJqKNopv7ck0wkiM46GQ7DeeiZB78HNAGFWR7skKw7rUfnDGSbgIfTMCU5KIIoCI3RNOZYoLlMkiRhDpWzHlvwUgys0yWj4i20adoxGE906RciIo5Ao8jx16FBsw8pC9NAcFLFKXfKtOvUwjg4_SQJDY2Q0Ognh5B0NWUSMBXdIZl2N5pKyRUWLDf0TnUjtc0m-UCCQIK-rBjqn1MS9t1dkObK83-GfKGS0TSayO6B23LAGE-Q.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/MmL6-7TAuNQuQV8Q2kYR3SrrhJUz9VF6XPRvEKQVMyZDMiplcSNcF_MFrUew7ClshgOuOWwJlpb0ZW7ZOCuFEU-6FIzHm6pvP3hp0PTWMliigkPfFCZkUJvSlAfK7_MIeMNLvuIFq70SlncCAgAiVv4h2DrElxgTJMI1kPCFXV8pX38umlFjqpANG3mHuf3KWe7oNgWC-_seYvoJHVCmvftgswz9jhy1zAdDQiP4OHZgpO5hj8jbo9jxjhcLG2LwkGsk_U0gmx7Hs_kaKiBhVh0xDbEyykSY2GQtrDT06om8gITAS4jM6d2ueoEjxemA4Wl7EtQvVG93p9tXNUyzEA.jpg" width="400"><br>
 
 رئیس سرویس اطلاعات امنیتی کانادا می‌گوید تیراندازی‌ها به کنسولگری آمریکا، کنیسه‌ها و کسب‌وکارهای متعلق به یهودیان در تورنتو، «نشانه‌هایی از شگردهای عملیاتی» دستگاه‌های اطلاعاتی ایران دارد.
 دن راجرز روز چهارشنبه ۲۵ آذر در سخنرانی پایان سال خوداعلام کرد که تحقیقات درباره مجموعه‌ای از تیراندازی‌ها از داخل خودرو به این اماکن ادامه دارد.
@@ -76,7 +76,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-17 06:25:47
 
-<img src="https://cdn1.telesco.pe/file/euPQ2oOnZ0Y1wNG_5_qmhHgUCIfItOtgLf5htA-HFlqaoUUW0yv8oCPGwt9agXQzQ7nly-ZvTAiGrR9bYQONj_Oak0XQtt-p2GW42PZhSvEoIYHNCruTY2aGrERRtc6AxA78TKF33awBSB4cMf_ZkMn2nDzXZGo4wMBxRnUaK1BGaxiLTiK1gLR1xbkCt9t5ctDR4SzcpLHjPmeXEi6OExieNnTnXew6K7GBhUxr9uHToX4uFTWp7cOro5OSVGPNjHh2brehFULds6RNESRm9QFu86djl24huQAq8HX8L40Rn8OPW-e3EItsmeyw85eko0wMamxPyGOVwRPjBlb-BA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/XDnZeYh-ZzLIPnLcPq4P-U8Mdc7Q6zDzjOgvU7nixT5ik6WX_NEhdv7q9UH6_5dLJfD9vgKO-mj-gTup2SIrAxXO68duLzIJ6-n0sInt06L9BQb-Lb6I9AvghMqi6-0iwfIGbm7e_dnMb-E3nY-l3WnE4m8Viv-rEh7YN_vb5gtdQsiWb0cTjKxy8j4W7NCnXmuOq2qwNB3N3nKFL7GpLScFltLpDn6d3qjFUkjDt0Vwr7cDo6lK_J1C-WdqOmJ46DByiEgsKJklMw1AGow1lXhGpMWYkQ3cZ_5m2vwBEdZvAqk2_4hsgud9lMu66IKNHNxrqQVzm5poDOe_-zFNtw.jpg" width="400"><br>
 
 دونالد ترامپ در گفت‌وگو با خبرگزاری رویترز گفت که شی جین‌پینگ، رئیس‌جمهوری چین، خواهان پایان جنگ ایران است و نمی‌خواهد تهران سلاح هسته‌ای داشته باشد.
 رئیس‌جمهوری ایالات متحده  افزود که در ضیافت شام سه‌شنبه‌شب با همتای چینی خود دربارۀ تعیین ضوابطی برای هوش مصنوعی گفت‌وگو کرده است.
@@ -199,7 +199,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-16 21:10:04
 
-<img src="https://cdn1.telesco.pe/file/odsrBPWZtLqmGtJW6yO2XlgLtvajDpQwTJ79NQSzqcrP4EyNoxxmP0RG4v8CMhaZ82wosZY4fg-ML18QbmdaK_FJ6IUFi6D7GV3vpdI2Zd6MgUOTsq6yOaNyFfl4IDEVt-Ea4SQjNKeYMPotz-Io4hGLgUyXLsUrmuj3zhlDX0e5jDA37nsiTj-wZz2SOXW6-PaZ_24qLVcea-IqOxAECDoE6KawvSrq3Vic5EZSF9wjjkzz1JV7DXYb-NPjXHr2Y_D3BX3riF6gm3OQFUextOTrcW-gLwdljqH2Qn82Q2TOYEpWEhwkq89s30JIy6LfK4pzM4G9Dmkti5hfD002eQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/GYJyX_BCPIIhLE38HQsbvc9hv6copF5JynMt5pmj70AedEhZJ2w1UDRlxtrOVUkLnFG_fkTefnc9WOAa5xfYWx60FuWg57VwOEt0cZCmx2mxrCpqw9Yf370oOoZZano-f85TdmGKoqvQmHg7F29WHmzecCSGsfOSN9DlGs4EL7HiC_VAy7X3m81ncTh3f1gfXJhYW7Mdt9UXfDccO7pCnL5r3q7IH7LHJ6TFgqFdobAe7ifPD5sHWmsmIN3T5z7z6gFg8epmVMa_1T9jNsz1OYyqhHTC2ucyeQBSecdmgHGlguVKFgrJ3EY5SP8e0oeWwCHH0t3q0SeQzMMPsPdsiQ.jpg" width="400"><br>
 
 اسوشیتدپرس گزارش داده است که بامداد سه‌شنبه ۲۴ آذر، آمریکا گروهی از مهاجران ایرانی را با پروازی به مقصد ایران اخراج کرد.
 بر پایه اسناد دادگاه، برخی از سرنشینان متقاضی پناهندگی بودند. مقام‌های مهاجرت آمریکا شمار افراد حاضر در پرواز را اعلام نکردند.
@@ -303,7 +303,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-16 00:59:20
 
-<img src="https://cdn4.telesco.pe/file/g1cmTP79DQLo0l5vTNqi9xeh3JwZBfFcyN_rsM_1w5r-ek-v4g9yeimFzUOJ_6TRvY73W0J_wq9l_5WCbqo2lj_HuzkcwoB925Ougj1VZz_ZkvEvpSwb1lVycxWy1UwlFnY5hs1dXkdwsti6oqQh3pzsSJYrOYK3wHRXxgj5lfMn83UpNE7jVXrxH_okQHHhF0U0p9NQTyZI6ZJ3xDpuNUEjbwLaL3t02wgVQfmYBdLDeeWZhsoSRc2wl2q7FCY71xavv9s5S8lzAUJ-NBP-eLIn_a4dAazVxxF7kyIG8iP_zNlOhS0sX1v8ucgGozO3sXGNl2D7TTsVHj6eepCb_A.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/h4k6RKwTSpxjECNw4QlYpz2LNzt9DM3UnprAH_8ZvaL9fitG2J-wJImJjbxuxCcc70AGEKfoa2u28w2srun_ufS04m4IpVdx55KQp_ewAGEsOpiBQveeAZKBzH4gUnsdOjUREMx4YVhtIcZl-VIddJrhSgVnqDUdoR4VH4yOZx6cW4XMPv9z7ywg0B_7thU5Yy1g-OIiBqknRaB6sp8G3NmFenmYbMdPgOnw-rzgaaX-mDn-14dA3mALjpnb4xiHftu6ASf7-WHSQ7JIyveNDNxMICltggBPds2kQ9GjYBfRFClNtj8R4qFEj7N2EFkCB8QVqrjGV7eTm1eSnePuGg.jpg" width="400"><br>
 
 محسن رضایی، دبیر شورای عالی امنیت ملی جمهوری اسلامی ایران، روز سه‌شنبه با انتشار پیامی در اکس از آغاز اقدامات عملیاتی برای «شکستن محاصره» دریایی خبر داد و اعلام کرد که نیروهای مسلح دستورات لازم را در این زمینه دریافت کرده‌اند. او در این پیام نوشت: «در کنار اقداماتی که برای خنثی‌سازی محاصره در جریان است، گام‌هایی برای شکستن آن نیز هم‌اکنون آغاز شده است.» رضایی گفت: «نیروهای مسلح دستورات خود را دریافت کرده‌اند و گام‌های بعدی مطابق با یک جدول زمانی از پیش تعیین‌شده اجرا خواهد شد.»
 @
@@ -348,7 +348,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-15 19:41:51
 
-<img src="https://cdn1.telesco.pe/file/TlB7INwb96O_mavT02mraNwZjIvRlM2K7ctDYTqMwjTpzveRPhR8p8FAFhtPSWQaqTKgeRkqhRvaA77iEURVhWixSu-1NmbQQq-Xv2VpPVCtmSuIip0bw84ghG5BkFErYUMHJie_R-l13gwIxZ-V9MWv2NpuF-FtpNHjlutTaS6wAQOVkeXnm2gITSzujvmhqoidru_Vx4Q9wKDqpAEyDaeYz5yyhqlsR5PP5STH25YSdz3KWAFQowAs09rh3lsB5EFbtXa9Sno4VH13cimuQCGE6SuZtK2-papPf15XX_5UJv-3mcpQ4eCPIi7Wl1dI4_Ak6AjU-u4lBmVttRCefA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/QN8IYlnHBginwTrpfw08YAY63K4iWtOChP_c3Yi_C8p9o84U6zpE-gPVMdmG3HqZqxgS0zmsEFISGUyeBsGmgHYUsEaWASC_d8FaEtFJFq7KVg_TLPzyJpyitQV0RXKBtCV196qd648BPca_UT7lE2F3eEA1vihr4rom4SH_MeIibtdh93DpxscaeR2PUrJ6CIhmtsRzdrNFJi0tkrmcJ_vDLOGpvCtmOQZ0Z-bO3uPoc5eUA2z8Dtqxcuf1BukQgDhbT-Hw01ZVibrBXmHXOeItc2bp2z9p4OQjLq8UKfmmLGYypgroTiPZr6mPKRehK7qnaaSsTYocYYVwtaQiQg.jpg" width="400"><br>
 
 احکام «معصومه حیدری»، خواهر «جواد حیدری»، از کشته‌شدگان اعتراضات سراسری ۱۴۰۱، در سه پرونده تایید شد.
 این احکام در مجموع شامل چهار سال و ۱۱ ماه حبس تعزیری، دو سال ممنوعیت فعالیت در فضای مجازی، ممنوعیت خروج از کشور و ۸۰ میلیون تومان جزای نقدی است.
