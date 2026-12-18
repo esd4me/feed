@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-18 09:32:46 </h5>
+<h5> 🟢 Updated at: 2026-12-18 17:00:46 </h5>
 </div>
 
 
@@ -29,7 +29,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-18 01:08:56
 
-<img src="https://cdn4.telesco.pe/file/jJ0vQYtGfSoQXBL8VJul_hu0K1rzyHGzsEYbS0qh2gMomwq-zCC_gG-ngu8thz2dJc_0s-afeZE_I1wCH3GLPBGEQXUyDqdwv_3Pvj_zZ2-LVBLuDy0FcC8mVNf8J-Qrt3v-N3GPU45ibVtY6zUQlf4-119jIVpGKgPC1FB3uGaeuuyxfgrw_X16YGnLxgUzrLcFy5LBeMmAyOFVV6z1Dr7JcECYiXxyjuw5LtATbHKKsPjH-jqas9ll02C45QkUy0wEDh7QI24mASPavvCUGcdTXSpotFj8rFj98QGEH6vIH2maWmdSg8JdXIRCS4BTWnszl4sVTFvLK7KQrmXHYg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/S9JbbHExnUkWHzIOJiOBtySy7nRTssxBuUhUP_2pH9DlXHEji7JGAmec2YT4kvfir9oFNpp0libRSHo0EoQdlD8fk2RNzKXGTyDUf3eAMNNlXCI71h2rjSnqqHjwBhAYUDHdA3sDTp3BNc-YTqFjlzoKoT_Ja3xLulHaTBVL5nN8l0DbWeGHm_WLWApogI2ty4lynlqmmolKbauKjIGhPB1P2rnuOzDtkbxuXZFgohR2m9PCeEDpJDRdAYUjPiEacGZl0tZWRruVO-KiOA1VEQh1cRvetzW_C_bWonPvmTCAravVsHoiC33mLMp_7BZ0lOO0WKqEuUYELk3A8WTdjA.jpg" width="400"><br>
 
 پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران، را به تصویب نهایی رساند.
 این قانون پس از تصویب در سنای فرانسه و موافقت پیشین مجلس ملی در روز چهارشنبه ۱۸ آذر، به‌صراحت در مادۀ ۲۱۵ قانون مدنی این کشور مشخص می‌کند که تعهد متقابل همسران به زندگی مشترک از طریق ازدواج، هیچ الزامی برای برقراری روابط جنسی میان آنان ایجاد نمی‌کند.
@@ -116,7 +116,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-17 06:34:41
 
-<img src="https://cdn1.telesco.pe/file/MmL6-7TAuNQuQV8Q2kYR3SrrhJUz9VF6XPRvEKQVMyZDMiplcSNcF_MFrUew7ClshgOuOWwJlpb0ZW7ZOCuFEU-6FIzHm6pvP3hp0PTWMliigkPfFCZkUJvSlAfK7_MIeMNLvuIFq70SlncCAgAiVv4h2DrElxgTJMI1kPCFXV8pX38umlFjqpANG3mHuf3KWe7oNgWC-_seYvoJHVCmvftgswz9jhy1zAdDQiP4OHZgpO5hj8jbo9jxjhcLG2LwkGsk_U0gmx7Hs_kaKiBhVh0xDbEyykSY2GQtrDT06om8gITAS4jM6d2ueoEjxemA4Wl7EtQvVG93p9tXNUyzEA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/dq5ujQRZcd04Dl8jlerYhr7NlejjOeQkjqUox6c8ExlBMFbI1yWNqVIrjgRiH6kjxbYV0KICqncKED358WI1IhWlY0N4j-8bfsHgq-1LyGsqYFrVINqC0LXkZR4NPx7GH4udb0d8g-d-qX7WgEW68Aea4KzO8aYPxAJ2ucuf1kFiAUbViGvVlIlKIRkFP92wiAk7cQc6H1o1xrvIyN0SQKouK8iIC7M3CDQGxKt3pzgs3O6Mn7M8-VXQF2GuGxZgPO0qKOucQU86rgK0GGcevxoQXbuAznyoMQ00DYo-Q_--KeHJXwE2ee0NOB83O5q8_WwP-vfCs31u74ORvx-SKA.jpg" width="400"><br>
 
 رئیس سرویس اطلاعات امنیتی کانادا می‌گوید تیراندازی‌ها به کنسولگری آمریکا، کنیسه‌ها و کسب‌وکارهای متعلق به یهودیان در تورنتو، «نشانه‌هایی از شگردهای عملیاتی» دستگاه‌های اطلاعاتی ایران دارد.
 دن راجرز روز چهارشنبه ۲۵ آذر در سخنرانی پایان سال خوداعلام کرد که تحقیقات درباره مجموعه‌ای از تیراندازی‌ها از داخل خودرو به این اماکن ادامه دارد.
@@ -306,7 +306,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-16 21:10:04
 
-<img src="https://cdn1.telesco.pe/file/GYJyX_BCPIIhLE38HQsbvc9hv6copF5JynMt5pmj70AedEhZJ2w1UDRlxtrOVUkLnFG_fkTefnc9WOAa5xfYWx60FuWg57VwOEt0cZCmx2mxrCpqw9Yf370oOoZZano-f85TdmGKoqvQmHg7F29WHmzecCSGsfOSN9DlGs4EL7HiC_VAy7X3m81ncTh3f1gfXJhYW7Mdt9UXfDccO7pCnL5r3q7IH7LHJ6TFgqFdobAe7ifPD5sHWmsmIN3T5z7z6gFg8epmVMa_1T9jNsz1OYyqhHTC2ucyeQBSecdmgHGlguVKFgrJ3EY5SP8e0oeWwCHH0t3q0SeQzMMPsPdsiQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/rImTvVYrpCiQuTFpwVqjG34FPOWFV4O48PCE58x-XPLlu1xPyK9cIROsf9JE4iIr9lKsXQs4abbeqULairW_MFfrAHBNDVIfsdJoX0CIDskVEDMhUNhfZGRvnc7SG7V90AKSfCGHnejI7LA9XUFZFL2_yxPtvEgTizudlWm_84LkGvJ1KLMJtHUUTJA3aNqghEyO-enGE1KQz_FYytk3nF6xij8qhUKLn2uezXoiRABQFOhKS3LF63VCjPpG6JJK3xw6D305Wo5Bj5P4CWyRudXqIIz7ZmcTjZTtG7N2WeNmsA7EXSS_ZVXrrfxF5H7q-VgPs2YwKeM1C0p8fyKuGg.jpg" width="400"><br>
 
 اسوشیتدپرس گزارش داده است که بامداد سه‌شنبه ۲۴ آذر، آمریکا گروهی از مهاجران ایرانی را با پروازی به مقصد ایران اخراج کرد.
 بر پایه اسناد دادگاه، برخی از سرنشینان متقاضی پناهندگی بودند. مقام‌های مهاجرت آمریکا شمار افراد حاضر در پرواز را اعلام نکردند.
@@ -348,7 +348,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-16 21:07:45
 
-<img src="https://cdn1.telesco.pe/file/k96uYvXl_wDaF7L9DO2_9Xw8KvAHUfNoZyCAx4KpfJ8--JtUCuwJgjxX5TarkVepvXQhcOAM73VIoUJiMXK4PAm4G6673tTxl9EvVyMTMyDFyZqiOhRzc6FMWoWE_tcVm3ZcnysrAH_8J5_2e3mjCvTmfeHnekjIhP50PnA9jg9SHlRSvJitZNEQBXdBNvGgadlEmyGMtE2JaJOgZwXUScjJmQA2IkS_qv35bBiEoYrOXZtPEXNs6mF9kQPXKfXLN-4A4UYouKV48b9WPQTJCGlKFP-_Er0-FXpt6X6P2wIOtkHnaYTMv_3kfKNiwVrCgazwZPWcaud1yVJ27DL4zw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/bqkxi71rsGmunsYDY6QtS7hvVdd4Fp3Rg6MT0YM4GMusWL9kEIZaRx7zszOliZv83ghbW2xqEgPIu2aqcCsflcqCZr55Zd64LQtgwppaZFODHILArL75-I5FNUT0pbRcxc2IzlvEC3GV94QOPtWVQbdWctkoGB_LQt74srjwtXvmnooNTv6XNcdbJUT_1MimXWrtpZZiSpOAKfMFgA6TzW9sLPH6vonmDvmL2vZ4rjKvBiqe9ZP8WAwEApH_tYCddEVom5FPK1AwhA6XOeWwpWTZvfWaAOHE8Q7Bo95wGn2y31PaXPeRQAGjF4302HS06ko5bP_-bTWmFzyzaa6JOg.jpg" width="400"><br>
 
 حکم اعدام امید جانمی، ۲۸ ساله و از بازداشت‌شدگان مرتبط با اعتراضات دی‌ماه ۱۴۰۴، که در زندان دستگرد اصفهان محبوس است، در دیوان عالی کشور تایید شد.
 به گزارش هرانا مصداق اتهام مطرح‌شده علیه جانمی، تخریب دوربین‌های مداربسته در خیابان شریعتی زرین‌شهر با هدف جلوگیری از شناسایی معترضان عنوان شده است.
