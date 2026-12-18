@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-18 03:33:37 </h5>
+<h5> 🟢 Updated at: 2026-12-18 09:32:46 </h5>
 </div>
 
 
@@ -141,7 +141,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-17 06:28:01
 
-<img src="https://cdn4.telesco.pe/file/vTOQE3Qc8cz_7NiVdIRL4BnA3k2utagNQAmrZkKywt34Y42ET2W_zANz8fNoEAd4CAJ7IpHmtww_Zl_mHF5CsPCF2eelKo9k-gvuotm-bNhz_5QJhxIxlFNWWwagPuPuUtJ3DfI19vHb8leODkaZzA1R4zd6TGcmsZlLt-fKS9TDs6ojnAfBUa1jA-Cv-D2mzx9Ew3dk0GblxoAm53-xEHyiBYbkyX5OPFvKeI_8fIoUXw6jOqqcD0MlFBl3Nsmx9jCKTzyW4S98_4RcrBpVUvhbRcSsHIOPjeLc6EtSZtRl5dNC2ZadqYim-bbcNRoIG7_KRLKtOoBLB9gASgN0DA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/bh5rsgGfSLeDZUknDxMZg2Zrrjwn4oKEgk5Np8xw_Oceq9ljW_5R1EddzfqdAIkQjKW4iNdGCM4Mj-k-Ui7BDLVWaZ5TGR2RdEvIRP7TAAYwmRJb4QpCUWNNln9_B7EbobH_7r6m2zQ7t9-4LaU2XSbe0mkcXpi8gYs7mvA42CQi2qiygeg8Y0TIXRzQ199pto1BARaSudFqWsRQlwUl43X943C4QYchXN95ujCdPjRoIgV8Sy0ZfwsgsZkXCePvhPaDQDEr3-v2Kod8WC_waw0eUuE7HHyTzxG9IT1xz1oqLsVhMbajsUmvjOklOuw3qkvsoxgLBHk_Vhmt3Y-Gyw.jpg" width="400"><br>
 
 مرکز رسانه ستادکل نیروهای مسلح در واکنش به آنچه که «روایت‌های منتشرشده درباره سلسله‌مراتب فرماندهی و دستور برخورد با شناورهای جنگی دشمن» خوانده شده، اعلام کرد: رئیس ستادکل تنها از فرمانده معظم کل قوا دستور می‌گیرد و هرگونه ادعای دریافت دستور از دیگر مراجع، فاقد صحت و اعتبار است.
 محمدباقر قالیباف، رئیس مجلس شورای اسلامی اخیرا گفت که در میانه مذاکرات اسلام آباد در گفتگو با علی عبداللهی، فرمانده وقت قرارگاه خاتم دستور حمله به ناو آمریکایی در صورت ادامه پیشروی را صادر کرده بود.
