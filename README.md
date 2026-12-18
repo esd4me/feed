@@ -3,8 +3,26 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-18 22:01:21 </h5>
+<h5> 🟢 Updated at: 2026-12-19 02:03:04 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-18 22:46:16
+
+
+
+جهانبخش پازوکی، شاعر و آهنگساز شماری از ماندگارترین ترانه‌های موسیقی ایران و نوازنده توانای ویولن، در ۹۰سالگی در لس‌آنجلس درگذشت.
+او یکی دیگر از بازماندگان دوران طلایی موسیقی ایران بود؛ هنرمندی که آثارش، با پیوند شعر و ملودی و شناخت عمیقش از موسیقی ایرانی، در حافظه چند نسل مانده‌اند.
+او از جمله هنرمندانی بود که پس از استقرار نظام اسلامی، ناخواسته به تبعید رفت و در رویای بازگشت به میهن چشم از جهان فروبست.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79510)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-18 20:49:43
@@ -69,7 +87,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-18 19:50:18
 
-<img src="https://cdn4.telesco.pe/file/ewDL4zdphcKWzctS5UBttnewtFw4w5KDI_GTsH3KPpC58nddTKdSX898ZX0PP3BR_MrjZ45XwNtgIrZwa32eFTHt4dGAhD0F1ZHIEQJNQAOdGhBzLd0oRR9x1ruA0bjD94fbkumCOGhylNMsSywNtSuXfZfDKTaqbvxRvP7WYA1_4-V2p2ig0-gjeo75AuTieCREA_m6cRGhjybOcUdGLGUi7VZRR4sZiByO0Qxjsf0LFqlcUnryiPRxKvyl68FwzOoApj7ylRx-fx2Iqtwe3ewtvcuWYmv6hQC1ivQ_fnixocdX-VZDczStGgOU167tq0O7IVEQdQzD94fpp2BPlQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Thx1X_LJeRfjPnN5zoHrq2XReMZbN1-E2aeS7vzTS6S-3ej9RDIMTE90Qiposcz2GucwiOpGT9bOv1CDigMmX1RT4OS8e_Fl9kBdRztovIq7bG5l3SWr8PQOhaZRlfnf_s-sbu8bLYCGENO6yRb9LwbWJVvmn016khdZhtTSSHszW-C-ciLrPNgPtvuBLqti4N2sRcus5I89phaXGTb2X4Wx9ml8F1NFMeu28k5vxtl-Zo2EHivr3YhIl8GMlg4MWBsQCEjg2b4_gN8ApmTYaulJR0oQAfomfPvD38LzCrRok0umhZWmqLWNcStScAPox80P7KroejD55X3ZCImgPQ.jpg" width="400"><br>
 
 در آستانه نخستین سالگرد کشتار معترضان دی‌ماه، «حسین نجات» جانشین فرمانده قرارگاه ثارالله سپاه پاسداران، با نسبت دادن مسوولیت این کشتار به آمریکا، اسراییل و  مخالفان جمهوری اسلامی، خواستار آن شد که روایت حکومت از اعتراضات به افکار عمومی منتقل شود.
 جانشین فرمانده قرارگاه ثارالله در مراسم اختتامیه «اجلاسیه قرارگاه مردمی ایران پیروز» اعتراضات هفتم تا هفدهم دی‌ماه را «حق طبیعی» مردم خواند و مدعی شد که در آن روزها، اعتراضات توسط دولت و نیروهای انتظامی «مدیریت» شد. او در ادامه روایت حکومتی از کشتارجمعی معترضان در دی‌ماه گفت: «۱۷ و ۱۸ دی‌ماه کودتا اتفاق میفتد و ۱۹ و ۲۰ دی‌ماه برادران انتظامی و سپاه، کودتا را جمع می‌کنند.»
@@ -110,7 +128,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-18 01:09:53
 
-<img src="https://cdn4.telesco.pe/file/a1WIHa5yUBP9S3zmGe2peAheYdiOvNn-Dq-28s81QirEQfdZ7hXDxTDTOJaW83BXd8BqmC3eAaeMb6sYjdwi_LkTOhlydozmQ_kjFm7gEK_D8ZqMbjbcRZ3_bBw2gsAehofDNljlWabBNah_wl7Y9sJJuSg5TqJzKolLA67ka16Zc_DvVy1BxytuaKpzajLTNS9_uhDauVyEjyNRF2wvynHmRwMQ6pKtKr-Glf5qMQZi3u5mBD55DExxX0dnH1FaCqCwCP5THVtv-qP8Iqb7eTNNifhqpqW9DRKU4tp2HUtnnG0rYJNZqaUFpv_Sj1tVKslHdeKCpIUqf1bzTcbnmg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/MCJP0vWxO1134hGyX3ecclpgo7_yB9atYKKdV0hUF0S2sE3UthljfWyrPhQ9a2bZ-gvFeecdwe7_Qha0T8n76OSGRadevOa7FJn1iusC7s5gz-ZRg2ESB1n94J_oe7wT0GfV9sXGeZeoA2lMcOwCbesJaj3K0XuXrrT-h1_zkSjpliWRjrwlKu7J8FV6USFKQ9udofuu9oTHXehfeZtCAIpK6MW8d_IOMxYg1y6HkGqQSQGbz1gy77Ocp-b-o5fpZa_kv6PqsqFpjmwuWfcU7rBRWoT9fpenTjcxrmNABDXH-qA17gVqvTPPlOwfPJsAuUh2SvGgC2LTD5Sa-Te0LQ.jpg" width="400"><br>
 
 دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ ایران از کاهش ۲۵ تا ۳۰ درصدی تقاضا برای خرید گوشت مرغ نسبت به سال گذشته خبر داد.
 رضا مبصری با اشاره به تأثیر کاهش درآمد خانوارها بر الگوی مصرف مواد غذایی گفت: «زمانی که درآمد خانوار کاهش پیدا می‌کند، خانوار ترجیح می‌دهد از مصرف پروتئین به طرف مصرف کالری برود» و افزود که در چنین شرایطی، کربوهیدرات‌ها جایگزین مواد پروتئینی مانند گوشت قرمز و ماهی می‌شوند.
@@ -256,27 +274,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79491)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-17 06:26:29
-
-<img src="https://cdn4.telesco.pe/file/L_lVuR1AGtxV3kV3uht_ChqRgRGo2-7qTY4CmFOM1uhvmKMjdKJkClq4ncGBWRzsj3lqVuhvTTZXPAKWbd5JCewOCEQjgWe780tBAgtDs9mRObYJYE0hFIVnv8HKb_18VmZygZ0Nu6vW12JsGlu7oaEcls6ylzJ-1MqiPvKBGTeF7ZT12SsEYvfRg3OPKxXMFFORAbFAD3D58VXfgDWMypVYOEjayqn-zwtPOYnCZ_Ur25K0AS6b687OYvd0cJdRB7zTUgZpXHObxs2HOysBZROD1ZfzfzHdB2D_kIXAWBucz8DIe-6BkfxKBn0t3ViAx23ugYGIOMSCU2_shj9DQg.jpg" width="400"><br>
-
-اکسیوس به نقل از سه مقام آمریکایی و یک منبع منطقه‌ای گزارش داد که دولت دونالد ترامپ، گوراو سریواستاوا، بازرگان متولد هند و ساکن آمریکا را که با اتهام کلاهبرداری روبه‌روست، به‌عنوان رابط غیررسمی با مقام‌های جمهوری اسلامی به کار گرفت.
-بر اساس این گزارش، سریواستاوا در هفته‌های اخیر برای گفت‌وگو درباره ایران با جی‌دی ونس، معاون رییس‌جمهوری آمریکا، و اسکات بسنت، وزیر خزانه‌داری، دیدار کرد.
-منابع به اکسیوس گفتند او چند بار پیام‌های مقام‌های وزارت خزانه‌داری آمریکا را به مقام‌های جمهوری اسلامی رساند.
-شماری از مقام‌های آمریکایی و میانجی‌های منطقه‌ای با نقش او مخالف بودند. مقام‌های قطر و امارات متحده عربی نیز در کاخ سفید گفتند نمی‌خواهند با او دیدار کنند.
-اکسیوس نوشت استیو ویتکاف هم با استفاده از او به‌عنوان کانال پشت‌پرده مخالفت کرد.
-سریواستاوا پیش‌تر به کلاهبرداری و جا زدن خود به‌عنوان مامور سیا متهم شده، اما این اتهام‌ها را رد کرده است. در دولت ترامپ نیز بر سر اینکه چه کسی او را وارد گفت‌وگوهای مربوط به ایران کرده، اختلاف نظر وجود دارد و مشخص نیست دولت از او به‌عنوان کانال ارتباطی استفاده می‌کند یا نه.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79490)
 
 ---
 
