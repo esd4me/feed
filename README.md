@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-19 10:44:47 </h5>
+<h5> 🟢 Updated at: 2026-12-19 17:13:37 </h5>
 </div>
 
 
@@ -167,7 +167,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-18 01:08:56
 
-<img src="https://cdn4.telesco.pe/file/S9JbbHExnUkWHzIOJiOBtySy7nRTssxBuUhUP_2pH9DlXHEji7JGAmec2YT4kvfir9oFNpp0libRSHo0EoQdlD8fk2RNzKXGTyDUf3eAMNNlXCI71h2rjSnqqHjwBhAYUDHdA3sDTp3BNc-YTqFjlzoKoT_Ja3xLulHaTBVL5nN8l0DbWeGHm_WLWApogI2ty4lynlqmmolKbauKjIGhPB1P2rnuOzDtkbxuXZFgohR2m9PCeEDpJDRdAYUjPiEacGZl0tZWRruVO-KiOA1VEQh1cRvetzW_C_bWonPvmTCAravVsHoiC33mLMp_7BZ0lOO0WKqEuUYELk3A8WTdjA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/QUtFVJ6IYzdw9cJdmD4LkVpCVchfHN7fKMoeuCD1usC0v9t8LnVZrCayx0K4kfvzdH7lKIElLdNhDb91WUDfkqshSrboRH2WkdSVfwzUJNRf0FA8bjss5US3rEm-BrfdD_qGuNz3qS0C2oT_tTVfA3ElJEh-Q0V5EEtt-WbJThC-yyrRoFyio7rSIYXZQKe0pmjHhLx-uiPZ6n8jhziIUfp-8kTRH2QvEuRCp7PfFKUQ5LMFq_BYVWSXzexrchC2cjr_-OcvVg20UMggZSfbRAktGnJfRXlQV9sayp3VIys7BoPfhzExLI8fgYfmnGxxdYOkHZaEIqr3HPrfI3VhCQ.jpg" width="400"><br>
 
 پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران، را به تصویب نهایی رساند.
 این قانون پس از تصویب در سنای فرانسه و موافقت پیشین مجلس ملی در روز چهارشنبه ۱۸ آذر، به‌صراحت در مادۀ ۲۱۵ قانون مدنی این کشور مشخص می‌کند که تعهد متقابل همسران به زندگی مشترک از طریق ازدواج، هیچ الزامی برای برقراری روابط جنسی میان آنان ایجاد نمی‌کند.
@@ -254,7 +254,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-17 06:34:41
 
-<img src="https://cdn1.telesco.pe/file/dq5ujQRZcd04Dl8jlerYhr7NlejjOeQkjqUox6c8ExlBMFbI1yWNqVIrjgRiH6kjxbYV0KICqncKED358WI1IhWlY0N4j-8bfsHgq-1LyGsqYFrVINqC0LXkZR4NPx7GH4udb0d8g-d-qX7WgEW68Aea4KzO8aYPxAJ2ucuf1kFiAUbViGvVlIlKIRkFP92wiAk7cQc6H1o1xrvIyN0SQKouK8iIC7M3CDQGxKt3pzgs3O6Mn7M8-VXQF2GuGxZgPO0qKOucQU86rgK0GGcevxoQXbuAznyoMQ00DYo-Q_--KeHJXwE2ee0NOB83O5q8_WwP-vfCs31u74ORvx-SKA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/cOundxj2ItbyzzX8ZYJTxNM4L0KE2S8rtfxbKvn6LMHIAiyHoFUZiIbEmPwk2mtCxgnum0pRnwDSP1MWiGFPrJf5GZkbv5UPDgLnrdPnrSQPM-R1BnkgY5POUH8Vhr2W0w7CXlqqsMVYbJDXPejdntoAEsQKcxqZwH4IZxRh36fz650hKxw4JEmrc6mjJUA1eHOfv-zLL_OH2pY0r-LFFkiBkeRONnPMi4SOoIYTPA6-pnIHggnGMzwuIktvD9gZxF5iAkFk0FJqM9QPmNWkOVDp2YWPFUslKX89yCNSHgWo4GgcrZKxdZgvMFwx2XB2hy8gFDnq8s2NpVoWugH6lg.jpg" width="400"><br>
 
 رئیس سرویس اطلاعات امنیتی کانادا می‌گوید تیراندازی‌ها به کنسولگری آمریکا، کنیسه‌ها و کسب‌وکارهای متعلق به یهودیان در تورنتو، «نشانه‌هایی از شگردهای عملیاتی» دستگاه‌های اطلاعاتی ایران دارد.
 دن راجرز روز چهارشنبه ۲۵ آذر در سخنرانی پایان سال خوداعلام کرد که تحقیقات درباره مجموعه‌ای از تیراندازی‌ها از داخل خودرو به این اماکن ادامه دارد.
