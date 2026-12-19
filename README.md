@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-19 17:13:37 </h5>
+<h5> 🟢 Updated at: 2026-12-19 21:29:11 </h5>
 </div>
 
 
@@ -46,7 +46,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-18 20:49:43
 
-<img src="https://cdn1.telesco.pe/file/kdNpDDb6nkdgzauN0lGTWdhwpWB6EqJw_v_amZAzNxzpup2dEJViOIBdMY0EDG3-pUKNGkkv-9RCEJqdZ93dyFECSPRMu3C0O5aFz8xeXVdkwZFdM6uVlenC2PyMKvfWf7jj9nR9m3qMNLBZ_1tzwtxeqkg9Zl76IC6JY7jrV8NQ7M_qkkyXKZcAjMJ6Z-fjE2UsMNm3LMlrdN4OtLZIAbAvmeOuMBPPXo3G0BgGInEHSbJCU5uVj3NOc7iQOuyK2riSGsyFWDovU90e42unqsvjUVoivrdmqto_sAee19OzPb7vv0YA7OJC1QHfbLAfWq0rUg_ZoYvglLF9wgPCgw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/QDrWpxRkqPWaxx588uBS9Zg9O9f3Ecq1jDeXBrvA3jTljOo2H5r1c4MLSFqZn4DoBWI8gW1qSrQ-b9ipaNp1ioiahDCpP8SPdLs9kzuMb6g2U8OMwVLcn_3QwEIAbYL_Xx1PuAq6sdFnjP3Shp-F9GfhbaBS7539BkiLSKyIw7pEP5Tnc2fWOPFw6ChtxTjHTmJMJeUTk7qqDPVgqAFrdF-TuI1atQUnqxCWkc0kyhVAcaC0dwN5mOvOYLtb6fOSQlQ1OhpNGiPD6lwzw6qwvE4I-6x7UWib5_Sg2DhBDqP-nl6-5g1HwxxNy9ZdQjibv0UFjygOTyucMbGsnujNNA.jpg" width="400"><br>
 
 ویدئویی در شبکه‌های اجتماعی از پدر عباس قنبری منتشر شده که در آن از مردم می‌خواهد یاد فرزندش و دیگر جان‌باختگان اعتراضات ۱۸ و ۱۹ دی‌ماه ۱۴۰۴ را با دست زدن و کِل کشیدن گرامی بدارند نه اینکه گریه کنند و غمگین باشند.
 پدر قنبری از جان‌باختگان اعتراضات دی‌ماه ۱۴۰۴ در این ویدئو می‌گوید: «به فرزندم افتخار می‌کنم و از مردم می‌خواهم به یاد جان‌باختگان دست بزنند و کِل بکشند نه اینکه گریه کنند و غمگین باشند.»
@@ -68,7 +68,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-18 20:30:44
 
-<img src="https://cdn1.telesco.pe/file/U9zEsquEvG-YsH5rA96QFpSmEm0sLc_rY2k9KR1PZ4tj86TqUAk8GaC_HA5JlrUxHuhV242IuLW8nV3V703zdR1bzmE-Fo2o_0pAdq4wHL3w46eKedrf8vvw5Sie7cv-K-COFJih1xnGn_jpuuW5FRIKdWNctjchn6bWpkU2n9Oh-Xbu7OzwY1rvDuDghtqcLAzpmSN3x_nShVb_I4vpQdENYfIko3vPvtZD1MAaQy6p6LNw8VJazFRuPDW6hYd5kw8uJLMomE8wUm3SA9moIyKlXvWXYUuxWQfhab3kOx61xTwcxMqqgJarUYHVR3xJUVhhpQgnxrzv87_lM5KswQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/e5JuOw8_zWQeMxt5cuiJ9abHPfk5f8yX0MWtxqXk5lMv9BjeurfE3xwAnl4cd7firt9AsZygAWoAdnLb2rOL0LZ844XElNHh1AIvkasVAdO_RNTBYb1T--xjB8l3x1qMIF5ociYAnKc22LHy_sJUP4BxDfF1LE-mQ9qVfu_YkhPX2uqzocSqEwGjf2GBs0YMpDrU6qJ3MJmoOAXO6sQFHi3ncUD5tI_af5Hrs2_x9Dvq8XiC9PlXZ0WKDuqLXcl-GF6WEu4PLe_iYgoX39eDrD3TPQxWajz0SNF-GgezJC9hzGlpm6xK-JyBxk88uS32RMJiULpE6LVXK5PUysa8zA.jpg" width="400"><br>
 
 علی الزیدی، نخست‌وزیر عراق، پس از اعلام خروج نیروهای کتائب حزب‌الله، از قدرتمندترین گروه‌های مسلح مورد حمایت جمهوری اسلامی، و بازگشت کنترل منطقۀ جرف‌الصخر به نیروهای دولتی، از این منطقه بازدید کرد.
 این نخستین بازدید یک نخست‌وزیر عراق از این منطقه از زمان تسلط کتائب حزب‌الله بر آن در سال ۲۰۱۴ است.
@@ -87,7 +87,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-18 19:50:49
 
-<img src="https://cdn4.telesco.pe/file/JFSMWmzFZCCaVHU9f2Z7Sap1kzvoOUTHvynuMu1Nmiysc0891GQKv1FcDHduu2f5PkF2ci6eFL6DJ7Uy7hsEK6RFlmRWQllEyc42PnymWnWzgQetzstm381VdJA2krAm6YVuz0CarUf9z_fLCDBml9fM1HE8025r5-dn5qvXq8OW_QonjLUFjU3YCzuuh7jeSpDpP64_LE7JpfPh3-tOGmWnQbc-EYMDQwhffwsYsEqXrk-Lbx-Nr5siUp1qdl16SBVcw6lNh0J-UobcdknObRiZf-d_XtdOWxBuQLS-NcrZLVbbyhkXXUmPfUbKa90aVVFGpC8ZygRS4jCpZqC3KQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/gY2wrAfQY5MJlFHxoLzL3G5taVgc2OYMmBIX7q0hgXqmudbwwhRzILTYx_Fy3DhnSODaHxUoYaNh_uVKmCY26HCiRThO2BubTcNSY60OZsAfqZaz6wZ2L6jqhLjezb_EG4W0G4vRyZPB4dItFFOJGOEgaRnSiDINb7WrPF8S05ZzPOmlglsNP8_GbDUSjASyNBGBK_I1ifGyUCf35Ef7PPwLtkgQuEkzP7aWSPROTrnpXdcrsL9yy-F7w-OfTjZrJjBzxMIikRvEGRQG5hstwRyBPq0P8vtOUeEOHpO72nlUaBbtXrJInYXXfqFP76Ej5VJP6WGdz6rK2dBOgQRdYQ.jpg" width="400"><br>
 
 در پی وقوع تیراندازی در محل برگزاری نماز جمعه شهر حاجی‌آباد شهرستان زیرکوه در استان خراسان جنوبی، چهار نفر از جمله رییس اداره فرهنگ و ارشاد اسلامی این شهرستان کشته و شماری دیگر مجروح شدند. عامل تیراندازی بازداشت شده و انگیزه او همچنان در دست بررسی است.
 علی امینی، فرماندار شهرستان زیرکوه، جمعه ۲۷ آذر در گفت‌وگو با خبرگزاری فارس از افزایش شمار کشته‌شدگان این تیراندازی به چهار نفر خبر داد و افزود علت و انگیزه وقوع آن همچنان در دست بررسی است.
@@ -127,7 +127,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-18 19:49:18
 
-<img src="https://cdn4.telesco.pe/file/Y3qelXfarIjM2Th8-EZNGlG49rguanUpUM3o6Mh63cvB1_t6xYQAyVR7VTTO6nNzfCf9u6w6vXKDW80hH6wlQm_NS3mePR_Np78BQCL52GHoB6WH1Gsp3axeSUhfE2y5pKEV070s9UsrqslSdK5GhroJORP81U9AzVjw2-vVGSC8bmAx3CFTEvZAWjMk5WOFvXavM15rcgkKOXz4jcKAqXm2UgYGGV6sqe60rJ3J8zg6g6-rjU2Ir2pyn2Mtc1I-xb30xqAl5NAtJ1OaSIPbKHcOc8RxLd3Ns83ZxyFlVhYhtm9kzdVvblgVyWSuNTuGOBbaIbGyNWCIMcihQMtBhQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/qYO9bmMCNheeYKGV3ESISwYEwy7vYlmwpN2QMa7OAQmASnM7lXt_gVTvmZYKTvRVw17IM4MasAZIJiVqQNplES4T6fdUQx2RtsdCPZArQlxmlXHVHYqnwS0DNK9TElPZNNRQz4qFOeFCDITNRu6uLnSM2qGsRvByonYLhLTWWnA-eHdItPBIRYUSAiHcZRtdAZUAltJ4ccUqjC4Uo2BrgBzSV6Iif5g8p6FKU0TxG7ErtiuMsEyD8Cl8kYniOnZUw_I5mRDfTL7oqW5nf-Sy50k7Dasey3p21lOnGX0hiAtVMVa9Gq8mpoN6Loh_OvnESFOrB2dL86WfRvRRiWhm1w.jpg" width="400"><br>
 
 شبکه اسناد حقوق بشر بلوچستان از کشته‌شدن «عرفان ایران‌پناه» شهروند ۲۵ ساله بلوچ، بر اثر تیراندازی نیروهای امنیتی در ساحل پزم تیاب شهرستان کنارک خبر داد.
 به گزارش این سازمان حقوق بشری، ماموران امنیتی شامگاه چهارشنبه ۲۵آذر۱۴۰۵، در حالی که عرفان داخل یک قایق در ساحل پزم تیاب بود، بدون اخطار قبلی به سوی او تیراندازی کردند.
@@ -147,7 +147,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-18 01:09:53
 
-<img src="https://cdn4.telesco.pe/file/MCJP0vWxO1134hGyX3ecclpgo7_yB9atYKKdV0hUF0S2sE3UthljfWyrPhQ9a2bZ-gvFeecdwe7_Qha0T8n76OSGRadevOa7FJn1iusC7s5gz-ZRg2ESB1n94J_oe7wT0GfV9sXGeZeoA2lMcOwCbesJaj3K0XuXrrT-h1_zkSjpliWRjrwlKu7J8FV6USFKQ9udofuu9oTHXehfeZtCAIpK6MW8d_IOMxYg1y6HkGqQSQGbz1gy77Ocp-b-o5fpZa_kv6PqsqFpjmwuWfcU7rBRWoT9fpenTjcxrmNABDXH-qA17gVqvTPPlOwfPJsAuUh2SvGgC2LTD5Sa-Te0LQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/h5FRuh8ZlE5Gx48oqbpfP4CaUePZfJgOgYPca8WywRaPHQ8ZXdmA1onEUsdigyfOnDqNQ6_tCZFUggK0CM9QIIbNSpJ-FvS_2XYSQUj-LlsjIczuZsTczLdmXhkuqmiHYbD4ArafNsS7R4dXaSaZSVWQFFEXjoyR63sZtRlzkgeBEH68mUnryTesiTmQ2p0L3mVpoZKlB4voJekG1hs5zD1QN-fjO4ixCyc3PJHEbfPgaEAsblr1AehVbtJiMeBK4apriEEEIn4MXB4p8geR9fodZj7T4_HO1juV2PVG8v-Hr6zwKtW5jtbUrXPgY2rUfcHkynd1sd4DKy1xZj_uKA.jpg" width="400"><br>
 
 دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ ایران از کاهش ۲۵ تا ۳۰ درصدی تقاضا برای خرید گوشت مرغ نسبت به سال گذشته خبر داد.
 رضا مبصری با اشاره به تأثیر کاهش درآمد خانوارها بر الگوی مصرف مواد غذایی گفت: «زمانی که درآمد خانوار کاهش پیدا می‌کند، خانوار ترجیح می‌دهد از مصرف پروتئین به طرف مصرف کالری برود» و افزود که در چنین شرایطی، کربوهیدرات‌ها جایگزین مواد پروتئینی مانند گوشت قرمز و ماهی می‌شوند.
@@ -186,7 +186,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-17 21:36:34
 
-<img src="https://cdn4.telesco.pe/file/gcUuG6pDb-5y2hbOkhZfyMgdmf_IaR_ZGZ2VoeuY5peCqZIqRUx_SteMhUiskI6yDNQrMY6ldUNe59NveKEPdifgD_3P0PuMuaJeq1GVG0YViKxf1s_76QnPSCNn3rsO5RwVPvU-vK37wTv3JC-F4wRIaqS_9vPlhJJNv0d_5pHsKQpl75VGUKV-8lGTqtxC_2f7IFaeYtSLyk2OJrWnEEyB8QZt-DRR542I3-0qYzLhXeslL6dvSF5bmi9Ii3k745Qie0qhGShGj8BcuXajvU2eSe2gl_9_IdaStQI4VQ9BljbQEpOpaQ6TPVYbFLISzkEUverWlsA9d9C_v4UpwA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Y4cdIWI7Qlbvcxww-inQX9Rb3AV2HpksirqQ93IJ-KBoGVz8cThQuzp9gjPx_dnQpmNAUFyZ4WlaonPyinmZBVrab7UrN8kNvRcXFWHiRlYBykL66-0zwwV4Xf98-i-d7gXPpINdR0pOYs0xYcWPli0UwMUUXEEQDkxU7Wl-KsHkGfmwzm5O1Y3omZGFbYd1IcZbKC_bcK3PR0oKe6uzTXhbMbAXIGpezMaVuBVI6Tr69vUybvBGbnk27u2Pa_ekBqVmvGrgwk-B9r-ln2hdjKy1E6l32t9RyVcjxrMu6e6AoavYYF6B2T0maoBpMfuY7qiXFAU10O4OVl0e1QCNmw.jpg" width="400"><br>
 
 پزشکیان: در وقایع ۱۸و ۱۹دی مرتکب اشتباهات و غافلگیری‌هایی شدیم
 «مسعود پزشکیان» رییس دولت چهاردهم در نشست با فعالان سیاسی و اجتماعی استان فارس  آنچه در روزهای ۱۸ و ۱۹دی۱۴۰۴ در خیابان‌های ایران اتفاق افتاد را «اشتباه‌ها و غافلگیری‌های» حکومت توصیف کرد و گفت: «مرتکب اشتباه‌ها و غافلگیری‌هایی شدیم، اما همه تقصیرها متوجه ما نبود.»
@@ -207,7 +207,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-17 21:01:35
 
-<img src="https://cdn4.telesco.pe/file/geLWAtkc568WqGHX6Z6DmSMU-whf9hNFa5PydsgRAMee23R2vh6Xh3pvhNaTMHGAQVKRS0VWeBXf3CK5IOYnoaR1lV3xyqxqnOrO09PFE0XeTfAbFAkYK8z7vuoJxnjPyh3Z_s2OAZHjSG7SoruWWIFIP8lJ1wBdnZ2s7k3oH7KM9bch8sU1OxbSG2hLctaxaFGJXzDyDaxWuzmo-I54UpPAJ5tGPR7RVy2Ctt2RijQFA0fy_vIHic5nnGJzQzQU2Q6DtnlNFGaZXo5ja4TUX_GT1x1TTrv5VW0z8hiTI8BfdFrkceZnPUABdpvLBi7MYcgcMP52o5gYbbueGseSOg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/sh85o8aAG33RPKnp-IccbzWGuDVw0hB8Vs7sYE5E9sqEhcUoccQ1WKrQaW-NkEIbF4f6h9oQ8QyZqyfyrWf3Z4C3DzqpG17W0WlXl7SwGYhzImk7Qsom6cnajN-wtdkre1t_G4s2dNy1puAXBXNkgCa8QLZqEiFzKiuS70rPoYpEaXMaQIqhoQhhPWRuN_6YgIS3dHD-S3g1AACe6kEb4C4SnLsDTIgrPB42_0Ky483an_7uW8N0mNJlNt6ZmXE02cocmMOY7rDrC_r_GExaXDNp62b731i9_l36KLpnt10DFeC-w4MmqjJ4mhwbAJx7Q-OQESc55Rvh2rfZC5WIvA.jpg" width="400"><br>
 
 عفو بین‌الملل می‌گوید ارتش آمریکا با انتقال بخشی از نیروهای خود به هتل‌ها و ساختمان‌های غیرنظامی در کشورهای حاشیهٔ خلیج فارس در جریان جنگ با ایران، جان غیرنظامیان را به خطر انداخت و به احتمال زیاد قوانین جنگ را نقض کرده است.
 این سازمان مدافع حقوق بشر روز ۲۵ آذر در یک گزارش تحقیقی اعلام کرد فرماندهان آمریکایی در مواردی با وجود برخورداری از گزینه‌های دیگر، نیروهای خود را به اماکنی منتقل کرده‌اند که غیرنظامیان در آن‌ها زندگی یا کار می‌کردند.
@@ -227,7 +227,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-17 20:58:40
 
-<img src="https://cdn4.telesco.pe/file/H_hJTpRYU-Ve2k1diTxnX9PSfZwpXZUQIoZEvRKZ5u9uPFE0laoKIE-KfU_HMe0Uy0dLFkqEdu2Ul8zjsvgBOB7jfbQSljuufcFL5DUzUZCEO0AhPXO8NrmSmLiHBRqNa0NZYg-62pf3koiLUvcn-nVLi0kwVCouK_Cx9RZWcTodsc4iLvWJf_q1ZPrbR65BJL-dMSqgDAjffCdBa-2kCtGrIdub-6owygv8VqaSh91MtPtgVkIFYwN3AB0dsBPap6iMIWg_3b8GK_SPofSHLsS5lxqaYFPFJWej4IclEN8OKPsdc30IysBGYyVBPmjnpueGf7cER0JK_LBD0tYmeA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/BORfNB7IeE31g3C3gr8GIWPULlQc4QEnKSHg5IYM4Ko8_4iHadH7fwSAfx1ND1Yduk8GhEjsbW_jm-52YdF4T3C5O9qiwzgK66KCMqeYjLnzOhJNrKFrOYM2fydMSHZoDMU5WOaziOCvbNg4lnrbiSstLo-SSHgVXQuaIrSAI2z1-nvpD8V3CFK_Zgo0khf0wPAxyOZPCFuVLvPcupML1Y3QPi0aWuATgy_JWE6Jp6cRb3pFqI9ei71P0roWr0fRVN7nntAV8LXumSbB4KHcTT5KRgztB3hN74uQkYDFAFfEScM-Xm5twtoeSXVQ1vYMNseUEnOo6EKpt5W3-vWaUg.jpg" width="400"><br>
 
 ‏
 🔴
