@@ -3,8 +3,26 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-20 18:30:11 </h5>
+<h5> 🟢 Updated at: 2026-12-20 22:43:25 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-20 20:01:42
+
+<img src="https://cdn4.telesco.pe/file/dhZ9rGJvItCBKHIg6GpFyB2EF_XPVpeLVLkvpKnTOhg2prqfKWVLqj32RwwzuXzxLca7F0RjpjbqjzHrx6WSzgP6hQABTqUJ4qBPmJ_JUX2uCimSHmuGywmDp2GKFPvLUeF-MRVMmTAsaMyMTqpB6xO696tQ85ViR9zydcfDOD9pT79BsLVEzvHJ9lfY-MrMN4wsWrqLP9bGlPkZ8QtrcNaby71BxLKmohywNkK1P-0u4X5uX3Ukz-uBdWgGRwwa8wZJ13gjcWXAWNhhBZDgbvt0S07L9vQzS1jQlsvz6jVe1lwrVP5fG4ShBGIf_wpWwQxfP7-1zNCZwTRP3-j9bg.jpg" width="400"><br>
+
+رسانه‌های ایران یک‌شنبه ۲۹ آذر از بازداشت یاشار سلطانی، فعال رسانه‌ای، خبر دادند.
+میزان، رسانه قوه قضاییه جمهوری اسلامی، بدون ذکر نام یاشار سلطانی اعلام کرد یک فعال رسانه‌ای با اتهام‌هایی از جمله «انتشار اسناد محرمانه»، «ارتباط با رسانه‌های فارسی‌زبان» و «استفاده از تجهیزات استارلینک» بازداشت شده است.
+میزان اطلاعات بیشتری درباره محل نگهداری فرد بازداشت‌شده منتشر نکرد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79524)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-20 17:44:48
@@ -179,7 +197,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-19 21:32:58
 
-<img src="https://cdn1.telesco.pe/file/r2W4eP5wJeWvXClkZGjdP8pk-d_-dtlM2jQ4LV4CvR2SpQaRWeUrHs0PIM_-R6uV92S8O6dupdRHWy954YGJZ0-P3--14Ll_WuLFJgF-A1r5m2d8uxJvR1KUZTHWcYMRk16YbdYEyB2bdCO0e8KhrSF04ZvhCWl3RYxygTUOAIKF_e_jbI-jgQ9ZUkKDALxmh5DKit9y5VKqxOoM3gfpmMw_aL9nfLVtomV8PaS0Y6O6_7mR7mVm2lvMUVBly6xHwcGrJcyS8IkR0PK9fyUxIx6WS-Tt0wVXjxMfkIeeveOo9Wyo32CWYuyzWh2hxWYsT4I9Az8obAU6lr2r2asE5Q.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/aZMcyYMqdMP5SBRdFbdF7iRW3P3tzhpUmRbNdMyQb7_3ZzWdwwJHJIpeAyIAmEwgalVdvUM_QqTQomPsKBogDGaOBZxYuFas1HXWiqodPLuP-84ZycIngg_JLaQGpI9Uy5bERSWk_x_z-anGuTsCreeDo2oDoZnWOefoIWlPzOEwyc8xRZz37h_rAAYF6bM2p3xSQ7LSwOfJ0RjEaAlFtTY9YKGsGyP9wB0FfQ2-bWAcFsp5Otz2uqAJS4A-kDipyFW7yG72cAz_EZi7mcAkxNHp_ReTT_vYyNQfFheaGAebamL6o7fFLXzkrx-3ptaLpF1EZa-_SQjlVfqiKDQisg.jpg" width="400"><br>
 
 تارنمای خبری آکسیوس روز شنبه ۲۸ آذر در گزارشی نوشت دونالد ترامپ، رئیس‌جمهوری آمریکا، قصد دارد در نخستین دیدار حضوری خود با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، درباره ترسیم نقشه راه مشترک برای تحولات خاورمیانه در ماه‌های آینده گفت‌وگو کند.
 بر اساس این گزارش، آیزنکوت قرار است روز سه‌شنبه ۱ دی در اقامتگاه مارالاگو در ایالت فلوریدا با ترامپ و اعضای تیم امنیت ملی او دیدار کند. این سفر کوتاه خواهد بود و نخست‌وزیر اسرائیل پس از پایان دیدار در همان روز به اسرائیل بازخواهد گشت.
@@ -220,7 +238,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-19 21:30:47
 
-<img src="https://cdn4.telesco.pe/file/qEtE4JAAD9LmubEFfyWXbCEJqCiLLc3AATD4l3DCDhEXAVG3I78g4YSsX8MOTqCAaAxYASKPP1HT2IITISyByohcpkDg2_R6YGee3WQ9RqgDmKm4hFqOdbAt7exyxI7jxvKfPNgJ2IlAdL5_m29RoFWXhCbPwMjC4Bnbdsk12dqbBfqg-pyORTA97cg-hv0ICPk1vFHLaJPYFXBNsecjn4_PDBajGKLle7Im3-fJ6qdYBHD7-PqA-buWRfUdAQnLx29XknfQkhEz2IhsZ6Jet9jxpPe90OslgjwpzxJOUciCNo6veQj-ZGDxz7nCnQUSV7fPdH1W0jyfLMXpn0SmDA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/M4DyDta74pD5EOjFxFXVV6itD-tFxXj5AZTcLSq30FpA_C-kpRVE-MMgu3JNlyFSzdFBgDu4WRZZMEHLB_52LLHp1unJvJbT7yDxsmm3emWs0WdJP_08QQXjYYDZNUoZa-SWsIabY3PldJTSplfO_ygcuDr4Yvl6xk9Uc4WHzSXwfLAi6z3x5iW2VwAhPdkVZSFpC808TFGeQOEOrdvoOSRee_yiv4xvaCpIUQ2MFveH2gcQrAY0gdc6tGiSlmjezs0OHTvwoyGA6T0zWQDZzp4WdgymWnfzZ7lhpuRCfNZJFmNdd5MCPbzfRdnzOaXMrFcTvqyypCH9BndnwCv-yQ.jpg" width="400"><br>
 
 حکم اعدام ایلیا بن‌رشید، از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴ که در زندان دستگرد اصفهان به‌سر می‌برد، در پی فرجام‌خواهی وکیل مدافع او در دیوان عالی کشور نقض شد.
 به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، رای دیوان عالی کشور روز شنبه ۲۸ آذر ۱۴۰۵ به وکیل مدافع این زندانی ابلاغ شده است.
@@ -280,7 +298,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-18 20:49:43
 
-<img src="https://cdn1.telesco.pe/file/QDrWpxRkqPWaxx588uBS9Zg9O9f3Ecq1jDeXBrvA3jTljOo2H5r1c4MLSFqZn4DoBWI8gW1qSrQ-b9ipaNp1ioiahDCpP8SPdLs9kzuMb6g2U8OMwVLcn_3QwEIAbYL_Xx1PuAq6sdFnjP3Shp-F9GfhbaBS7539BkiLSKyIw7pEP5Tnc2fWOPFw6ChtxTjHTmJMJeUTk7qqDPVgqAFrdF-TuI1atQUnqxCWkc0kyhVAcaC0dwN5mOvOYLtb6fOSQlQ1OhpNGiPD6lwzw6qwvE4I-6x7UWib5_Sg2DhBDqP-nl6-5g1HwxxNy9ZdQjibv0UFjygOTyucMbGsnujNNA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/jz5oARB6BGVWPpkRi-jc5x7ajy9uNmpZDhYtxWtJ11OGyvy1C7IoCWxJwlsNIJqk8hQN--nOps2EJVum2fOgLdu2txzhvBY2CjZDfuMMSczSiySW94aoVC3eiMc6qnNQKy_o156xJavkCRcva0SNJBtgH3Z9h__kd6PGnhf9YKpT1CSWe90NngL__mI4H91W_k8d9ovdr10kJUECoxOmyqTTLSmmtzYZoA1Xeg94PnEBKLvesBg7sqlnaAXgXJDWqxDkVUaGJyLqUmoCpMe3VlC0s-TQ0uT0UNo73VurtijCQ_kI3huS86eQFisL4u-KdJd8sbSDnIIsifcvKY9ahg.jpg" width="400"><br>
 
 ویدئویی در شبکه‌های اجتماعی از پدر عباس قنبری منتشر شده که در آن از مردم می‌خواهد یاد فرزندش و دیگر جان‌باختگان اعتراضات ۱۸ و ۱۹ دی‌ماه ۱۴۰۴ را با دست زدن و کِل کشیدن گرامی بدارند نه اینکه گریه کنند و غمگین باشند.
 پدر قنبری از جان‌باختگان اعتراضات دی‌ماه ۱۴۰۴ در این ویدئو می‌گوید: «به فرزندم افتخار می‌کنم و از مردم می‌خواهم به یاد جان‌باختگان دست بزنند و کِل بکشند نه اینکه گریه کنند و غمگین باشند.»
@@ -302,7 +320,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-18 20:30:44
 
-<img src="https://cdn1.telesco.pe/file/e5JuOw8_zWQeMxt5cuiJ9abHPfk5f8yX0MWtxqXk5lMv9BjeurfE3xwAnl4cd7firt9AsZygAWoAdnLb2rOL0LZ844XElNHh1AIvkasVAdO_RNTBYb1T--xjB8l3x1qMIF5ociYAnKc22LHy_sJUP4BxDfF1LE-mQ9qVfu_YkhPX2uqzocSqEwGjf2GBs0YMpDrU6qJ3MJmoOAXO6sQFHi3ncUD5tI_af5Hrs2_x9Dvq8XiC9PlXZ0WKDuqLXcl-GF6WEu4PLe_iYgoX39eDrD3TPQxWajz0SNF-GgezJC9hzGlpm6xK-JyBxk88uS32RMJiULpE6LVXK5PUysa8zA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/jghNMwgHYub96Vlqii5-TIDCndNbywkDTem2LxsFdypo5IFoWt-Mu69eGKnFlKotRSNLD9jrcvm5XnvAUkICDjfaH1cwKu3wt9ZmGDg09MHjr95I6Zs2Vkdx409UDEewbSiN1FpCEO1lFSLPzil9okJNod92GbpKZH-Wuecxb9mrsfx1cWefUjOtj2Xff0YBS3E9xRgeXku_LO78fSSCn8y6oQ_Jnhnsf10-uabNzKCxLHnz8mQz6hNlDCXkcmNSQhPtAJH85-Jxhiini73GcBCwHqN83mFVfy5j8z6c7aL26YHd3jP3_2Oogir8CkYhAsMZSybjs1AUgcT6jzxEIw.jpg" width="400"><br>
 
 علی الزیدی، نخست‌وزیر عراق، پس از اعلام خروج نیروهای کتائب حزب‌الله، از قدرتمندترین گروه‌های مسلح مورد حمایت جمهوری اسلامی، و بازگشت کنترل منطقۀ جرف‌الصخر به نیروهای دولتی، از این منطقه بازدید کرد.
 این نخستین بازدید یک نخست‌وزیر عراق از این منطقه از زمان تسلط کتائب حزب‌الله بر آن در سال ۲۰۱۴ است.
