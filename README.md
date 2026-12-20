@@ -3,8 +3,26 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-20 03:17:53 </h5>
+<h5> 🟢 Updated at: 2026-12-20 06:25:06 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-20 03:28:09
+
+
+
+خالد البوعینین المزروعی، فرمانده پیشین نیروی هوایی امارات و مشاور دفتر رییس این کشور، گفت ابوظبی پس از مهلتی سه‌روزه به جمهوری اسلامی برای توقف حملات، عملیات هوایی در ایران انجام داد و هواپیماهایش تا تهران پیش رفتند.
+او در «پادکست ۷۱» گفت محمد بن زاید هشدار داده بود در صورت ادامه حملات موشکی و پهپادی، امارات پاسخ خواهد داد. او گفت «هواپیماهای ناشناس» هر شب ۲۰ تا ۲۵ سورتی پرواز در عمق ایران انجام دادند و تهران از کشورهای خلیج فارس خواست نزد آمریکا میانجی‌گری کنند. او سندی درباره اهداف، خسارات یا رسیدن هواپیماها به تهران ارائه نکرد.
+دولت امارات این روایت را تایید نکرده و ویدیوی گفت‌وگو نیز پس از انتشار حذف شده است. نورنیوز، نزدیک به شورای عالی امنیت ملی جمهوری اسلامی، اظهارات او را رد کرد. پیش‌تر وال‌استریت ژورنال و نیویورک‌تایمز از حملات محرمانه امارات و عربستان سعودی به ایران خبر داده بودند. دونالد ترامپ نیز گفته بود امارات ایران را بمباران کرده است. با این حال، ادعای حمله امارات به تهران مستقلا تایید نشده است.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79515)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-19 21:32:58
@@ -30,7 +48,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-19 21:32:10
 
-<img src="https://cdn1.telesco.pe/file/Vj6Xx3N8JUFX1Ix_3JfQCgmqSh30g87vrxtXZx0HxankaN_nf1GjROJHe0OB-mBc3ZPPZeTDCN_z0C186ow77EkCD8jSCyGiz112XOWheuAgP4_ydm2QbmyPtDbZiqVgBw2PVaiqM1EF90Yxm8dbuP38KZ6UUsIYoLcqXXuqQkmCn3dOCpuW0Ai0rCMAk0L2jmei5A1FfzF13o1XR-7y-0_y-qrPjIbe25eEeDY_efBqZ6YCC9vP_0AEu79poCnybF1GCcAOv7ESED56wNc56gcFPJ-PO6nB3NyW8IUBDKAvVM4NXP2CdFrtfuazX2gipo-JVewjhQI1yn-JCsAZNw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/VnibTps_ezG-fjFsQ7dRmheY070_cWx6_BUmUQI_fTFKL6VjmTtSt0z_3gqD-bEFJDd_RTCRcsyJdSIY47wPAPZwIS856Cf-yPysuO2ewHP9nsQqkmv_YnWVQa8ESGhHhl4B0V7LEIzq5G49dsmV62_7AccDxWn2lk4zHIHE0-5xyIraUurq_E3loqWLnhJ8qQuTuQxPNJlttRUj_9vmb2ly0zfon64_FgG-f0v4Y5Un7Owd6NtffK2J-2DNayLzYqj-ITyCqs-Wi-lA_-Z4rZsXjgk7d6KcokKl3uR-ol9wYyVAzj810xNKdHJx4a34ppsxNWuDCpte9S4hycEglg.jpg" width="400"><br>
 
 حسین کرمانپور، سخنگوی وزارت بهداشت ایران، شنبه ۲۸ آذر از تداوم روند افزایشی ابتلا به آنفلوآنزا در بیشتر استان‌های کشور خبر داد.
 کرمانپور گفت اگرچه برخی استان‌ها تا حدودی از اوج شیوع بیماری عبور کرده‌اند، اما موارد ابتلا در بسیاری از مناطق همچنان رو به افزایش است و تهران و استان‌های مرکزی نیز هنوز با روند صعودی بیماری مواجه‌اند.
