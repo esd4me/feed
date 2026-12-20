@@ -3,8 +3,160 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-20 12:25:54 </h5>
+<h5> 🟢 Updated at: 2026-12-20 18:30:11 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-20 17:44:48
+
+<img src="https://cdn1.telesco.pe/file/IlOZoBCrvneLblk867XDKMFx1V0HnGhPHigrKAWS6Pkyk3cP1-7pR_rP98uRGOO87jhgTldAH00i3wKrKDZlZPl8UdUExQ4O82ZKpeQjwXjJdvScuidfmL3im77KrL8F9x_bBfvackrc0wA67811Q1zn56H85tfRJhIF4qPcs-8f9sC7_FO6HWD_YngV00Z2Al-5FSRa7lZsHkEcXe4azb6CBffpNXy8TArQ5TmvV_umUrya-OtMTQy-N9KoInlEEp2aNTHU9AWydLdmWO25dIcZ000ZBkB_jrPbdUqWrW4C9pIi6ep3S1U36X8C-88fWMn5C-AZ-xMI014_caCzLA.jpg" width="400"><br>
+
+العربیه به نقل از منابع خود گزارش داد فرشاد لاهوتی، از کارشناسان ارشد حوزه ارتباطات بی‌سیم، یکی از دو فرد کشته شده در جریان حادثه انفجار و آتش‌سوزی خودروهای نیسان آبی و سمند سفید در صفادشت تهران است.
+تسنیم، خبرگزاری وابسته به سپاه، پیش‌تر با «امنیتی» خواندن این حادثه، گزارش داده بود متخصص و کارشناس ارشد یک شرکت دانش‌بنیان، به همراه راننده‌اش در این حادثه «ترور» شدند.
+پس از انتشار خبر اولیه درباره این حادثه در ظهر یکشنبه، یک پایگاه خبری داخلی بدون مطرح کردن اسم کوچک، از کشته شدن دو فرد با نام‌های «لاهوتی» و «شهرایی» در جریان این حادثه خبر داده بود.
+@
+VahidOOnLine
+عکسی با اسم این شخص داره پخش میشه که از تصویر بالا استخراج شده. تصویر بالا مربوط به خبر یک مراسم تقدیر در سال ۱۳۹۲ است و احتمالا عکس همون شخصه.
+ولی
+این تصاویر از "نیسان آبی" منفجر شده
+که دارند با شرح واقعه امروز پخش می‌کنند مربوط به
+سال گذشته
+است.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79523)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:57:25
+
+<img src="https://cdn4.telesco.pe/file/hmCKNqWnEIo2iVyHsWQwMsVIq59R7xtxCfICsdP4ybC1i9d06xNunh7IvlUk-jSbbn4EbAkIu1OOce_cv2IzhsrZV4L7iKSEL080KhrJGuTxbLZeZAyB_61MW8Y9CCVrAlTfTc61gdogsZwWU_6OGqQ4Pdc2Ld5GOCIRTaBywaqMTA4KfKFvWtKF6mT6LZiz1kUWyr9hVkK9rt0FOOs6HA_rZNjkQtwGxwfiWUSFI9PRfohjJWXL7iajVbyFMJ0tn7xkU-NAFz0u5I5l99wSFw9hMIFlqjHrLeWS3S-6CfIx7_4sZAuZ2CxMlIs7ulQjrI2EjlNh59UvxwLKZHzRxA.jpg" width="400"><br>
+
+به گزارش رسانه‌ها در ایران با تصویب هیئت وزیران و به‌منظور صرفه‌جویی در مصرف انرژی، سه‌شنبه اول دی‌ماه، تمامی ادارات و مراکز دولتی کشور تعطیل خواهند بود.
+بر اساس این گزارش شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خود ادامه می‌دهند و آموزش نیز به‌صورت مجازی با دو ساعت تأخیر برقرار خواهد بود.
+دولت شنبه هفته گذشته ۲۱ آذر نیز تعطیلی سراسری در کشور اعلام کرد.
+سخنگوی دولت یکی از دلایل این اقدام را «مدیریت مصرف سوخت» اعلام کرده بود.
+محدودیت‌های تأمین و مصرف انرژی در ایران که در سال‌های گذشته معمولا هنگام زمستان رخ می‌داد، امسال در پی خسارت‌های ناشی از جنگ شدت بیشتری گرفته است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79522)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:57:10
+
+
+
+قطع برق در هنگام سخنرانی جانشین فرمانده کل سپاه، سردار ایزدی؛
+آن‌هم وقتی داشت می‌گفت که فقط امروز نیست که ابرقدرت را به زانو درآورده‌اند، بلکه از جنگ هشت ساله کار ج.ا. زمین زدن ابرقدرت‌های شرق و غرب بوده است.
+mohamedtabriz
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79521)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:55:14
+
+<img src="https://cdn4.telesco.pe/file/sBXLTI2c9BEKlC1gxHIKugzJ6tuyG-XuqY3fl0lZVD997IOVVlZiKObqlJZqfZtUyJVBbri4QI0VnWXNuYSEXaoGbxpELHXDDbsv_Y1W_705KNkEH2PxFM1LnRhFYoivTWHMGXNiFqi1lk6BWJlDjep0JuUN1gGmQVxdGRuRnAZ2mFEA9c62FJ2alqyknr-aeKylfh3L4p3j3hFZ39hYZ6r5Ux27xhtd6133lShHgLAQx5cUfC10yppleh2ZKnAkBDmclrZxSyNOjvTYaIpq9H6iPtwijtfI7w7GVzyFqXQRqnaa_ZJnmen6JI3alPjrVaL_-FyXujYdLxSNuh4wRA.jpg" width="400"><br>
+
+در پی انتشار گزارش‌هایی از انفجار دو خودرو در محدوده امیرآباد صفادشت در شهرستان ملارد، خبرگزاری فارس اعلام کرد برآورد اولیه نشان می‌دهد این حادثه یک «ترور هدفمند» بوده است.
+فارس گزارش داد در این حادثه دو نفر کشته شدند که یکی از آن‌ها مدیر و دیگری راننده «یک شرکت خصوصی دانش‌بنیان» در نزدیکی محل حادثه بودند.
+همزمان، خبرگزاری تسنیم نوشت، انفجار صفادشت «جنبه امنیتی داشته و حادثه معمولی» نبوده است. تسنیم، افراد کشته شده را «یکی از کارشناسان ارشد و متخصصان یک شرکت دانش بنیان و راننده‌اش» معرفی کرده است.
+به گزارش فارس، صبح یکشنبه ۲۹ آذر، یک دستگاه خودروی نیسان آبی در محدوده امیرآباد صفادشت منفجر شد و آتش ناشی از آن به یک دستگاه خودروی سمند سفیدرنگ که در مجاورت آن پارک شده بود، سرایت کرد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79520)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:54:40
+
+<img src="https://cdn4.telesco.pe/file/talQpuuphqyTWn4_NPbjqsMCzsbfRBIDgYvKVsiRsrAC5XxxD6bkkzxtOwdvnAqaj4wE2C-21ASSle15QRdbvNC49dd_0Albd8cnr2k08ccCycmUV3zqOPt05iZunIG0_kavPaoWQeC84ybcDWqmn1aTPOaqFdBJQ5VHoS1Afsj7MCLMExZChHf6_N9Hdn1eKK7VIjfNnuLO_wHsfYf-YuDzPqXop8gOzAdqThNFzkQGlEhQAPouhAn47H3yqVG43JfrzAzh84s6FZbvMSGgmS7gGMcTvbKZgX-UBlMl7LEE0i0t-NNEIaKbarSHcSmBVBGdm4JzD5iBEUefkg400Q.jpg" width="400"><br>
+
+بنیاد ملی بازی‌های رایانه‌ای: عرضه و توزیع بازی جی‌تی‌ای ۶ در ایران ممنوع است
+بنیاد ملی بازی‌های رایانه‌ای در ایران عرضه و توزیع بازی جی‌تی‌ای ۶ در فروشگاه‌ها و وبسایت‌ها را ممنوع اعلام کرد.
+رضا احمدی، معاون نظارت بنیاد ملی بازی‌های رایانه‌ای گفت که کمیته تعیین مصادیق محتوای مجرمانه این تصمیم را با توجه به ماهیت محتوایی این اثر گرفته است که به گفته او حاوی مضامینی مانند «خشونت شدید و واقع‌گرایانه، شوخی‌ها و ادبیات مختص بزرگسالان، نمایش برهنگی، محتوای جنسی، روابط نامتعارف، مصرف مواد مخدر و مشروبات الکلی و همچنین بازنمایی فعالیت‌های مجرمانه» است.
+بازی ویدیویی «جی‌تی‌ای ۶» حدود یک ماه پیش، پس از ۱۳ سال انتظار دوست‌داران بازی‌های کامپیوتری منتشر شد و شور و شوق زیادی را در بین آن‌ها ایجاد کرد.
+این بازی، جدیدترین نسخه از مجموعه بازی‌های شبیه‌ساز دنیای تبهکاری شرکت راک‌استار است که نزدیک به سه دهه قدمت دارد و به یکی از محبوب‌ترین مجموعه‌های بازی در تاریخ تبدیل شده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79519)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:54:06
+
+<img src="https://cdn4.telesco.pe/file/kEfywkeMOqQ-mhaNEs-cqar9XTrFC4u-kjZsuUZgJQmYGoj9AG06QPaQe1nJL0V_xDlPE8uy8iAwDhcWA2ze8ebvMBflYtV8Ru8opygxi_p9bB4q_WYx9AIlSfNgmwP2mV8a1yytRyANwdAH-60YfW7Zfx9YJ7ruhdL_SafWRnP0eXII8bBZps2vPAwoYoMaPGvrnGX9DxwXZClJtqxuAsZasxvu0AzXUtIwjrWPy2_N8XfutxgwfcI6wPWOkK1iWdNISbIhx39PpbBBN3VNILBgeuNnih065oGrKBq2cY6WWMXcF7twb7L79li2xPE5c54xZrNsrQNNODgurnQBoQ.jpg" width="400"><br>
+
+«رضوانه احمدخان‌بیگی»، فعال مدنی و زندانی سیاسی، شامگاه گذشته همراه دختر دوساله‌اش، «مه‌فر لاله‌زاری»، از زندان اوین بیرون آمد. مه‌فر نزدیک به شش ماه همراه مادرش در بند زنان اوین نگهداری می‌شد. «به‌فر لاله‌زاری»، همسر احمدخان‌بیگی و پدر این کودک، همچنان در زندان اوین به سر می‌برد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79518)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:53:47
+
+<img src="https://cdn4.telesco.pe/file/cKv3I9WGYOWZJgTkAfSYmvEJsT0OZHGYALGg88kzE_LKU86NxEIF4sT5Jh7fLhJlOCiul6KYBEZfuMmH67vgTZd8snUrXv6iVnF2hZcBxRoSnxlGY7_U3NztsnJh_witRd21FGwRVKlAfTRMtU_xJ68r9ijWdcTT_xz9IYBrKU-omIPeqXrjc1H0J9ufma9RIsLhaMqcrCdjN_X3BmwLcrp4272Dws32q6BglKYS4tifI4X7KhP8FvR7J64jRAfPNWR_ZXoRgTTi_MhY85wNTFEgipKoANh_nnRoFKXH6qddT22ucWlSjkweSGzWySZJDe37PuDMh363BPk-T4wXDQ.jpg" width="400"><br>
+
+مارکو روبیو، وزیر خارجه آمریکا، می‌گوید واشینگتن به دستیابی به راه‌حلی برای پایان جنگ با ایران نزدیک‌تر نشده، اما تردد در تنگه هرمز تا ۸۰ درصد احیا شده و تنها نفتی که از خاورمیانه خارج نمی‌شود، نفت ایران است.
+آقای روبیو در مصاحبه با شبکه تلویزیونی فاکس‌نیوز که بخش‌هایی از آن شامگاه شنبه ۲۸ آذر منتشر شد، در پاسخ به این پرسش که آیا آمریکا به حل‌وفصل جنگ با ایران نزدیک‌تر شده است، گفت: «نه».
+او با این حال افزود که جهان به‌طور ملموسی خود را با شرایط کنونی تطبیق داده است.
+وزیر خارجه آمریکا گفت: «تنها نفتی که در حال حاضر از خاورمیانه خارج نمی‌شود، نفت ایران است. نفت همه کشورهای دیگر از منطقه خارج می‌شود.»
+وزیر خارجه آمریکا در عین حال اذعان کرد که انتقال گاز طبیعی از منطقه «اندکی دشوارتر» است و جمهوری اسلامی همچنان کشتی‌های عبوری از این آبراه را هدف شلیک قرار می‌دهد.
+او گفت با این حال «خبر خوب» این است که تردد در این آبراه که برای بسیاری از نقاط جهان شریانی حیاتی به شمار می‌رود، تا حد زیادی و به میزان ۸۰ درصد احیا شده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79517)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-20 16:53:24
+
+
+
+هم‌زمان با بارش برف در شهرهای مختلف ایران، خانواده‌های کشته‌شدگان اعتراضات دی ۱۴۰۴ با حضور بر آرامگاه‌شان، یاد آن‌ها را گرامی داشتند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79516)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-20 03:28:09
@@ -162,173 +314,6 @@ VahidHeadline
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79504)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 19:50:49
-
-<img src="https://cdn4.telesco.pe/file/gY2wrAfQY5MJlFHxoLzL3G5taVgc2OYMmBIX7q0hgXqmudbwwhRzILTYx_Fy3DhnSODaHxUoYaNh_uVKmCY26HCiRThO2BubTcNSY60OZsAfqZaz6wZ2L6jqhLjezb_EG4W0G4vRyZPB4dItFFOJGOEgaRnSiDINb7WrPF8S05ZzPOmlglsNP8_GbDUSjASyNBGBK_I1ifGyUCf35Ef7PPwLtkgQuEkzP7aWSPROTrnpXdcrsL9yy-F7w-OfTjZrJjBzxMIikRvEGRQG5hstwRyBPq0P8vtOUeEOHpO72nlUaBbtXrJInYXXfqFP76Ej5VJP6WGdz6rK2dBOgQRdYQ.jpg" width="400"><br>
-
-در پی وقوع تیراندازی در محل برگزاری نماز جمعه شهر حاجی‌آباد شهرستان زیرکوه در استان خراسان جنوبی، چهار نفر از جمله رییس اداره فرهنگ و ارشاد اسلامی این شهرستان کشته و شماری دیگر مجروح شدند. عامل تیراندازی بازداشت شده و انگیزه او همچنان در دست بررسی است.
-علی امینی، فرماندار شهرستان زیرکوه، جمعه ۲۷ آذر در گفت‌وگو با خبرگزاری فارس از افزایش شمار کشته‌شدگان این تیراندازی به چهار نفر خبر داد و افزود علت و انگیزه وقوع آن همچنان در دست بررسی است.
-پیش‌تر شمار کشته‌شدگان دو نفر و مجروحان ۱۱ نفر اعلام شده بود. پس از افزایش شمار کشته‌شدگان، آمار تازه‌ای از تعداد مجروحان منتشر نشده است.
-فرماندار زیرکوه گفت عامل تیراندازی برای طی مراحل قانونی به ماموران انتظامی تحویل داده شده و جزییات بیشتر پس از تکمیل تحقیقات اعلام خواهد شد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79503)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 19:50:18
-
-<img src="https://cdn4.telesco.pe/file/N1OOuqA2tXVPlNaG_nRK25B4G0EzDgIilZGT4FuahcD0ZN4_NiYzHhthYT2gcA9TysyFmkjW_ynk_-7lGBEZVxdF5iVZtKKNogZfy_NW3zkSfEaG_IPQ8o7pvRUGHRHlco2ZMdfkhQjoJ3j9ACX8cGghABY2oV6xyQ9slSHyFZtZx6JIX2diefiTYQb2BmBBzISCP-Ou-ARHemklI1HLLJIl9xQn_PBYpApMo7LjHsvY6RAAmArbNOb32VOiL6QCkQA6lOjwRV_KEZT457JtULISgG9xe8KBZ3yXrG7qPjCp-mkaCc1VoFMqgnHHtqZrUmxA0I40dhon1j0R45UJZg.jpg" width="400"><br>
-
-در آستانه نخستین سالگرد کشتار معترضان دی‌ماه، «حسین نجات» جانشین فرمانده قرارگاه ثارالله سپاه پاسداران، با نسبت دادن مسوولیت این کشتار به آمریکا، اسراییل و  مخالفان جمهوری اسلامی، خواستار آن شد که روایت حکومت از اعتراضات به افکار عمومی منتقل شود.
-جانشین فرمانده قرارگاه ثارالله در مراسم اختتامیه «اجلاسیه قرارگاه مردمی ایران پیروز» اعتراضات هفتم تا هفدهم دی‌ماه را «حق طبیعی» مردم خواند و مدعی شد که در آن روزها، اعتراضات توسط دولت و نیروهای انتظامی «مدیریت» شد. او در ادامه روایت حکومتی از کشتارجمعی معترضان در دی‌ماه گفت: «۱۷ و ۱۸ دی‌ماه کودتا اتفاق میفتد و ۱۹ و ۲۰ دی‌ماه برادران انتظامی و سپاه، کودتا را جمع می‌کنند.»
-در ادامه این روایت حکومتی از قتل‌عام معترضان در خیابان‌های ایران، حسین نجات به ۲۲دی‌ماه و تجمعات حکومتی اشاره کرد: «۲۲ دی‌ماه مردم خودشان را نشان می‌دهند که مردم واقعی کف خیابان ما هستیم.» طبق روایت حکومتی نجات، حضور حامیان جمهوری‌اسلامی در خیابان در ۲۲ دی‌ماه به اعتراضاتی که او آن را «کودتا» می‌خواند، پایان داد.
-این فرمانده سپاه در ادامه با درخواست از حاضران برای انتقال همین روایت، آمریکا، اسراییل، «جریان سلطنت‌طلب» و «منافقین» را مسوول کشته‌شدن هزاران معترض معرفی کرد. او همچنین مدعی شد که بیشتر کشته‌شدگان «شهید» محسوب شده‌اند.
-نجات در حالی از نقش سپاه و نیروی انتظامی در آنچه «جمع کردن کودتا» خواند سخن می‌گوید که مستندات رسانه‌ها و نهادهای حقوق بشری از نقش مستقیم همین نیروها در سرکوب خونین اعتراضات و کشتار معترضان حکایت دارد.
-حالا در آستانه سالگرد کشتار دی‌ماه، حکومت به ترویج روایت خود اصرار دارد. در اعتراضات دی‌ماه سپاه پاسداران، نیروهای بسیج و نیروهای مسلح جمهوری‌اسلامی، هزاران معترض را در خیابان‌های شهرهای مختلف ایران به قتل رساندند. بسیاری از کشته‌شدگان با گلوله جنگی به قتل رسیدند. شماری از خانواده‌های کشته‌شدگان دی‌ماه با تهدید، بازداشت و صدور احکام قضایی به‌دلیل دادخواهی و اطلاع‌رسانی مواجه هستند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79502)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 19:49:18
-
-<img src="https://cdn4.telesco.pe/file/qYO9bmMCNheeYKGV3ESISwYEwy7vYlmwpN2QMa7OAQmASnM7lXt_gVTvmZYKTvRVw17IM4MasAZIJiVqQNplES4T6fdUQx2RtsdCPZArQlxmlXHVHYqnwS0DNK9TElPZNNRQz4qFOeFCDITNRu6uLnSM2qGsRvByonYLhLTWWnA-eHdItPBIRYUSAiHcZRtdAZUAltJ4ccUqjC4Uo2BrgBzSV6Iif5g8p6FKU0TxG7ErtiuMsEyD8Cl8kYniOnZUw_I5mRDfTL7oqW5nf-Sy50k7Dasey3p21lOnGX0hiAtVMVa9Gq8mpoN6Loh_OvnESFOrB2dL86WfRvRRiWhm1w.jpg" width="400"><br>
-
-شبکه اسناد حقوق بشر بلوچستان از کشته‌شدن «عرفان ایران‌پناه» شهروند ۲۵ ساله بلوچ، بر اثر تیراندازی نیروهای امنیتی در ساحل پزم تیاب شهرستان کنارک خبر داد.
-به گزارش این سازمان حقوق بشری، ماموران امنیتی شامگاه چهارشنبه ۲۵آذر۱۴۰۵، در حالی که عرفان داخل یک قایق در ساحل پزم تیاب بود، بدون اخطار قبلی به سوی او تیراندازی کردند.
-عرفان ایران‌پناه که بر اثر اصابت گلوله زخمی شده بود، به دست نزدیکانش به بیمارستان «امام علی» چابهار منتقل شد و یک روز بعد، پنج‌شنبه ۲۶آذرماه، بر اثر شدت جراحات جان باخت.
-شبکه اسناد حقوق بشر بلوچستان به نقل از منابع نزدیک به خانواده این جوان بلوچ نوشته است که ماموران اداره اطلاعات پس از تیراندازی گفته‌اند که او را به اشتباه هدف قرار داده‌اند.
-بر اساس گزارش سالانه ۲۰۲۵ این سازمان حقوق بشری، دست‌کم ۸۹ شهروند بلوچ بر اثر تیراندازی نیروهای نظامی و انفجار مین کشته و ۶۱ نفر دیگر زخمی شدند. دو زن و پنج کودک نیز در میان کشته‌شدگان بوده‌اند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79501)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 01:09:53
-
-<img src="https://cdn4.telesco.pe/file/h5FRuh8ZlE5Gx48oqbpfP4CaUePZfJgOgYPca8WywRaPHQ8ZXdmA1onEUsdigyfOnDqNQ6_tCZFUggK0CM9QIIbNSpJ-FvS_2XYSQUj-LlsjIczuZsTczLdmXhkuqmiHYbD4ArafNsS7R4dXaSaZSVWQFFEXjoyR63sZtRlzkgeBEH68mUnryTesiTmQ2p0L3mVpoZKlB4voJekG1hs5zD1QN-fjO4ixCyc3PJHEbfPgaEAsblr1AehVbtJiMeBK4apriEEEIn4MXB4p8geR9fodZj7T4_HO1juV2PVG8v-Hr6zwKtW5jtbUrXPgY2rUfcHkynd1sd4DKy1xZj_uKA.jpg" width="400"><br>
-
-دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ ایران از کاهش ۲۵ تا ۳۰ درصدی تقاضا برای خرید گوشت مرغ نسبت به سال گذشته خبر داد.
-رضا مبصری با اشاره به تأثیر کاهش درآمد خانوارها بر الگوی مصرف مواد غذایی گفت: «زمانی که درآمد خانوار کاهش پیدا می‌کند، خانوار ترجیح می‌دهد از مصرف پروتئین به طرف مصرف کالری برود» و افزود که در چنین شرایطی، کربوهیدرات‌ها جایگزین مواد پروتئینی مانند گوشت قرمز و ماهی می‌شوند.
-به گفتۀ او، کاهش تقاضا لزوماً ناشی از افزایش قیمت گوشت مرغ نیست، زیرا قیمت این محصول در مقایسه با سایر کالاهای اساسی کمتر افزایش یافته است.
-مبصری اعلام کرد که قیمت گوشت مرغ نسبت به سال گذشته حدود ۱۳۰ درصد و قیمت نهاده‌های دامی حدود ۶۰۰ درصد افزایش یافته است.
-دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ ایران همچنین از تأثیر کاهش تقاضا بر زنجیرۀ تولید خبر داد و گفت تولید و جوجه‌ریزی بین ۲۵ تا ۳۰ درصد کاهش یافته و بخشی از ظرفیت تولید کشور خالی مانده است.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79500)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 01:08:56
-
-<img src="https://cdn4.telesco.pe/file/QUtFVJ6IYzdw9cJdmD4LkVpCVchfHN7fKMoeuCD1usC0v9t8LnVZrCayx0K4kfvzdH7lKIElLdNhDb91WUDfkqshSrboRH2WkdSVfwzUJNRf0FA8bjss5US3rEm-BrfdD_qGuNz3qS0C2oT_tTVfA3ElJEh-Q0V5EEtt-WbJThC-yyrRoFyio7rSIYXZQKe0pmjHhLx-uiPZ6n8jhziIUfp-8kTRH2QvEuRCp7PfFKUQ5LMFq_BYVWSXzexrchC2cjr_-OcvVg20UMggZSfbRAktGnJfRXlQV9sayp3VIys7BoPfhzExLI8fgYfmnGxxdYOkHZaEIqr3HPrfI3VhCQ.jpg" width="400"><br>
-
-پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران، را به تصویب نهایی رساند.
-این قانون پس از تصویب در سنای فرانسه و موافقت پیشین مجلس ملی در روز چهارشنبه ۱۸ آذر، به‌صراحت در مادۀ ۲۱۵ قانون مدنی این کشور مشخص می‌کند که تعهد متقابل همسران به زندگی مشترک از طریق ازدواج، هیچ الزامی برای برقراری روابط جنسی میان آنان ایجاد نمی‌کند.
-به گزارش فرانس ۲۴، این اصلاح قانونی پس از آن صورت گرفت که دادگاه اروپایی حقوق بشر، فرانسه را محکوم کرد و اعلام کرد که امتناع زن از برقراری رابطۀ جنسی با همسرش نباید در جریان رسیدگی به طلاق، به‌عنوان تقصیر او تلقی شود.
-اگرچه مفهوم «وظیفۀ زناشویی» به‌صراحت در قوانین فرانسه ذکر نشده است، قانون مدنی این کشور همسران را به زندگی مشترک متعهد می‌داند؛ بندی که برخی دادگاه‌ها آن را به‌معنای الزام به برقراری روابط جنسی تفسیر کرده و بر همین اساس حکم طلاق به‌دلیل تقصیر یکی از همسران صادر کرده‌اند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79499)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-17 21:36:34
-
-<img src="https://cdn4.telesco.pe/file/Y4cdIWI7Qlbvcxww-inQX9Rb3AV2HpksirqQ93IJ-KBoGVz8cThQuzp9gjPx_dnQpmNAUFyZ4WlaonPyinmZBVrab7UrN8kNvRcXFWHiRlYBykL66-0zwwV4Xf98-i-d7gXPpINdR0pOYs0xYcWPli0UwMUUXEEQDkxU7Wl-KsHkGfmwzm5O1Y3omZGFbYd1IcZbKC_bcK3PR0oKe6uzTXhbMbAXIGpezMaVuBVI6Tr69vUybvBGbnk27u2Pa_ekBqVmvGrgwk-B9r-ln2hdjKy1E6l32t9RyVcjxrMu6e6AoavYYF6B2T0maoBpMfuY7qiXFAU10O4OVl0e1QCNmw.jpg" width="400"><br>
-
-پزشکیان: در وقایع ۱۸و ۱۹دی مرتکب اشتباهات و غافلگیری‌هایی شدیم
-«مسعود پزشکیان» رییس دولت چهاردهم در نشست با فعالان سیاسی و اجتماعی استان فارس  آنچه در روزهای ۱۸ و ۱۹دی۱۴۰۴ در خیابان‌های ایران اتفاق افتاد را «اشتباه‌ها و غافلگیری‌های» حکومت توصیف کرد و گفت: «مرتکب اشتباه‌ها و غافلگیری‌هایی شدیم، اما همه تقصیرها متوجه ما نبود.»
-او در این سخنان بار دیگر عاملیت شهروندان ایران در اعتراض به سیاست‌های حکومت را به «دشمن خارجی» مرتبط کرد و گفت: «رییس‌جمهور آمریکا شخصاً و به‌صراحت اعتراف کرد که گروهی آشوبگر را هدایت و تجهیز کرده است و متاسفانه تعدادی از افراد بی‌گناه نیز در میان این افراد قرار گرفتند.»
-پزشکیان ادعا کرد شماری از اساتید و دانشگاهیان بنا دارند گزارش‌هایی درباره «ریشه‌ها و علل وقوع اعتراضات دی‌ماه» تهیه کنند و دولت در صدد پیدا کردن «راهکارهایی» است که «مانع تکرار چنین اتفاقاتی شود.»
-او گفت حکومت به‌دنبال «مقصریابی» نیست اما می‌خواهد بفهمد «چرا این اتفاقات رخ داد و چه عواملی موجب شد شرایط به این شکل پیش برود.»
-مسعود پزشکیان اعتراضات ۱۴۰۴ را بخشی از «توطئه‌های دشمنان» خواند و گفت: «همه ما ابتدا باید بپذیریم که در کجا عملکرد مناسبی نداشته‌ایم و چه اقداماتی باید انجام دهیم تا با وجود همه توطئه‌های دشمن، شاهد تکرار چنین حوادثی نباشیم.»
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79498)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-17 21:01:35
-
-<img src="https://cdn4.telesco.pe/file/sh85o8aAG33RPKnp-IccbzWGuDVw0hB8Vs7sYE5E9sqEhcUoccQ1WKrQaW-NkEIbF4f6h9oQ8QyZqyfyrWf3Z4C3DzqpG17W0WlXl7SwGYhzImk7Qsom6cnajN-wtdkre1t_G4s2dNy1puAXBXNkgCa8QLZqEiFzKiuS70rPoYpEaXMaQIqhoQhhPWRuN_6YgIS3dHD-S3g1AACe6kEb4C4SnLsDTIgrPB42_0Ky483an_7uW8N0mNJlNt6ZmXE02cocmMOY7rDrC_r_GExaXDNp62b731i9_l36KLpnt10DFeC-w4MmqjJ4mhwbAJx7Q-OQESc55Rvh2rfZC5WIvA.jpg" width="400"><br>
-
-عفو بین‌الملل می‌گوید ارتش آمریکا با انتقال بخشی از نیروهای خود به هتل‌ها و ساختمان‌های غیرنظامی در کشورهای حاشیهٔ خلیج فارس در جریان جنگ با ایران، جان غیرنظامیان را به خطر انداخت و به احتمال زیاد قوانین جنگ را نقض کرده است.
-این سازمان مدافع حقوق بشر روز ۲۵ آذر در یک گزارش تحقیقی اعلام کرد فرماندهان آمریکایی در مواردی با وجود برخورداری از گزینه‌های دیگر، نیروهای خود را به اماکنی منتقل کرده‌اند که غیرنظامیان در آن‌ها زندگی یا کار می‌کردند.
-جمهوری اسلامی از نخستین روزهای جنگ، علاوه بر اسرائیل و پایگاه‌های نظامی آمریکا، هتل‌ها و دیگر ساختمان‌های غیرنظامی را در برخی کشورهای عربی منطقه هدف قرار داد.
-وزیر خارجهٔ جمهوری اسلامی در هفته‌های اول جنگ، آمریکا را به استفاده از شهروندان کشورهای عربی به‌عنوان «سپر انسانی» متهم کرد.
-با این حال، عفو بین‌الملل اعلام کرده شواهد کافی برای اثبات استفادهٔ ارتش آمریکا از غیرنظامیان به‌عنوان سپر انسانی به دست نیاورده است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79497)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-17 20:58:40
-
-<img src="https://cdn4.telesco.pe/file/BORfNB7IeE31g3C3gr8GIWPULlQc4QEnKSHg5IYM4Ko8_4iHadH7fwSAfx1ND1Yduk8GhEjsbW_jm-52YdF4T3C5O9qiwzgK66KCMqeYjLnzOhJNrKFrOYM2fydMSHZoDMU5WOaziOCvbNg4lnrbiSstLo-SSHgVXQuaIrSAI2z1-nvpD8V3CFK_Zgo0khf0wPAxyOZPCFuVLvPcupML1Y3QPi0aWuATgy_JWE6Jp6cRb3pFqI9ei71P0roWr0fRVN7nntAV8LXumSbB4KHcTT5KRgztB3hN74uQkYDFAFfEScM-Xm5twtoeSXVQ1vYMNseUEnOo6EKpt5W3-vWaUg.jpg" width="400"><br>
-
-‏
-🔴
-مجمع عمومى سازمان ملل سركوب اعتراضات دى ماه ۱۴۰۴ در ايران را محكوم كرد.
-‏
-🔸
-مجمع عمومی سازمان ملل متحد با ۷۷ رأی موافق، ۲۷ رأی مخالف و ۶۷ رأی ممتنع، قطعنامه‌‌ی پیشنهادی کانادا در محکومیت سرکوب خونین اعتراضات دی‌ماه ۱۴۰۴ در ایران تصویب کرد.
-‏
-🔸
-این قطعنامه که به پیشنهاد کانادا  خواستار توقف اعدام‌ها، آزادی بازداشت‌شدگان خودسرانه و پایان قطع اینترنت شده و نسبت به کشتار معترضان، از جمله کودکان، ابراز نگرانی کرده است.
-‏
-🔸
-پیش از رأی‌گیری، ۱۹ سازمان حقوق بشری ایرانی و بین‌المللی، از جمله بنیاد عبدالرحمن برومند، در بیانیه‌ای مشترک از کشورهای عضو سازمان ملل خواسته بودند به این قطعنامه رأی موافق دهند.
-‏
-🔸
-این بیست‌وچهارمین سال پیاپی است که مجمع عمومی سازمان ملل قطعنامه‌ای درباره نقض حقوق بشر در ایران تصویب می‌کند؛ با این حال، پاسخ‌گویی عاملان سرکوب و تحقق عدالت همچنان مطالبه‌ای بی‌پاسخ مانده است.
-@IranRights
-
-[View Post](https://t.me/VahidOnline/79494)
 
 ---
 
