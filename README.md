@@ -3,19 +3,21 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-20 22:43:25 </h5>
+<h5> 🟢 Updated at: 2026-12-21 02:27:50 </h5>
 </div>
 
 
 ###### 🔵 Post time: 2026-12-20 20:01:42
 
-<img src="https://cdn4.telesco.pe/file/dhZ9rGJvItCBKHIg6GpFyB2EF_XPVpeLVLkvpKnTOhg2prqfKWVLqj32RwwzuXzxLca7F0RjpjbqjzHrx6WSzgP6hQABTqUJ4qBPmJ_JUX2uCimSHmuGywmDp2GKFPvLUeF-MRVMmTAsaMyMTqpB6xO696tQ85ViR9zydcfDOD9pT79BsLVEzvHJ9lfY-MrMN4wsWrqLP9bGlPkZ8QtrcNaby71BxLKmohywNkK1P-0u4X5uX3Ukz-uBdWgGRwwa8wZJ13gjcWXAWNhhBZDgbvt0S07L9vQzS1jQlsvz6jVe1lwrVP5fG4ShBGIf_wpWwQxfP7-1zNCZwTRP3-j9bg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/N3PD8wEqcBUbcUmSAIbnErRQdXNHwkIQF7BUwjGzMpk6YAouABWg8v3W-dLRCrMagKTHzZ6dEgXWWAG1VJJ7eSzacStlrS-Oydvd6QiNJnBrJS8xK3lg7OXOz9C5wfLI3fsjRhfYttVvrpA-0R2ZpjzMvCZ0DWsZ7hG0QNgIbtyC31TFbZZ9b6nLczG56aHll6bCtEg2Yi8dKsbS44vU6KCeIFaTpsbZgdBkMeFi3BWfQXBsZtDJVtz01wqCOv5-9JqoZN0Wfxfhixt0KAUdwp0CXZOkiGRxIt4HhAufEx1JiKGlWEqNbzpPY22S-f7ZM58CDckmjuSd8QikI_v7RQ.jpg" width="400"><br>
 
-رسانه‌های ایران یک‌شنبه ۲۹ آذر از بازداشت یاشار سلطانی، فعال رسانه‌ای، خبر دادند.
-میزان، رسانه قوه قضاییه جمهوری اسلامی، بدون ذکر نام یاشار سلطانی اعلام کرد یک فعال رسانه‌ای با اتهام‌هایی از جمله «انتشار اسناد محرمانه»، «ارتباط با رسانه‌های فارسی‌زبان» و «استفاده از تجهیزات استارلینک» بازداشت شده است.
-میزان اطلاعات بیشتری درباره محل نگهداری فرد بازداشت‌شده منتشر نکرد.
+برخی
+رسانه‌های ایران از بازداشت یاشار سلطانی، روزنامه‌نگار، خبر دادند و قوه قضائیه نیز بدون نام بردن از او، این خبر را تأیید کرد.
+مرکز رسانه‌ قوه قضائیه آقای سلطانی را «یک فعال رسانه‌ای» معرفی کرد و گفت او به اتهاماتی ازجمله «انتشار اسناد طبقه‌بندی‌شده، ارتباط و ارسال اطلاعات و تصاویر به رسانه‌های معاند، استفاده از تجهیزات اینترنت ماهواره‌ای استارلینک و همچنین ظن به پولشویی از طریق روابط مالی غیرمتعارف» و با دستور قضائی بازداشت شده است.
+در این اطلاعیه آمده که اتهامات طرح‌شده علیه این روزنامه‌نگار با «مواد ۴ و ۵ قانون تشدید مجازات جاسوسی و همکاری با رژیم صهیونیستی و کشورهای متخاصم» انطباق دارد.
+بعد از دو جنگ اخیر با آمریکا و اسرائیل، قوه قضائیه با استناد به این قانون مصوب مجلس شورای اسلامی علیه شمار قابل توجهی از شهروندان و فعالان سیاسی اعلام جرم یا آنها را به مجازات‌های سنگین محکوم کرده است.
 @
-VahidOOnLine
+VahidHeadline
 📡
 @VahidOnline
 
