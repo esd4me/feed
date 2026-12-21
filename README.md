@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-21 05:21:59 </h5>
+<h5> 🟢 Updated at: 2026-12-21 11:37:33 </h5>
 </div>
 
 
@@ -220,7 +220,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-19 21:32:10
 
-<img src="https://cdn1.telesco.pe/file/VnibTps_ezG-fjFsQ7dRmheY070_cWx6_BUmUQI_fTFKL6VjmTtSt0z_3gqD-bEFJDd_RTCRcsyJdSIY47wPAPZwIS856Cf-yPysuO2ewHP9nsQqkmv_YnWVQa8ESGhHhl4B0V7LEIzq5G49dsmV62_7AccDxWn2lk4zHIHE0-5xyIraUurq_E3loqWLnhJ8qQuTuQxPNJlttRUj_9vmb2ly0zfon64_FgG-f0v4Y5Un7Owd6NtffK2J-2DNayLzYqj-ITyCqs-Wi-lA_-Z4rZsXjgk7d6KcokKl3uR-ol9wYyVAzj810xNKdHJx4a34ppsxNWuDCpte9S4hycEglg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/Q-EUZWqlC1cJA5vR0VmnROYanEDjh5QvLVQzlUh0KHbHE_L-vfpv9uI6AWVEV_xFBZVXRse7j2Bz1qMmh1m_iHNif8CKK0SYyqEOxVOQnkb6faoIzT_ZTw8qlMzSUJismmt3QJo-mnevro9xXkt1Wpb9QajpyD8QlcdSuwV3ya5hWHNRS6OvwCvjlTDPt6P9VqZdfri9V3BlEZfeGlki0ewaBXrw4gNJ4M3BmNrYkj3logivMt0KMSMtfAxHdXfEB87RsAunNjtFjETDfVaV-WFdQed0e3jwLfgfeEhN3wNMHScoZRCVhWgHzcolHeMV1V191tBn2ONGXzO-u6TCGA.jpg" width="400"><br>
 
 حسین کرمانپور، سخنگوی وزارت بهداشت ایران، شنبه ۲۸ آذر از تداوم روند افزایشی ابتلا به آنفلوآنزا در بیشتر استان‌های کشور خبر داد.
 کرمانپور گفت اگرچه برخی استان‌ها تا حدودی از اوج شیوع بیماری عبور کرده‌اند، اما موارد ابتلا در بسیاری از مناطق همچنان رو به افزایش است و تهران و استان‌های مرکزی نیز هنوز با روند صعودی بیماری مواجه‌اند.
