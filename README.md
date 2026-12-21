@@ -3,13 +3,177 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-21 11:37:33 </h5>
+<h5> 🟢 Updated at: 2026-12-21 21:55:16 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-21 21:24:50
+
+<img src="https://cdn1.telesco.pe/file/V10B2cCqvyRMaWLih0I4sjSDaN7V2E4IudcONXBYdUHeTkRTYfALW1Lm6XisJQ1A9uZ0kzemdsKnIvhNxL-hryUM-_5PkOD4y3aUoTWV7jHlU5CqpG3kX63VjtF8L82MFiKWXWlBwyrY267jAdZtkPwpbHu6D_So4Wvr7WP6CqY0ZfBl9WthYz0_AN-Q-DljwadMEdPVec6GzDz7Vc7JOTfiKWEMvFl0ZyHJYEpSnTLuASOYsVDrB64EOsGS7NyytKPwa9YPMWf263J55xoXqS8Pe_xP4gQ38XN7coUbJQnG-MnZbW1er6jSsl4eWoCrZ4UHqSxjILQWctQyL6butQ.jpg" width="400"><br>
+
+'حمله به خودرو در عراق که چهار کشته بر جا گذاشت کار آمریکا بود'
+شبکه آی۲۴نیوز دوشنبه ۳۰ آذر به نقل از یک مقام آمریکایی گزارش داد آمریکا عامل انفجاری در عراق بود که در آن چهار نفر، از جمله دو ایرانی، کشته شدند.
+VahidOnLive
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79532)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 19:52:29
+
+
+
+ویدیوهای منتشر شده در شامگاه دوشنبه ۳۰ آذر ۱۴۰۵، از حمله پهپادی به یک خودرو در عراق حکایت دارند.
+منابع عراقی به شبکه الجزیره گفتند در  این حمله در بزرگراه بغداد به بصره در استان ذی‌قار عراق، چهار نفر از جمله دو نیروی جمهوری اسلامی کشته شدند.
+خبرنگار اسکای‌نیوز عربی هم از انتشار گزارش‌هایی درباره هدف قرار گرفتن یک مقام ایرانی در حمله به خودرویی در جاده بین‌المللی بغداد به بصره خبر داد.
+با این حال، هویت کشته‌شدگان و جزییات مربوط به گزارش هدف قرار گرفتن یک مقام ایرانی هنوز مشخص نشده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79531)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 19:48:03
+
+<img src="https://cdn4.telesco.pe/file/F7lTGIvRIcVZ-NRAGaBP2UrddtbTY9XfEIZq6IFSq8bOSTjZAV4dw1CnoTPfzqsJ1r67P_TwgdynbH_DrCz4Afm0C9qbicSeUDwxJrOg5juX47CeRdkTlF3lUEqNTVS16Ed-ynaI_b9YKqh4cazw_vq0g8GOGmQQsVTxpXMZcrkedBpjGhakw0ttwBl2qr9Czv9bItlyoqc71_WuvvmUHHFVcmmeh-JmwlagF9RDTjrz-5s4JGNmGqTy9RSOIGrNiabr7gtOJ5eW-8a9YnQk7irmdOaXazez9DC3u8kMGMlVk-b_7TjbYBY0XiSx2riHccRWPkoaqyPS_LynZ0vQhw.jpg" width="400"><br>
+
+حکم اعدام سعید رمضان‌پور (رمضانی‌پور) و اسماعیل دولت‌آبادی‌نژاد، دو تن از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴ که در زندان وکیل‌آباد مشهد محبوس هستند، در دیوان عالی کشور تایید شد.
+به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، دیوان عالی کشور اخیرا حکم اعدام این دو زندانی را تایید کرده است.
+سعید رمضان‌پور و اسماعیل دولت‌آبادی‌نژاد پیش‌تر در شعبه اول دادگاه انقلاب مشهد به ریاست قاضی غلامرضا اکبری، با اتهاماتی از جمله «اقدام علیه امنیت کشور» و «تخریب اموال عمومی» به اعدام محکوم شده بودند.
+این دو نفر در پرونده‌ای مشترک با ابراهیم دولت‌آبادی‌نژاد، مهدی رسولی و محمدرضا میری محاکمه شدند. سه متهم دیگر این پرونده که از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴ بودند، در اردیبهشت‌ماه سال جاری اعدام شدند.
+اسماعیل دولت‌آبادی‌نژاد برادر و سعید رمضان‌پور (رمضانی‌پور) برادر همسر ابراهیم دولت‌آبادی‌نژاد هستند.
+نیروهای امنیتی این دو شهروند را در جریان اعتراضات سراسری دی‌ماه ۱۴۰۴ بازداشت کردند. آن‌ها همچنان در زندان وکیل‌آباد مشهد نگهداری می‌شوند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79530)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 18:35:42
+
+<img src="https://cdn1.telesco.pe/file/HN8kwPg5gxN41sFThybOe66YpKtPX-n_fR20uhKOQuDFbhd53WiKJ-MN0xah2sQBpgye6yC8OPusNzgvti63idjYBuWY3WqPnxdMqXhG5hqj6iqtwg_vrKEe75hMV0Zut7fhzgcLLcfFrBszVuikHvns41mI76pbfyCi_hMxlK7Y8HBSkjW6hBgFDkqb_D8vBW1Hx_GXxZRNViQV04THndvpfkEGvz7UAbEaQpsTCW061_6DX7dGZw-hGQduW189VJ--x-VIK4PeP7WEvqa9VApYjoyHdmQVrUWAkS0l_m38nxQauKeqsNRF82MYCOs53al_m0p3xaSJtyFGlLzyQg.jpg" width="400"><br>
+
+صابرین‌نیوز، نزدیک به نیروی قدس سپاه پاسداران، هویت یکی از کشته‌شدگان انفجار صفادشت ملارد را رضا شهرابی فراهانی، پژوهشگر، مخترع و مدیرعامل شرکت «صنایع شیمیایی پیمان‌پژوه سینا» و فعال در حوزه نفت، گاز، پتروشیمی و صنایع شیمیایی اعلام کرد.
+پیش از این برخی رسانه‌ها فرشاد لاهوتی، متخصص تجهیزات بی‌سیم، و حسین شهرابی فراهانی، مهندس هوافضا و مدیر پروژه‌های ماهواره‌ای فجر و امید، را دو جان‌باخته این انفجار معرفی کرده بودند.
+لاهوتی خبر مرگ خود را تکذیب کرد و روابط عمومی مجموعه «امیدفضا» نیز اعلام کرد حسین شهرابی فراهانی هنگام وقوع حادثه در محل نبوده است.
+تا زمان تنظیم این خبر، مقام‌های رسمی جمهوری اسلامی درباره علت حادثه و هویت کشته‌شدگان اظهارنظری نکرده‌اند.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79529)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 18:21:06
+
+<img src="https://cdn1.telesco.pe/file/C2ldPT_2OnUJxDa2owJUIaNpcQ5eg3nL3DWS6bhr-TRf2vQTGzMJMK5WjgXW3cyGi9dZwSwgyLDLT8AkS2xxxXXlREQb_1KvIHBwVjjoXF4nd3FnLzBf4hrdB-uhMAa2S3Q7U_ZorvCqM31f9LPhac59N_dFvNGqEMVfC_gttv19jGwbLYGbxdlVuS1bAhQBWUMVUBGrFTvCkYLrJH9I3MkYclX7d5NMXR-3V3Hz5D4w9ePhzmdsTHtFBqBJSY5ygYoGHFJJeM3sW4KQoQO0YTa4THfPZfAD9hPOBml53GeZyqZgon9wKsKxlTNkLaiRb3E0toxL1lTzr9CN1uGxLQ.jpg" width="400"><br>
+
+فرشاد لاهوتی، متخصص ارتباطات بی‌سیم، گزارش‌ها درباره کشته شدنش در انفجار خودرو در صفادشت را تکذیب کرد و گفت هنگام حادثه در ایران نبوده و هرگز با هیچ برنامه یا سازمان هسته‌ای، دفاعی یا نظامی در جهان همکاری نداشته است.
+او همچنین از رسانه‌ها خواست گزارش‌های خود را در این‌باره اصلاح کنند.
+@
+VahidOnLive
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79528)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 18:17:40
+
+<img src="https://cdn1.telesco.pe/file/J1svI2DMjhWC8eeuYvvGIQ0SSFDaLDexmhSso8lqKcsAlm0UBQdzxQZ0Za7OU1WrB_HHge8kBiZxrM_m2wFS_BFGS5mtoBhGwZjp5KqMA_QBfv_P4uixvffQPSt0Dfu4r3R7CqdjvrQ5p76Br75sae_mcwW5I8M2xTgy9liylm0TZFVxgHz8ns5kdHxnl9uc3VD2R4r7Y0HY1PqJOx2nB6cybms3IAcu0xZRCtvUrgSUxG_zkLmeV4eykuRt9EOPjtVhT1Kj6evZw8H9VkYj2Gycy6JORc2k31Ssw9RlTuJUXllrYc0dDjT071TUX7pPpqW2zsk08i4rYxXcGXQPYA.jpg" width="400"><br>
+
+پست ترامپ، ترجمه ماشین:
+ایران دارد به‌شدت شکست می‌خورد و از سر استیصال به دنبال تسلیم شدن یا رسیدن به توافق است و دموکرات‌ها همین حالا، در کمال ناباوری، با جلوگیری از تصویب لایحه سالانه مجوز دفاع ملی، به ایران «گواهی امید» داده‌اند.
+این اقدام هم وقت ما را تلف خواهد کرد و هم به قیمت از دست رفتن جان انسان‌ها تمام خواهد شد. اما نترسید. ما با وجود کارشکنی دموکرات‌ها، در هر صورت
+پیروز خواهیم شد
+. ایران هرگز سلاح هسته‌ای نخواهد داشت!!!
+رئیس‌جمهور دونالد جی. ترامپ
+realDonaldTrump
+آپدیت:
+در پستی دیگر نوشت:
+در آستانه پیروزی در جنگ با ایران هستیم و دموکرات‌ها می‌خواهند کل بودجه نظامی را قطع کنند. این دیگر چه منطقی دارد؟؟؟
+رئیس‌جمهور دونالد جی. ترامپ
+realDonaldTrump
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79527)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 17:52:28
+
+<img src="https://cdn4.telesco.pe/file/B7CGU1v7-q616rdl1QmkvP8g4izUhMwV87UryKWLE_jWxNpPNLTEkWTRvg0rfCJm6V_Ki9SHU94jvRXqc168yw-qj7y_RUsqSFZYTPUsFgOmt89UL19BU4H5Bi-B-yBXKC7ceCRCsW1f_UlGMO856a8sdK6D8qFqh1SyCTvCnHr_S-LlZ-niPnXRKFbNQhqVdQ2PyMkXpsKbkO0ksIArbzDvoTy2F-z_W0qOSn2T7b9wFdfesDwVUfiFe8SmLF4qdbRpycWoFM8m27y0ViKTVwfTk8DCRBVRkqwmASD5ceRo9_Qb06aI5OydWi2i25rdvAlijVa5v813GR7ZYj1LZA.jpg" width="400"><br>
+
+بنیامین نتانیاهو، نخست‌وزیر پیشین و رهبر کنونی اپوزیسیون اسرائیل، در نشست فراکسیون لیکود گفت که گادی آیزنکوت، نخست‌وزیر، و آویگدور لیبرمن، وزیر دفاع جدید این کشور، بلافاصله پس از تشکیل دولت، آماده‌سازی‌ها برای یک حمله گسترده علیه ایران را متوقف کرده‌اند.
+نتانیاهو گفت او و یسرائیل کاتز، وزیر دفاع پیشین، روز ۹ دسامبر پس از تأخیرهای مکرر در عملیات مشترک پیشنهادی با آمریکا، به ارتش اسرائیل دستور داده بودند ظرف چند روز برای حمله به ایران آماده شود. به گفته او، آن‌ها قصد داشتند در صورت لزوم حتی بدون مشارکت واشنگتن دست به این اقدام بزنند، اما با روی کار آمدن دولت آیزنکوت در روز بعد، نخستین تصمیم او و لیبرمن لغو این دستور بود.
+رهبر اپوزیسیون اسرائیل با هشدار درباره پیامدهای سنگین این تصمیم برای امنیت اسرائیل افزود: «امروز باید در پی یک حمله شدید به ایران بودیم؛ حمله‌ای که برنامه سلاح‌های کشتار جمعی آن را به شدت تخریب می‌کرد و رژیم را به فروپاشی نزدیک‌تر می‌ساخت.» او تأکید کرد تنها راه از میان بردن تهدید برنامه‌های تسلیحاتی تهران، سرنگونی حکومت است و خواستار اقدام فوری دولت «با آمریکا یا بدون آن» شد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79526)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-21 17:50:40
+
+<img src="https://cdn1.telesco.pe/file/CGQ_i-D5PIGxMhuIKgPIT4IUfXuaEnzDcLYHTe4zaQ-c_APg9llwXVnRFHyArv8ktwfgYTlMpI0MXIhN46Ef-m9ucSZo2ua8DwhcUr6Ozcu9VyROdHiwYWzCCyBLa-p6XHDgso74Y5sOykfpbseBr0Gpsvb3GimKdMFiGn02D58fYgmaalnYloCLrSg1wS-kMjmHDsIM2vj2qv6w1TIUVLaTEjGvDN0fNlQUrR1cXHwcHjrtGvw6E1eQ9n6tyGojTLHGuSLOuRpQ0DcyDa0MParaf8J-vBfHNOF_I2BtZJ1USi0dK-ZO5L5poA5WlcbCZVhwSjJep813968CNQI-iw.jpg" width="400"><br>
+
+آپدیت: تکذیب شد و تصویر بالا عوض شد.
+«حسین تحریری»، طلبه ۲۹ ساله اهل قم و ساکن مشهد، فرزند یکی از روحانیون منصوب‌شده از سوی علی خامنه‌ای، رهبر پیشین جمهوری اسلامی از سوی دادگاه ویژه روحانیت مشهد به اتهام «محاربه» به اعدام محکوم شد.
+براساس اطلاعات منابع سازمان «هه‌نگاو» در زندان وکیل‌آباد مشهد، همکاری با معترضان و کمک به درمان دو تن از مجروحان اعتراضات دی‌ماه، از مصادیق اتهامات مطرح‌شده علیه این طلبه جوان به شمار می‌روند.
+ماموران سازمان اطلاعات سپاه پاسداران روز سه‌شنبه ۲۳ دی ۱۴۰۴، حسین تحریری را در حجره‌اش در مسجد «توفیق» مشهد بازداشت کردند. او چهار ماه در بازداشتگاه اطلاعات سپاه محبوس بود و پس از آن به بند امنیتی زندان وکیل‌آباد مشهد انتقال یافت.
+حسین تحریری فرزند «محمدباقر تحریری»، از مدرسان حوزه علمیه قم و از روحانیونی است که سابقه دریافت حکم مستقیم از «علی خامنه‌ای»، رهبر پیشین جمهوری اسلامی را دارد.
+علی خامنه‌ای روز ۱۵ مرداد ۱۳۹۶، با صدور حکمی محمدباقر تحریری را به تولیت مدرسه علمیه مروی تهران و مراکز وابسته به آن منصوب کرد.
+محمدباقر تحریری همچنین تیرماه ۱۴۰۱ در دیدار با «علیرضا زاکانی»، شهردار تهران، تفاهم‌نامه همکاری میان شهرداری پایتخت و مدرسه علمیه مروی را به امضا رساند.
+صدور حکم اعدام برای فرزند این روحانی در ادامه صدور احکام سنگین علیه بازداشت‌شدگان اعتراضات دی‌ماه در مشهد صورت می‌گیرد.
+هه‌نگاو پیش‌تر در گزارشی به تاریخ ۲۰ آبان ۱۴۰۵، از احراز هویت ۱۵ زندانی محکوم به اعدام در زندان وکیل‌آباد مشهد، از جمله دو زن، خبر داده و نسبت به نقض حق دادرسی عادلانه و شکنجه بازداشت‌شدگان برای گرفتن اعترافات اجباری هشدار داده بود.
+@
+VahidHeadline
+🔄
+آپدیت: فارس‌نیوز تکذیب کرد
+پیگیری خبرنگار فارس از یک مسئول مربوطه در خصوص صدور حکم اعدام برای یک طلبه در مشهد حاکی از آن است که این ادعا از اساس کذب است.
+در فضای مجازی ادعا شده که این روحانی فرزند آیت‌الله تحریری است اما فرزند آیت‌الله تحریری نیز از اساس این ادعا را تکذیب کرد.
+مسئول مربوطه گفته چنین ادعایی از اساس کذب است و به طور کلی دستگیری و یا صدور حکم اعدام برای یک طلبه واقعیت ندارد.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79525)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-20 20:01:42
 
-<img src="https://cdn1.telesco.pe/file/N3PD8wEqcBUbcUmSAIbnErRQdXNHwkIQF7BUwjGzMpk6YAouABWg8v3W-dLRCrMagKTHzZ6dEgXWWAG1VJJ7eSzacStlrS-Oydvd6QiNJnBrJS8xK3lg7OXOz9C5wfLI3fsjRhfYttVvrpA-0R2ZpjzMvCZ0DWsZ7hG0QNgIbtyC31TFbZZ9b6nLczG56aHll6bCtEg2Yi8dKsbS44vU6KCeIFaTpsbZgdBkMeFi3BWfQXBsZtDJVtz01wqCOv5-9JqoZN0Wfxfhixt0KAUdwp0CXZOkiGRxIt4HhAufEx1JiKGlWEqNbzpPY22S-f7ZM58CDckmjuSd8QikI_v7RQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/CKA4K2UP7XjpX524_3NWFnRxFTO7Dg7mDqpfQZtezkQxj7Am5zn8tbDNn9QIDuXjo_0PnBnHF7qHg4xc5c2Rcn66ToYOKjg9YU4r71ezaDlNhCGa2EqeBhcAB91JiUOqV5xek1-Ehsyhp-WjLN94heqZlT06DurRM06EF6NButKYVb0Gn12Y4h49az4g7F0WPcuNbUx9vUVfN8CHu-O5LHcF4D1sAJVgPm534JQOyTKAdBwft-J2vx-Y1e9T0YlFlUyuCTeRIpdIJ_YIfP2Ty5vJymr2Fg_vqIg5pj98F86lxwlqthaAywgJtr2gqgE_TZWupsegUMjADplaN7hIOg.jpg" width="400"><br>
 
 برخی
 رسانه‌های ایران از بازداشت یاشار سلطانی، روزنامه‌نگار، خبر دادند و قوه قضائیه نیز بدون نام بردن از او، این خبر را تأیید کرد.
@@ -29,15 +193,18 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-20 17:44:48
 
-<img src="https://cdn1.telesco.pe/file/IlOZoBCrvneLblk867XDKMFx1V0HnGhPHigrKAWS6Pkyk3cP1-7pR_rP98uRGOO87jhgTldAH00i3wKrKDZlZPl8UdUExQ4O82ZKpeQjwXjJdvScuidfmL3im77KrL8F9x_bBfvackrc0wA67811Q1zn56H85tfRJhIF4qPcs-8f9sC7_FO6HWD_YngV00Z2Al-5FSRa7lZsHkEcXe4azb6CBffpNXy8TArQ5TmvV_umUrya-OtMTQy-N9KoInlEEp2aNTHU9AWydLdmWO25dIcZ000ZBkB_jrPbdUqWrW4C9pIi6ep3S1U36X8C-88fWMn5C-AZ-xMI014_caCzLA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/bM3T5PYD-BSp6S1ulICBVL8GZlMglT1tcNBcNpPuTKg5zq2BkqvSUxqt2eJE1Tp3vpOmRMg6tZT3SAS8IKYdkjENId3kcTnYf-pCXh-yZpfp6YjaH4FVdfqB7zjuYE1A95LIwfb88KYqdoGKsDyvpdtfHqyq8Icaq-922T1N3nd6kYLHMHWgANdtqCKNrrac_fUFb0dCxHkFH7ilLt_WwM2f4Zqq9ukp_Q0XmsDOg3a4IdTfrGAHHndazKgiParU49t1FjVb4JULx-GMMUjz-GSVA9NTz1SUfE227QrAIf3v_vua4WnQ__8dyUOdOj2fD3-G4hVycYOuhVWgtL8zfQ.jpg" width="400"><br>
 
+🔄
+آپدیت:
+فرشاد لاهوتی تکذیب کرد
+پیش از آپدیت:
 العربیه به نقل از منابع خود گزارش داد فرشاد لاهوتی، از کارشناسان ارشد حوزه ارتباطات بی‌سیم، یکی از دو فرد کشته شده در جریان حادثه انفجار و آتش‌سوزی خودروهای نیسان آبی و سمند سفید در صفادشت تهران است.
 تسنیم، خبرگزاری وابسته به سپاه، پیش‌تر با «امنیتی» خواندن این حادثه، گزارش داده بود متخصص و کارشناس ارشد یک شرکت دانش‌بنیان، به همراه راننده‌اش در این حادثه «ترور» شدند.
 پس از انتشار خبر اولیه درباره این حادثه در ظهر یکشنبه، یک پایگاه خبری داخلی بدون مطرح کردن اسم کوچک، از کشته شدن دو فرد با نام‌های «لاهوتی» و «شهرایی» در جریان این حادثه خبر داده بود.
 @
 VahidOOnLine
-عکسی با اسم این شخص داره پخش میشه که از تصویر بالا استخراج شده. تصویر بالا مربوط به خبر یک مراسم تقدیر در سال ۱۳۹۲ است و احتمالا عکس همون شخصه.
-ولی
+عکسی با اسم این شخص داره در کانال‌های تلگرامی داخل کشور پخش میشه که از تصویر بالا استخراج شده. تصویر بالا مربوط به خبر یک مراسم تقدیر در سال ۱۳۹۲ است.
 این تصاویر از "نیسان آبی" منفجر شده
 که دارند با شرح واقعه امروز پخش می‌کنند مربوط به
 سال گذشته
@@ -53,7 +220,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-20 16:57:25
 
-<img src="https://cdn4.telesco.pe/file/hmCKNqWnEIo2iVyHsWQwMsVIq59R7xtxCfICsdP4ybC1i9d06xNunh7IvlUk-jSbbn4EbAkIu1OOce_cv2IzhsrZV4L7iKSEL080KhrJGuTxbLZeZAyB_61MW8Y9CCVrAlTfTc61gdogsZwWU_6OGqQ4Pdc2Ld5GOCIRTaBywaqMTA4KfKFvWtKF6mT6LZiz1kUWyr9hVkK9rt0FOOs6HA_rZNjkQtwGxwfiWUSFI9PRfohjJWXL7iajVbyFMJ0tn7xkU-NAFz0u5I5l99wSFw9hMIFlqjHrLeWS3S-6CfIx7_4sZAuZ2CxMlIs7ulQjrI2EjlNh59UvxwLKZHzRxA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/A3KVD9IZMrVZsLAV93kvr-XJPZp1dA30AWYGmfk1Ru0X27tQFb8bK6fsApPRK_VkOIeMAugY9Yd-yTlDElBL8wIWwamcyyYqSMB9E7l5jcjodbK3t44sLhTA5nDJb7fv1kDDnG-8eb5CqufdZbgqKhwaR4y9000Szk_F3mO9C2_1Ndsd9T6R10KGrHye6ODjxR_74YwR3Hwzoce9ptBvcYxxW9EebcsPgZ02SnnAK_nzi-SVkzv4Iug4cyYxOahNNTvU5CVDOHWqJaPoad-wdEkVsbhTExEZeLQoziJpHZAplJhPYbiAOCRW1EgZoWoUdIRbWx3kslrgNPpvsvTLQg.jpg" width="400"><br>
 
 به گزارش رسانه‌ها در ایران با تصویب هیئت وزیران و به‌منظور صرفه‌جویی در مصرف انرژی، سه‌شنبه اول دی‌ماه، تمامی ادارات و مراکز دولتی کشور تعطیل خواهند بود.
 بر اساس این گزارش شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خود ادامه می‌دهند و آموزش نیز به‌صورت مجازی با دو ساعت تأخیر برقرار خواهد بود.
@@ -89,7 +256,7 @@ mohamedtabriz
 
 ###### 🔵 Post time: 2026-12-20 16:55:14
 
-<img src="https://cdn4.telesco.pe/file/sBXLTI2c9BEKlC1gxHIKugzJ6tuyG-XuqY3fl0lZVD997IOVVlZiKObqlJZqfZtUyJVBbri4QI0VnWXNuYSEXaoGbxpELHXDDbsv_Y1W_705KNkEH2PxFM1LnRhFYoivTWHMGXNiFqi1lk6BWJlDjep0JuUN1gGmQVxdGRuRnAZ2mFEA9c62FJ2alqyknr-aeKylfh3L4p3j3hFZ39hYZ6r5Ux27xhtd6133lShHgLAQx5cUfC10yppleh2ZKnAkBDmclrZxSyNOjvTYaIpq9H6iPtwijtfI7w7GVzyFqXQRqnaa_ZJnmen6JI3alPjrVaL_-FyXujYdLxSNuh4wRA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/rpjNHxFC28kXforvL2fi_li31ILB_1LS2QO95uX3BmLJNzugWFrrna9R5cPHh00aU8wa0xZkVKKVrOH-wPmDhTTevBN-9249bpIBz6r-bNEkKLaiciua6-r-ClHrjuZNLS2x5Q_yuWZludLsbTG2CvTnxXWjngP0JxV8DviA2kVOoxKGN_JPye5TXXqAUJd21ugTCULSRySAJM0OwvX2Cyl6JLsUcpKSVsVPdJ9dljguwWUub8DHVLuNgEK-sLfqzaCSbS_d9uevc156PU2erFbL-cZGj9-gWvezZCujk-MLNT5Y-jasuJuODI7YnmlfNkap78hyUn2g-b856TLokw.jpg" width="400"><br>
 
 در پی انتشار گزارش‌هایی از انفجار دو خودرو در محدوده امیرآباد صفادشت در شهرستان ملارد، خبرگزاری فارس اعلام کرد برآورد اولیه نشان می‌دهد این حادثه یک «ترور هدفمند» بوده است.
 فارس گزارش داد در این حادثه دو نفر کشته شدند که یکی از آن‌ها مدیر و دیگری راننده «یک شرکت خصوصی دانش‌بنیان» در نزدیکی محل حادثه بودند.
@@ -108,7 +275,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-20 16:54:40
 
-<img src="https://cdn4.telesco.pe/file/talQpuuphqyTWn4_NPbjqsMCzsbfRBIDgYvKVsiRsrAC5XxxD6bkkzxtOwdvnAqaj4wE2C-21ASSle15QRdbvNC49dd_0Albd8cnr2k08ccCycmUV3zqOPt05iZunIG0_kavPaoWQeC84ybcDWqmn1aTPOaqFdBJQ5VHoS1Afsj7MCLMExZChHf6_N9Hdn1eKK7VIjfNnuLO_wHsfYf-YuDzPqXop8gOzAdqThNFzkQGlEhQAPouhAn47H3yqVG43JfrzAzh84s6FZbvMSGgmS7gGMcTvbKZgX-UBlMl7LEE0i0t-NNEIaKbarSHcSmBVBGdm4JzD5iBEUefkg400Q.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/EU5v3LLYsEi4BFD7SZf2Pohhp-WWDFO8X8_pipVwImBotbvWyY5w8Ka-sQRaN717qYDe2CEkyrWF8i5w32GOT09uzma5RPwI5pq5uErDCxoOBN9dXGYu3IhmsNdr17044l_ncpsLQlJdmJWZiSLM2gY6sKrraATF7TxPIB5DQ9A_IeUZ0sANhwiUYcywMOOovA6DhA9s7cfXLRjCGtEt2GiuXREkspWq4E_mKVNU6h_plYWpOYasnkQ9pK3Nh_KsjZsq3sabCI3cUUAl_aqU3U6NQniV17isBEHFDrMSjnUZ6NZiPwYhq0MyTi62SBkNJq7YZRN48EMxpYL8QfGrNA.jpg" width="400"><br>
 
 بنیاد ملی بازی‌های رایانه‌ای: عرضه و توزیع بازی جی‌تی‌ای ۶ در ایران ممنوع است
 بنیاد ملی بازی‌های رایانه‌ای در ایران عرضه و توزیع بازی جی‌تی‌ای ۶ در فروشگاه‌ها و وبسایت‌ها را ممنوع اعلام کرد.
@@ -128,7 +295,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-20 16:54:06
 
-<img src="https://cdn4.telesco.pe/file/kEfywkeMOqQ-mhaNEs-cqar9XTrFC4u-kjZsuUZgJQmYGoj9AG06QPaQe1nJL0V_xDlPE8uy8iAwDhcWA2ze8ebvMBflYtV8Ru8opygxi_p9bB4q_WYx9AIlSfNgmwP2mV8a1yytRyANwdAH-60YfW7Zfx9YJ7ruhdL_SafWRnP0eXII8bBZps2vPAwoYoMaPGvrnGX9DxwXZClJtqxuAsZasxvu0AzXUtIwjrWPy2_N8XfutxgwfcI6wPWOkK1iWdNISbIhx39PpbBBN3VNILBgeuNnih065oGrKBq2cY6WWMXcF7twb7L79li2xPE5c54xZrNsrQNNODgurnQBoQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/fFCHLiXLmXAODAMwo_uH_oTgAWkQF1VOLbk9FjNlSxMRtb0gsuI9osgBupAA6IFHg7Yf44K6kvah3nQLPM0MjmOpmF0TuRXueTBAtOSPQo0ZNVeXVMBXHTQNLHz-ASbGeMssMQ4uIKQUksBoOa33f1jziTEb-lly7t9DGbmD6D8lYF6H56NvCW8Ild1ng5G5gdrDjOPmCqsOekPmI8C9NNLEOnC3HU2LxWs9DNhCyXpSyNBlk2y7a-a1jGqNU7jbIE1145oaBqiq3YS0aBNeb6zbQaJ18K-P22Bq5BbFqC_EmANGa7idhVV3mmSMwHp6Pwl0iusEB6Zz5JiGoBWcWw.jpg" width="400"><br>
 
 «رضوانه احمدخان‌بیگی»، فعال مدنی و زندانی سیاسی، شامگاه گذشته همراه دختر دوساله‌اش، «مه‌فر لاله‌زاری»، از زندان اوین بیرون آمد. مه‌فر نزدیک به شش ماه همراه مادرش در بند زنان اوین نگهداری می‌شد. «به‌فر لاله‌زاری»، همسر احمدخان‌بیگی و پدر این کودک، همچنان در زندان اوین به سر می‌برد.
 @
@@ -144,7 +311,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-20 16:53:47
 
-<img src="https://cdn4.telesco.pe/file/cKv3I9WGYOWZJgTkAfSYmvEJsT0OZHGYALGg88kzE_LKU86NxEIF4sT5Jh7fLhJlOCiul6KYBEZfuMmH67vgTZd8snUrXv6iVnF2hZcBxRoSnxlGY7_U3NztsnJh_witRd21FGwRVKlAfTRMtU_xJ68r9ijWdcTT_xz9IYBrKU-omIPeqXrjc1H0J9ufma9RIsLhaMqcrCdjN_X3BmwLcrp4272Dws32q6BglKYS4tifI4X7KhP8FvR7J64jRAfPNWR_ZXoRgTTi_MhY85wNTFEgipKoANh_nnRoFKXH6qddT22ucWlSjkweSGzWySZJDe37PuDMh363BPk-T4wXDQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/KLTx3yhQslsdQjKVliRAnRj3oJOnE_Zc8Fz7iOtYDKzoYk_yRc_l7HeukSDYxnKrsWot2ETYrjpfjHkIxR7I33R0YwxIKvon40MBA1mdUiItqe4bcO7MT9E6G0Ne3LFLTMFI3nGxlFaTByK6yPskcGyJ-DUHpqbASF-MdgcErV03itId91Cv4B5z7BGhmWLW7JijTDPmmP6t16_2vhn3r-tZc4ePooGTLX_gHcFp_0qcN9L2CVWWVIiJ6jqOMcYO2nCVH2kr4_2aFSG3Navk-Ut0ECGIh9DosCgRXeshUGRhy41oRNA_JAbrXUF7VAdMbtCVbBf41-Wh_PxtNgPx4g.jpg" width="400"><br>
 
 مارکو روبیو، وزیر خارجه آمریکا، می‌گوید واشینگتن به دستیابی به راه‌حلی برای پایان جنگ با ایران نزدیک‌تر نشده، اما تردد در تنگه هرمز تا ۸۰ درصد احیا شده و تنها نفتی که از خاورمیانه خارج نمی‌شود، نفت ایران است.
 آقای روبیو در مصاحبه با شبکه تلویزیونی فاکس‌نیوز که بخش‌هایی از آن شامگاه شنبه ۲۸ آذر منتشر شد، در پاسخ به این پرسش که آیا آمریکا به حل‌وفصل جنگ با ایران نزدیک‌تر شده است، گفت: «نه».
@@ -199,7 +366,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-19 21:32:58
 
-<img src="https://cdn1.telesco.pe/file/aZMcyYMqdMP5SBRdFbdF7iRW3P3tzhpUmRbNdMyQb7_3ZzWdwwJHJIpeAyIAmEwgalVdvUM_QqTQomPsKBogDGaOBZxYuFas1HXWiqodPLuP-84ZycIngg_JLaQGpI9Uy5bERSWk_x_z-anGuTsCreeDo2oDoZnWOefoIWlPzOEwyc8xRZz37h_rAAYF6bM2p3xSQ7LSwOfJ0RjEaAlFtTY9YKGsGyP9wB0FfQ2-bWAcFsp5Otz2uqAJS4A-kDipyFW7yG72cAz_EZi7mcAkxNHp_ReTT_vYyNQfFheaGAebamL6o7fFLXzkrx-3ptaLpF1EZa-_SQjlVfqiKDQisg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/ALmMvHyeMwGcIhj8L_HTZqSv_8oIGWzKkQiDjDesfTISTklp21iiro92VTPXkPB2Nqr4Mu4Nn2g-5cre_yZZ1QthdKHaHO6IsHeKgA5KZspDmY_ITa78_8Ybcirhzu1Ylikh7LP1iHjqN0FlHg56zHT9SxHELgZsDlolqt0o78H18g7WND-wa95RoXp5QZCLodlTiFAfP0W0nZ88KR90WYIR1mJckC-ShLofjq_8Wi8lLPuLbojETZzebxwkUFIB54CDAr33wvHq8SAipqHJ5RYGRpU3r4j6ED54iG4kqgJsxOkVs3KcHYEpOx8f2_9FCiJrNODo-1v7gQ_hu3eJOA.jpg" width="400"><br>
 
 تارنمای خبری آکسیوس روز شنبه ۲۸ آذر در گزارشی نوشت دونالد ترامپ، رئیس‌جمهوری آمریکا، قصد دارد در نخستین دیدار حضوری خود با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، درباره ترسیم نقشه راه مشترک برای تحولات خاورمیانه در ماه‌های آینده گفت‌وگو کند.
 بر اساس این گزارش، آیزنکوت قرار است روز سه‌شنبه ۱ دی در اقامتگاه مارالاگو در ایالت فلوریدا با ترامپ و اعضای تیم امنیت ملی او دیدار کند. این سفر کوتاه خواهد بود و نخست‌وزیر اسرائیل پس از پایان دیدار در همان روز به اسرائیل بازخواهد گشت.
@@ -220,7 +387,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-19 21:32:10
 
-<img src="https://cdn1.telesco.pe/file/Q-EUZWqlC1cJA5vR0VmnROYanEDjh5QvLVQzlUh0KHbHE_L-vfpv9uI6AWVEV_xFBZVXRse7j2Bz1qMmh1m_iHNif8CKK0SYyqEOxVOQnkb6faoIzT_ZTw8qlMzSUJismmt3QJo-mnevro9xXkt1Wpb9QajpyD8QlcdSuwV3ya5hWHNRS6OvwCvjlTDPt6P9VqZdfri9V3BlEZfeGlki0ewaBXrw4gNJ4M3BmNrYkj3logivMt0KMSMtfAxHdXfEB87RsAunNjtFjETDfVaV-WFdQed0e3jwLfgfeEhN3wNMHScoZRCVhWgHzcolHeMV1V191tBn2ONGXzO-u6TCGA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/VaUbn-ZWHOlj4EPdD0bQ7mpnAqwfgg68QSnk9aGjqmj1857IXEGsWbYZi3y1BlR66d2i6k2dTqd2JdsMa2sfNxR5Vyd15SgQmL0q372aoM0sPl_W_sGaKDu0MYfiLRb3UpcqH3cs5cnTziHkcAbbQUUcHEbY-OQmtlj7cHSZA8QddG0H66ylrcReWvJ51KT4jNJhftIEsLAzvALAtOVAZH_YjwqD29mXthx1abVLiXU3qsU-92oOG4bCEiN0qx3zQOWbvS9KzUPHP-topIIzCO20RR59-A7J4FQaEjQ3-64ikpygaSRDF6SILrZ9_1tqY8o8I-W7ykgMi4LhpnKqPA.jpg" width="400"><br>
 
 حسین کرمانپور، سخنگوی وزارت بهداشت ایران، شنبه ۲۸ آذر از تداوم روند افزایشی ابتلا به آنفلوآنزا در بیشتر استان‌های کشور خبر داد.
 کرمانپور گفت اگرچه برخی استان‌ها تا حدودی از اوج شیوع بیماری عبور کرده‌اند، اما موارد ابتلا در بسیاری از مناطق همچنان رو به افزایش است و تهران و استان‌های مرکزی نیز هنوز با روند صعودی بیماری مواجه‌اند.
@@ -233,107 +400,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79513)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-19 21:30:47
-
-<img src="https://cdn4.telesco.pe/file/M4DyDta74pD5EOjFxFXVV6itD-tFxXj5AZTcLSq30FpA_C-kpRVE-MMgu3JNlyFSzdFBgDu4WRZZMEHLB_52LLHp1unJvJbT7yDxsmm3emWs0WdJP_08QQXjYYDZNUoZa-SWsIabY3PldJTSplfO_ygcuDr4Yvl6xk9Uc4WHzSXwfLAi6z3x5iW2VwAhPdkVZSFpC808TFGeQOEOrdvoOSRee_yiv4xvaCpIUQ2MFveH2gcQrAY0gdc6tGiSlmjezs0OHTvwoyGA6T0zWQDZzp4WdgymWnfzZ7lhpuRCfNZJFmNdd5MCPbzfRdnzOaXMrFcTvqyypCH9BndnwCv-yQ.jpg" width="400"><br>
-
-حکم اعدام ایلیا بن‌رشید، از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴ که در زندان دستگرد اصفهان به‌سر می‌برد، در پی فرجام‌خواهی وکیل مدافع او در دیوان عالی کشور نقض شد.
-به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، رای دیوان عالی کشور روز شنبه ۲۸ آذر ۱۴۰۵ به وکیل مدافع این زندانی ابلاغ شده است.
-بن‌رشید مهرماه سال جاری از سوی شعبه پنجم دادگاه انقلاب اصفهان به اتهام محاربه به اعدام محکوم شده بود. این اتهام در ارتباط با ادعای تخریب عمدی اموال عمومی و تاسیسات شبکه بهداشت و درمان در جریان اعتراضات سراسری دی‌ماه ۱۴۰۴ علیه او مطرح شده است.
-این زندانی همچنین به اتهام اجتماع و تبانی برای ارتکاب جرم علیه امنیت کشور به سه سال و شش ماه و یک روز حبس تعزیری و به اتهام تبلیغ علیه نظام به ۹ ماه و یک روز زندان محکوم شده است. دادگاه علاوه بر این، دو سال منع خروج از کشور را نیز برای او در نظر گرفته بود. در احکام صادرشده، ایام بازداشت قبلی نیز محاسبه شده است.
-جلسه رسیدگی به اتهامات بن‌رشید در شعبه پنجم دادگاه انقلاب اصفهان اواسط فروردین‌ماه سال جاری برگزار شده بود. او همچنین در خردادماه، در بخش دیگری از پرونده خود، از سوی شعبه ۱۰۲ دادگاه کیفری دو شاهین‌شهر به شش ماه حبس و ۲۰ ضربه شلاق محکوم شد.
-بن‌رشید نخستین بار ۲۰ دی‌ماه ۱۴۰۴ از سوی نیروهای سپاه پاسداران در شاهین‌شهر بازداشت شد و پس از ۱۰ روز آزاد شد. با این حال، حدود شش ساعت پس از آزادی، به بهانه امضای مدارک مربوط به آزادی خود احضار و بار دیگر بازداشت شد. هم‌زمان ماموران منزل خانواده او را نیز تفتیش کردند.
-او از اول تا ششم بهمن‌ماه در سلول انفرادی نگهداری شد و سپس به بند عمومی زندان دستگرد اصفهان انتقال یافت.
-ایلیا بن‌رشید، فرزند جلیل، متولد چهارم مرداد ۱۳۸۲ و ساکن شاهین‌شهر اصفهان است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79512)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-19 02:41:46
-
-
-
-ترامپ درباره رایزنی‌ها با کنگره بر سر لایحه بودجه دفاعی گفت: همه ما درگیر این مذاکرات هستیم و به لایحه بودجه دفاعی نیاز داریم که به ما اجازه دهد کار را با ایران تمام کنیم
-.
-رئیس‌جمهوری آمریکا در گفت‌وگو با خبرنگاران در فلوریدا محاصره دریایی ایران را «شاید بزرگ‌ترین محاصره» خواند و گفت که هرگز در تاریخ چنین محاصره‌ای وجود نداشته است.
-او در ادامه سخنانش ایران را «کشوری شکست‌خورده» توصیف کرد و افزود: «ایران در حال حاضر هیچ ارتشی ندارد. پولی ندارند، نفتی ندارند و در دو هفته دیگر هم نفتی نخواهند داشت.»
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79511)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 22:46:16
-
-
-
-جهانبخش پازوکی، شاعر و آهنگساز شماری از ماندگارترین ترانه‌های موسیقی ایران و نوازنده توانای ویولن، در ۹۰سالگی در لس‌آنجلس درگذشت.
-او یکی دیگر از بازماندگان دوران طلایی موسیقی ایران بود؛ هنرمندی که آثارش، با پیوند شعر و ملودی و شناخت عمیقش از موسیقی ایرانی، در حافظه چند نسل مانده‌اند.
-او از جمله هنرمندانی بود که پس از استقرار نظام اسلامی، ناخواسته به تبعید رفت و در رویای بازگشت به میهن چشم از جهان فروبست.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79510)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 20:49:43
-
-<img src="https://cdn1.telesco.pe/file/jz5oARB6BGVWPpkRi-jc5x7ajy9uNmpZDhYtxWtJ11OGyvy1C7IoCWxJwlsNIJqk8hQN--nOps2EJVum2fOgLdu2txzhvBY2CjZDfuMMSczSiySW94aoVC3eiMc6qnNQKy_o156xJavkCRcva0SNJBtgH3Z9h__kd6PGnhf9YKpT1CSWe90NngL__mI4H91W_k8d9ovdr10kJUECoxOmyqTTLSmmtzYZoA1Xeg94PnEBKLvesBg7sqlnaAXgXJDWqxDkVUaGJyLqUmoCpMe3VlC0s-TQ0uT0UNo73VurtijCQ_kI3huS86eQFisL4u-KdJd8sbSDnIIsifcvKY9ahg.jpg" width="400"><br>
-
-ویدئویی در شبکه‌های اجتماعی از پدر عباس قنبری منتشر شده که در آن از مردم می‌خواهد یاد فرزندش و دیگر جان‌باختگان اعتراضات ۱۸ و ۱۹ دی‌ماه ۱۴۰۴ را با دست زدن و کِل کشیدن گرامی بدارند نه اینکه گریه کنند و غمگین باشند.
-پدر قنبری از جان‌باختگان اعتراضات دی‌ماه ۱۴۰۴ در این ویدئو می‌گوید: «به فرزندم افتخار می‌کنم و از مردم می‌خواهم به یاد جان‌باختگان دست بزنند و کِل بکشند نه اینکه گریه کنند و غمگین باشند.»
-عباس قنبری اهل گویم در شمال‌غرب شیراز بود. او مهندس نقشه‌بردار و ورزشکار بود و هنگام جان‌باختن ۳۷ سال داشت.
-عباس قنبری در ۱۸ دی ۱۴۰۴، مقابل کلانتری گویم شیراز هدف تیراندازی نیروهای امنیتی حکومت قرار گرفت. دو گلوله به شانه و قلبش اصابت کرد. او پس از انتقال به بیمارستان صدرا این شهر جان باخت.
-@
-VahidHeadline
-او با اشاره به اینکه بنا بوده گفت: تنها پدری بودم که قبر فرزندم را خودم درست کردم. ده ماه همه‌اش به‌خاطر افتخار به عزیزم دست زدم.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79506)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-18 20:30:44
-
-<img src="https://cdn1.telesco.pe/file/jghNMwgHYub96Vlqii5-TIDCndNbywkDTem2LxsFdypo5IFoWt-Mu69eGKnFlKotRSNLD9jrcvm5XnvAUkICDjfaH1cwKu3wt9ZmGDg09MHjr95I6Zs2Vkdx409UDEewbSiN1FpCEO1lFSLPzil9okJNod92GbpKZH-Wuecxb9mrsfx1cWefUjOtj2Xff0YBS3E9xRgeXku_LO78fSSCn8y6oQ_Jnhnsf10-uabNzKCxLHnz8mQz6hNlDCXkcmNSQhPtAJH85-Jxhiini73GcBCwHqN83mFVfy5j8z6c7aL26YHd3jP3_2Oogir8CkYhAsMZSybjs1AUgcT6jzxEIw.jpg" width="400"><br>
-
-علی الزیدی، نخست‌وزیر عراق، پس از اعلام خروج نیروهای کتائب حزب‌الله، از قدرتمندترین گروه‌های مسلح مورد حمایت جمهوری اسلامی، و بازگشت کنترل منطقۀ جرف‌الصخر به نیروهای دولتی، از این منطقه بازدید کرد.
-این نخستین بازدید یک نخست‌وزیر عراق از این منطقه از زمان تسلط کتائب حزب‌الله بر آن در سال ۲۰۱۴ است.
-الزیدی در جریان این سفر از تأسیسات نظامی و غیرنظامی و زیرساخت‌های جرف‌الصخر بازدید کرد و با شماری از رؤسای عشایر و معتمدان محلی نیز دیدار کرد.
-نخست‌وزیر عراق در نشستی امنیتی در شمال استان بابل اعلام کرد که «دیگر جایی برای گروه‌های مسلح در عراق وجود ندارد» و تمامی نیروها باید تحت فرماندهی سازمان حشد الشعبی قرار بگیرند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79504)
 
 ---
 
