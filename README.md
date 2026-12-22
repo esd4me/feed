@@ -3,8 +3,88 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-22 19:50:29 </h5>
+<h5> 🟢 Updated at: 2026-12-23 01:14:42 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-23 00:30:04
+
+
+
+پست سنتکام، ترجمه ماشین:
+نیروهای آمریکایی روز ۲۲ دسامبر، پس از آنکه خدمه یک کشتی تجاری بارها تلاش کردند محاصره دریایی ایران را نقض کنند، این کشتی را در دریای عمان از کار انداختند.
+یک هواپیمای نظامی آمریکا با استفاده از مهمات نقطه‌زن، کشتی «کِن جی» (M/V Ken G) با پرچم پاناما را هدف قرار داد و بدون اینکه آسیبی به خدمه برسد، سامانه پیشران کشتی را به‌طور کامل از کار انداخت.
+به همه دریانوردانی که در آب‌های منطقه فعالیت می‌کنند توصیه می‌شود هشدارهای نیروهای سنتکام درباره محاصره دریایی را جدی بگیرند.
+CENTCOM
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79547)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-22 22:31:33
+
+
+
+بخشی از مطلب آکسیوس، ترجمه ماشین:
+▪️
+ترامپ گفت معتقد است آیزنکوت هم با وجود برخی تفاوت‌ها در رویکردش با نتانیاهو، در قبال ایران موضع سخت‌گیرانه‌ای اتخاذ خواهد کرد.
+▪️
+آیزنکوت برخلاف نتانیاهو، موافق ورود به جنگ با هدف سرنگونی رژیم ایران نیست. او در عوض می‌خواهد بر جلوگیری از دستیابی ایران به سلاح هسته‌ای تمرکز کند.
+▪️
+ترامپ گفت: «تغییر رژیم کار سختی است. حتی نمی‌توانید دقیقاً تعریف کنید که معنایش چیست. می‌شود گفت حالا، بعد از اینکه رهبران رژیم را از بین بردیم، در ایران رژیم متفاوتی داریم.»
+▪️
+ترامپ افزود: «ولی [اگر رژیم را سرنگون کنید] قرار نیست یک آدم خوب نصیبتان شود. قرار نیست یک آدم فوق‌العاده از راه برسد، مثلاً یک پسر پیشاهنگِ سربه‌راه و درستکار.»
+axios
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79545)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-22 21:46:37
+
+<img src="https://cdn1.telesco.pe/file/G4FJfUJMrYX88hhVZJnZq9HBxatn1M4B7hk9zKAIBS4xUP0gBnrHmgExUZvoSHyUJam3xWOmJQscqPaGDYg2aMQCMahHTggjaRXtbqtfBS6aO6Kpftgur4mbkDoOKTsgofCIZqxvtS-AlhIjDmjOc-tHIGXOf1x8tO9SripUaJsXXGl6GTaOtNNytxsTAquxv1x6lYETCy6tRxrMD4-P3SPAgFkyqeIEHIzhmRnJu5v1c31ukZ2CjsNQowqn5wVSNo-27bK65OI9ZllHanh3CU9zKAtPwQwlT0aTSP9PftDWCPnjaJLNcbBZhzoaShP2OcuIIEwhxvib554Lemgl-w.jpg" width="400"><br>
+
+پست ترامپ ترجمه ماشین:
+نیویورک تایمز باز هم مقاله‌ای نوشته تا پیروزی‌های پرشمارم را کوچک جلوه دهد، از جمله گرینلند که عملاً آن را به قیمت صفر دلار خریده‌ایم، به‌جای ۱۰ تریلیون دلاری که بعضی‌ها می‌گویند ارزشش را دارد، یا ونزوئلا که یک پیروزی کامل و تمام‌عیار بود و جنگش تا حالا بیست برابر هزینه‌اش را برگردانده است.
+اما برای کوچک جلوه دادن پیروزی‌هایم می‌نویسند که من گفته‌ام کار در ایران هم به آسانی ونزوئلا خواهد بود، که صحت ندارد.
+حمله نظامی به ونزوئلا بی‌نقص بود و به همین عنوان هم در تاریخ ثبت خواهد شد، اما حمله به ایران هم به همین ترتیب بی‌نقص بوده، به‌ویژه با توجه به اینکه محاصره دریایی، موفق‌ترین محاصره در تاریخ نیروی دریایی بوده و در واقع، در این هشت ماهی که اقتصاد ایران را کاملاً از کار انداخته‌ایم، فقط مدت بسیار کوتاهی درگیر نبرد بوده‌ایم.
+دریاسالار استاوریدیس که دیوید سنگر مدام از او نقل‌قول می‌کند، یک بازنده تمام‌عیار است که همه او را به همین عنوان می‌شناسند، هیچ‌کس در ارتش برایش احترامی قائل نیست و هیچ‌وقت هم کوچک‌ترین تصوری از اینکه چطور می‌شود پیروز شد نداشته است.
+من فقط پیروز می‌شوم، اما دموکرات‌ها مدام بر طبل چیزهایی مثل «قدرت خرید، قدرت خرید، قدرت خرید» می‌کوبند، درحالی‌که خودشان، همین دموکرات‌ها، باعث افزایش قیمت‌ها شدند (اما من قیمت‌ها را پایین آورده‌ام!)،
+یا می‌گویند دیگر پولی خرج جنگ با ایران نشود، درحالی‌که در جنگ‌های «خودشان» صدها برابر بیشتر هزینه کردند، هزاران برابر بیشتر از من نظامیان زن و مرد از دست دادند و باختند، اما من در ونزوئلا و ایران پیروز شدم (ایرانی که برای بقای خودش می‌جنگد، بی‌آنکه ما اصلاً بجنگیم؛ ما فقط آنجا هستیم و داریم «همین‌طوری آن دوروبر می‌پلکیم»،
+همان‌طور که در ۹۰ درصد مدت این به‌اصطلاح درگیری همین کار را کرده‌ایم).
+نمودار پیوست را ببینید.
+نیویورک تایمز باید کسی را پیدا کند که حقیقت را بنویسد، شاید آن‌وقت اوضاعشان خیلی بهتر شود. برای مثال، سرمقاله‌هایشان دقیقاً نقطه مقابل حقیقت است. حاضر نیستند موفقیت‌ها را به نام کسی بنویسند که آن‌ها را رقم زده است.
+گرینلند را گرفتم، ونزوئلا را گرفتم و چیزی نمانده که کار ایران را هم تمام کنم.
+علاوه بر این، بزرگ‌ترین اقتصاد تاریخ را ساخته‌ام، قیمت سهام را به بالاترین سطح تاریخ رسانده‌ام و تقریباً در هر زمینه دیگری هم بهترین عملکرد تاریخ را داشته‌ام؛ اما آن‌وقت بحث انتخابات میان‌دوره‌ای را پیش می‌کشند که رؤسای‌جمهور دیگر در آن شکست‌های به‌مراتب سنگین‌تری متحمل شده‌اند. اما یادتان باشد، اسم من روی برگه رأی نبود و اگر بود، با اختلاف بسیار زیادی پیروز می‌شدیم!
+نیویورک تایمز و البته وال‌استریت ژورنال هم، روزبه‌روز کوچک‌تر و کوچک‌تر می‌شوند، چون دیگر اعتباری ندارند. هنوز از شوک سه پیروزی انتخاباتی من بیرون نیامده‌اند و احتمالاً هیچ‌وقت هم بیرون نخواهند آمد، اما اشکالی ندارد، ما به مبارزه ادامه می‌دهیم!
+رئیس‌جمهور دونالد جی. ترامپ
+realDonaldTrump
+در پی تعطیلی سراسری ایران در روز سه‌شنبه یکم دی‌ماه، اسکات بسنت، وزیر خزانه‌داری آمریکا، در پیامی در شبکه اجتماعی اکس، با لحنی طعنه‌آمیز از ناتوانی جمهوری اسلامی در تامین انرژی انتقاد کرد.
+بسنت نوشت: «تعطیلات بر رژیم ایران مبارک؛ رژیمی که به‌جای اعتراف به اینکه دیگر راه چاره‌ای ندارد، بار دیگر روزی را به بهانه صرفه‌جویی در مصرف سوخت تعطیل اعلام کرده است.»
+او افزود: «رژیم ایران می‌تواند جهان را تهدید کند، اما حتی نمی‌تواند چراغ‌ها را در کشور خود روشن نگه دارد. رژیمی که تا این اندازه شیفته دستیابی به قدرت است، حتی توان تولید برق را ندارد.»
+وزیر خزانه‌داری آمریکا در پایان نوشت: «به‌زودی هر روز تعطیل خواهد بود.»
+@
+VahidOOnLine
+عباس عراقچی، وزیر امور خارجه جمهوری اسلامی ایران، روز سه‌شنبه اول دی‌ماه با انتشار یک داده‌نما یادآوری کرد که ایران از امضاکنندگان پیمان منع گسترش سلاح‌های هسته‌ای و معاهده سلاح‌های شیمیایی بوده اما اسرائیل به هیچ‌یک از این دو پیمان نپیوسته است.
+عراقچی با اشاره به گفته‌های مقامات اسرائیل درباره تلاش تهران برای دستیابی به تسلیحات هسته‌ای و شیمیایی، در شبکه اجتماعی ایکس نوشت: «وقتی پای اسرائیل و حامیان آن در میان باشد، هر اتهامی همواره یک اعتراف است.»
+روز گذشته، گادی آیزنکوت، نخست‌وزیر جدید اسرائیل نیز مانند نتانیاهو تأکید کرد که یکی از اهداف جمهوری اسلامی ایران نابودی کشور اسرائیل بوده و در این راستا از تلاش برای رسیدن به تسلیحات غیرمتداول از جمله هسته‌ای و شیمیایی دست بر نخواهد داشت.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79542)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-22 19:42:02
@@ -171,7 +251,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 01:16:36
 
-<img src="https://cdn1.telesco.pe/file/X37ixpQ8eluaWTFION0M68GfMLM7u5JTv4HYUZyWe7mA07HFigx663zqFQH0yYNg375DVt7by3OjiKMrsb-d0T7p3bSFE9DdfgyeZsxC4jQKI2dPnRS5fd_2h73n3yqvxdvs_Sroa9ZQMfouZHvboPsJcrYtjisIoWFaIm-tEiTdHOQiQ0Q7C8-mh2InjSyp_4DEPuJW_t1KJc674GF_3GkowLHH1eN7ZC1a94t6uX3XDvSzi0XhL8TBxvt_XW0HX-hnouR3WggZRqx5rt5EaGEMIFeq9X9_RYIri7OBy-cXWE1WFmXetVrFuwKXSvth5NqSfr9NkIgc_M3nSB9HTA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/entmq2jlecLhuc4DXHjBilAW9xD-2Ksf-Xs87fFHgMhYMD-qtjZc111a2eopeP4_ICyx_v-7izUHbyIyxc6uA2MR9d6sJNgadfe8QTkaD1olCuob5G9mMQLIwnm1fEqvX5qumgGfaOE1SuCm683Mr4751-y_SeOyn473w5tc7RGeSlL9ZCla9C19hGCcDPyetWsriVH5uNaPkyeeYGNmTFQWIgU2iRpD8j4sxZ_AQHpm7ZBIuORE4Ta8zseMBXGfg9CWaloizJpMtX-fLngG73BgEXjfTJxI-17M9IG2fZ1bhh8aS6vlYRu40GmYRYAo6UcXi13zy8U9dQPNLWfFkg.jpg" width="400"><br>
 
 هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت
 آپدیت:
@@ -190,7 +270,7 @@ VahidOnLive
 
 ###### 🔵 Post time: 2026-12-21 21:24:50
 
-<img src="https://cdn1.telesco.pe/file/V10B2cCqvyRMaWLih0I4sjSDaN7V2E4IudcONXBYdUHeTkRTYfALW1Lm6XisJQ1A9uZ0kzemdsKnIvhNxL-hryUM-_5PkOD4y3aUoTWV7jHlU5CqpG3kX63VjtF8L82MFiKWXWlBwyrY267jAdZtkPwpbHu6D_So4Wvr7WP6CqY0ZfBl9WthYz0_AN-Q-DljwadMEdPVec6GzDz7Vc7JOTfiKWEMvFl0ZyHJYEpSnTLuASOYsVDrB64EOsGS7NyytKPwa9YPMWf263J55xoXqS8Pe_xP4gQ38XN7coUbJQnG-MnZbW1er6jSsl4eWoCrZ4UHqSxjILQWctQyL6butQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/Siuc-wjygwEknxLZRy5UEvW5lKysWubftS-FSZeSZRPiLY2urbLc7SLVdV9fLTe82YwsR6WU-XgjEgNZYNze8NnfaZwf6ElT7L8-7-fFVo01Zc6ov3fbRb1RxSKa8QCOqOVrgxP4QVlcgTtCmvIlskuyZ115y3_IYT5riHXS7KESkgAY5Olb09r7Z6dXlPdB-RXN9Gf2Oc1P7IBmvbUneqge11CW492GOy2ROLDU9yR1PxHXjns9fj8QFTOGpRK3ZKgFg4v-sj9XnJLJXKM0dWjyRulDVOI55OqYae441V9e_VpFl-CgA64E2zNHvUKHbjRn6uvkHg6Fhc0CH_fp_A.jpg" width="400"><br>
 
 'حمله به خودرو در عراق که چهار کشته بر جا گذاشت کار آمریکا بود'
 شبکه آی۲۴نیوز دوشنبه ۳۰ آذر به نقل از یک مقام آمریکایی گزارش داد آمریکا عامل انفجاری در عراق بود که در آن چهار نفر، از جمله دو ایرانی، کشته شدند.
@@ -252,7 +332,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-21 18:35:42
 
-<img src="https://cdn1.telesco.pe/file/bach32hCn7iYWU985s8zwWqsxdQXL7UEw5izKd7TGhpACJGezgYQyyn1-MFdtu7ktu93V3gP9-Ax9mEoJqxdzMnCpwnR9fshPvbq8o8zkJTlTC3tNY_A22_lkR-EJC3NEbSRme2cad0uWlmt8SXVw1TqmHb_yvKi7QVv4V80pu5RYm68BxRIwrM9H6dnvpvvJb3wfyX_sWEmNTNgT6USa6vviKbCbQoS2oQPKsFa3bAKCUUmxfk52c_sEzqnFzvmL5gC-oCdZtW6mpEQov9_4qYWXKwLCEhvQTzx0tVKh9wDy2kj795v4AsDOTkozuGA9Kbh5-oekVC2Ik6AESu0DA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/YQJ9mscfh59Ngcs2cetiW31PLgmNEsLirKz5i6s9cFaKaDD1cPrNQWmikPsHpMT5k2gYIoMh-stzF6WfWJfhUT-aVK-xZxE8NFmJO99jpBI11MqrbCg8yGDpDR9CGc9cNgY_v6I4MH-3Hd7jmS3s1Y0_np99KNDO8dfbvZafDwfV5QZYpMXRbE9s5PZAZ4GAZeG68jZ6QaMTajSz7N4XDtz0zxP7--z50dXwetlpcni0hvGtLlJrYMmwpXE-xfmFHkwW-t03exEtHkngEJOu9pXSxuMPvEmJuqCL4TQqhDM5ngf6HpGD62YB7GQdIonOIzErnVUVP3X0TD-4IFbYLA.jpg" width="400"><br>
 
 صابرین‌نیوز، نزدیک به نیروی قدس سپاه پاسداران، هویت یکی از کشته‌شدگان انفجار صفادشت ملارد را رضا شهرابی فراهانی، پژوهشگر، مخترع و مدیرعامل شرکت «صنایع شیمیایی پیمان‌پژوه سینا» و فعال در حوزه نفت، گاز، پتروشیمی و صنایع شیمیایی اعلام کرد.
 پیش از این برخی رسانه‌ها فرشاد لاهوتی، متخصص تجهیزات بی‌سیم، و حسین شهرابی فراهانی، مهندس هوافضا و مدیر پروژه‌های ماهواره‌ای فجر و امید، را دو جان‌باخته این انفجار معرفی کرده بودند.
@@ -271,7 +351,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-21 18:21:06
 
-<img src="https://cdn1.telesco.pe/file/C2ldPT_2OnUJxDa2owJUIaNpcQ5eg3nL3DWS6bhr-TRf2vQTGzMJMK5WjgXW3cyGi9dZwSwgyLDLT8AkS2xxxXXlREQb_1KvIHBwVjjoXF4nd3FnLzBf4hrdB-uhMAa2S3Q7U_ZorvCqM31f9LPhac59N_dFvNGqEMVfC_gttv19jGwbLYGbxdlVuS1bAhQBWUMVUBGrFTvCkYLrJH9I3MkYclX7d5NMXR-3V3Hz5D4w9ePhzmdsTHtFBqBJSY5ygYoGHFJJeM3sW4KQoQO0YTa4THfPZfAD9hPOBml53GeZyqZgon9wKsKxlTNkLaiRb3E0toxL1lTzr9CN1uGxLQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/GheFCMf76hzw7N66IIn8Q4zZr1lBCcnWpk4RxkS68SxGmfUaygZurY1e2_sGknSmmj7yGt1J4lqzZwjijRBPOwy0liYALKa49ULHVu8tZCaNphdZFhg5sjNk9sQ22iRQaQRer6sInkIBcLMQ4SWNXWvc47FxvzFkbyJsZxOz8WwsztFJRHScPWqUBzHwRKubh8zRymSDGrOmKVxpt8rwbHvX3ZxESF1IRS6ZaTHweFd7thfY8V_uiVpyJqBI1QgQHpAHA6JYFusuZTu-2T701jDnc_V59SVk9dW_SPTBNP4vfgGSQAO8sT6b1uvRURH_pr2knoWdkEef9084abKABw.jpg" width="400"><br>
 
 فرشاد لاهوتی، متخصص ارتباطات بی‌سیم، گزارش‌ها درباره کشته شدنش در انفجار خودرو در صفادشت را تکذیب کرد و گفت هنگام حادثه در ایران نبوده و هرگز با هیچ برنامه یا سازمان هسته‌ای، دفاعی یا نظامی در جهان همکاری نداشته است.
 او همچنین از رسانه‌ها خواست گزارش‌های خود را در این‌باره اصلاح کنند.
@@ -306,98 +386,6 @@ realDonaldTrump
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79527)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 17:52:28
-
-<img src="https://cdn4.telesco.pe/file/CwHZGS5T97vGsXPa8HCMMa-OL792NE85RJ0qh8COkgdf0vy0qcDNaeXJZ-CjC6guPHMPCOj-0WBiZUQtkFekPSFaepQ7KbkM6lL3AN1MbCf_5zf5HQIrd-N5nyhFbUMr9nj31wYDq5domKFbfB4-C8TGKGqMyak5_XEYTUNpUYYZNGmOUQVn6rmTv17QBDsV0-FnD6Y-VeUJ8BnMS4Uh8v5C0XA4ehFy0LXcv-cRRJuUW5EkNFkNZKZr6IqONE-_Mwhm_i5rLmGjurlGn8sEJCakRBD_4DgjweYcKDMPOqA1SC8Q4a0SM6xAa0Vp3A-fHKd7-KZGZ7X31b4C6191dA.jpg" width="400"><br>
-
-بنیامین نتانیاهو، نخست‌وزیر پیشین و رهبر کنونی اپوزیسیون اسرائیل، در نشست فراکسیون لیکود گفت که گادی آیزنکوت، نخست‌وزیر، و آویگدور لیبرمن، وزیر دفاع جدید این کشور، بلافاصله پس از تشکیل دولت، آماده‌سازی‌ها برای یک حمله گسترده علیه ایران را متوقف کرده‌اند.
-نتانیاهو گفت او و یسرائیل کاتز، وزیر دفاع پیشین، روز ۹ دسامبر پس از تأخیرهای مکرر در عملیات مشترک پیشنهادی با آمریکا، به ارتش اسرائیل دستور داده بودند ظرف چند روز برای حمله به ایران آماده شود. به گفته او، آن‌ها قصد داشتند در صورت لزوم حتی بدون مشارکت واشنگتن دست به این اقدام بزنند، اما با روی کار آمدن دولت آیزنکوت در روز بعد، نخستین تصمیم او و لیبرمن لغو این دستور بود.
-رهبر اپوزیسیون اسرائیل با هشدار درباره پیامدهای سنگین این تصمیم برای امنیت اسرائیل افزود: «امروز باید در پی یک حمله شدید به ایران بودیم؛ حمله‌ای که برنامه سلاح‌های کشتار جمعی آن را به شدت تخریب می‌کرد و رژیم را به فروپاشی نزدیک‌تر می‌ساخت.» او تأکید کرد تنها راه از میان بردن تهدید برنامه‌های تسلیحاتی تهران، سرنگونی حکومت است و خواستار اقدام فوری دولت «با آمریکا یا بدون آن» شد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79526)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 17:50:40
-
-<img src="https://cdn1.telesco.pe/file/TuWzo0rDiZSjvCUUlSBZ0_edo_fr9rUDEMhMIVaJ3MiHOjLvrWfO0lHaNCaqv1rjIfngnHCnoNzpJ4L1JwlgP6khl3Q-YX6o-dw_WZBux0eWaiMMniuKkzSFMAh87uBPWmzYyYLmzoq-SU_rZfegGGOdYV9-dyqwVCsp3hOsgBdkp_CsxYHQWpbv0MIIHU8Vag2WiDA3JMHxst-81wiMDTytLaOlbVenVZh-RCvXl62IXg6BGxc2WRTTdp3UyS6EZWV_KFQHowLn65u0-IEubUEhkbxZOi3NEM1mqjof7T_IjFmHnSDJx0n6goprFI5z8ceHZdvfLmXmzyHBsv2Blw.jpg" width="400"><br>
-
-حکم اعدام همایون شبانکاره، هنرمند و فعال حقوق حیوانات ۲۲ ساله اهل کرج، در شعبه ۳۹ دیوان عالی کشور تأیید شده است.
-بر اساس اطلاعات رسیده به دادبان، مسئولان زندان مرکزی کرج روز دوشنبه ۳۰ آذرماه ۱۴۰۵، خبر تأیید این حکم را به این زندانی سیاسی ابلاغ کرده‌اند.
-همایون شبانکاره پیش‌تر در شعبه دوم دادگاه انقلاب کرج به ریاست قضات «مهدی سبزوارنژاد» و «مهدی رضوی»، بابت اتهام‌های «محاربه» و «جاسوسی» به مجازات اعدام محکوم شده بود.
-همچنین گزارش‌ها از وارد شدن آسیب‌های شدید روانی و سابقه اقدام به خودکشی او در پی فشارهای سنگین دوران بازداشت حکایت دارند.
-Tavaana
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79525)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 20:01:42
-
-<img src="https://cdn1.telesco.pe/file/CKA4K2UP7XjpX524_3NWFnRxFTO7Dg7mDqpfQZtezkQxj7Am5zn8tbDNn9QIDuXjo_0PnBnHF7qHg4xc5c2Rcn66ToYOKjg9YU4r71ezaDlNhCGa2EqeBhcAB91JiUOqV5xek1-Ehsyhp-WjLN94heqZlT06DurRM06EF6NButKYVb0Gn12Y4h49az4g7F0WPcuNbUx9vUVfN8CHu-O5LHcF4D1sAJVgPm534JQOyTKAdBwft-J2vx-Y1e9T0YlFlUyuCTeRIpdIJ_YIfP2Ty5vJymr2Fg_vqIg5pj98F86lxwlqthaAywgJtr2gqgE_TZWupsegUMjADplaN7hIOg.jpg" width="400"><br>
-
-برخی
-رسانه‌های ایران از بازداشت یاشار سلطانی، روزنامه‌نگار، خبر دادند و قوه قضائیه نیز بدون نام بردن از او، این خبر را تأیید کرد.
-مرکز رسانه‌ قوه قضائیه آقای سلطانی را «یک فعال رسانه‌ای» معرفی کرد و گفت او به اتهاماتی ازجمله «انتشار اسناد طبقه‌بندی‌شده، ارتباط و ارسال اطلاعات و تصاویر به رسانه‌های معاند، استفاده از تجهیزات اینترنت ماهواره‌ای استارلینک و همچنین ظن به پولشویی از طریق روابط مالی غیرمتعارف» و با دستور قضائی بازداشت شده است.
-در این اطلاعیه آمده که اتهامات طرح‌شده علیه این روزنامه‌نگار با «مواد ۴ و ۵ قانون تشدید مجازات جاسوسی و همکاری با رژیم صهیونیستی و کشورهای متخاصم» انطباق دارد.
-بعد از دو جنگ اخیر با آمریکا و اسرائیل، قوه قضائیه با استناد به این قانون مصوب مجلس شورای اسلامی علیه شمار قابل توجهی از شهروندان و فعالان سیاسی اعلام جرم یا آنها را به مجازات‌های سنگین محکوم کرده است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79524)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:57:25
-
-<img src="https://cdn4.telesco.pe/file/BAz9JLuCno1UpJ1sUkJnEyH5Vk03qMeP3VLDVR6DAb1Z4c1IBibuKyKB1DYtaTkqMtKQZp3NVSLsewLpAyIv_KjW00lHBSK7Xtg168J7S0vO2yib6wOlkKn5w1v4GCSx23Gob2atdHOhZTmF4jtuxyfsMJUM_BdAcrmE-Hq142s-6d5lsA_Cubk9MMsI4I_joEy4dZeRCNz0Ya23sj-o7uqLLjIyce-Kdh8JgNuvZo49f9cbhBNFLKigoHJS2JLXufDLLZ07bjIB3PDOS6haR0X4jRRNco7ENr469RS_kowLpDJFWzeoHxqnIVN8mRjjWJlv7JTqFpxCrf135eLKiw.jpg" width="400"><br>
-
-به گزارش رسانه‌ها در ایران با تصویب هیئت وزیران و به‌منظور صرفه‌جویی در مصرف انرژی، سه‌شنبه اول دی‌ماه، تمامی ادارات و مراکز دولتی کشور تعطیل خواهند بود.
-بر اساس این گزارش شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خود ادامه می‌دهند و آموزش نیز به‌صورت مجازی با دو ساعت تأخیر برقرار خواهد بود.
-دولت شنبه هفته گذشته ۲۱ آذر نیز تعطیلی سراسری در کشور اعلام کرد.
-سخنگوی دولت یکی از دلایل این اقدام را «مدیریت مصرف سوخت» اعلام کرده بود.
-محدودیت‌های تأمین و مصرف انرژی در ایران که در سال‌های گذشته معمولا هنگام زمستان رخ می‌داد، امسال در پی خسارت‌های ناشی از جنگ شدت بیشتری گرفته است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79522)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:57:10
-
-
-
-قطع برق در هنگام سخنرانی جانشین فرمانده کل سپاه، سردار ایزدی؛
-آن‌هم وقتی داشت می‌گفت که فقط امروز نیست که ابرقدرت را به زانو درآورده‌اند، بلکه از جنگ هشت ساله کار ج.ا. زمین زدن ابرقدرت‌های شرق و غرب بوده است.
-mohamedtabriz
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79521)
 
 ---
 
