@@ -3,8 +3,113 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-22 11:44:00 </h5>
+<h5> 🟢 Updated at: 2026-12-22 19:50:29 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-22 19:42:02
+
+<img src="https://cdn4.telesco.pe/file/aYHMmxfwC0_cEFNJnQjyDUUUJKKg8sVTGSSrKgxbUQvC4mkDSuBgDe2hWJp9-63jV2QxFiMybUMh1a3pfOIjxS8j8f785_fQkLijfg7bRXNZQS7fuFJH2E02jKTfIe2zr4t9Zlqrf5iDdiyaPZ-R31BYd8ENjsRAt9vgY_jPqP8tHw0971wWOUfoWHw5W2E0PfY8K4jmC81DrQ5Ewa4HypkTL32TLbNct1ZhP05pMO0vOZsGOxKwX70W3SqJtlAGGE5ijA40OX37Skmrh6B97i_Y0LmCLeEsnLyc7f9wIh_B6Cy9c9dLEk72RV20cOmgWErXIz3obaHJGyUyj_QD0g.jpg" width="400"><br>
+
+مرکز عملیات تجارت دریایی بریتانیا روز سه‌شنبه اول دی‌ماه از اصابت پرتابه‌های ناشناس به سه کشتی در نزدیکی بندر فاو عراق، بندر خورفکان امارات متحده عربی و پایانه نفتی جازان عربستان سعودی خبر داد.
+به گزارش خبرگزاری رویترز، حمله به کشتی حامل گاز طبیعی مایع در آب‌های امارات موجب آتش‌سوزی شد که مهار شده است. در حمله به نفتکش در نزدیکی بندر فاو عراق نیز تلفات جانی یا آسیب زیست‌محیطی گزارش نشده است.
+مقام‌های عراقی همچنین از اصابت پرتابه‌ای ناشناس به یک نفتکش در بندر بصره خبر داده‌اند، اما هنوز مشخص نیست که این گزارش مربوط به همان حادثه در نزدیکی فاو است یا حمله‌ای جداگانه.
+مرکز عملیات تجارت دریایی بریتانیا همچنین اعلام کرد که بر اساس گزارشی که با تأخیر دریافت کرده، یک نفتکش روز یکشنبه در پایانه نفتی جازان عربستان هدف پرتابه‌ای ناشناس قرار گرفته است.
+وزارت انرژی عربستان پیش‌تر از کشته شدن یک کارگر و زخمی شدن دو نفر دیگر در حمله به بندر جازان خبر داده بود؛ حمله‌ای که حوثی‌های مورد حمایت جمهوری اسلامی مسئولیت آن را بر عهده گرفتند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79541)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-22 18:41:39
+
+<img src="https://cdn4.telesco.pe/file/hbF_Ta1KFP3GygBifmKdKTycPuUAzDhdXoD8EU1nRqs1_ek74FiQfFU3r3Cn1RNOvyaVMcuYir_GkutFw6Cb-9sNDhlpsOCuu55dNetf4s49DnDG58D1jokiEVrELtuyhELa794bEiZaTd2ZX6VKvJu10MU4yGYGxYRuPFLzgI_PNi69D8bLxeVLF2XmDdRyYxqtNsX6lqTrudn0uFToyswLif6oMv5oYW1v9T1aUJDXZVGdzbmV3j7G5mEIzWN5TaPu07a1cznjIYf2UQikc9Y0zJLZdL0q6plFM4Rs_8cIxol_Yzn3iGWRbnXcYgBCKliHW_BgXmXGJM73NZJsuA.jpg" width="400"><br>
+
+نایجل فاراژ، رهبر حزب راست‌گرای «اصلاح بریتانیا» روز دوشنبه ۳۰ آذرماه با انتشار پیامی در اکس و با انتقاد شدید از سیاست‌های مهاجراتی دو حزب «کارگر» و «محافظه‌کار»، وعده داد که در صورت به قدرت رسیدن، فهرست قرمز صدور روادید برای کشورهایی با بالاترین نرخ جرایم، تشکیل خواهد داد و اتباع ایران و افغانستان هم در این فهرست خواهند بود.
+فاراژ در این پیام نوشت: «سیاست‌های مرزهای باز احزاب کارگر و محافظه‌کار، وضعیت اضطراری جرایم مهاجران را در بریتانیا به وجود آورده است. دولت حزب «اصلاح»، یک «فهرست قرمز» ایجاد خواهد کرد که صدور ویزا برای اتباع کشورهایی را که بالاترین نرخ جرم و جنایت را دارند، ممنوع می‌کند.»
+این فهرست شامل کشورهایی مانند سومالی، عراق، ایران، آلبانی و افغانستان خواهد بود.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79540)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-22 18:39:27
+
+<img src="https://cdn4.telesco.pe/file/WISWKMdnJM5qXwvI6jhLbeIAnRJ1Mb4xwhyPCa_C95XG__7hfwhH9MhPUxYTFGFLzVWseSI1RI5_iX_0ErQxL7tXDjDoZRKYAcgJ7urFh8Ch6k74hH74pZ5asPx6ngIedyMcoKffUrl2glQBlfwX9_95BJwT-fCRmcD-0rv9Bq744wIKZ95qJvRDJrVsfQF7FKKR6eHiiPrlOJdryvC5h61NVEnhCb7eMu_agOnW5vpM88jXi7VR8lDvGVMuT-Bzc4idYHW4ikDVc8MDfVMyKQsS6rjrYzESwQaggvF6dGfAr6FoH_Ij42ejXbO99Dbv0DFcVZv-IpXKLisKT1tXKw.jpg" width="400"><br>
+
+«محسن رضایی»، دبیر شورای عالی امنیت ملی جمهوری اسلامی، در واکنش به آنچه «ترورهای عجولانه» خواند، در حساب کاربری‌اش در شبکه اجتماعی ایکس نوشت که «انتقامی دردناک» در انتظار عاملان آن‌هاست. او مدعی شد که دشمنان جمهوری اسلامی پس از شکست در میدان نبرد و ناکامی در محاصره اقتصادی ایران به ترور روی آورده‌اند.
+اظهارات محسن رضایی پس از انتشار خبر کشته‌شدن سه  سپاهی در حمله پهپادی در استان ذی‌قار عراق و گزارش رسانه‌های وابسته به سپاه درباره انفجار مرگبار در صفادشت ملارد مطرح شد. بغداد هنوز عامل حمله ذی‌قار را معرفی نکرده و مقام‌های رسمی ایران نیز ادعای ترور در صفادشت را تایید نکرده‌اند.
+@
+VahidHeadline
+ایرنا در این گزارش آورده است که مصطفی مجید سجیرات، عضو سپاه استان خوزستان بود. ساعاتی پیش خبرگزاری ایسنا گزارش کرده بود که یوسف پرسه، عضو سپاه استان گیلان بوده است.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79539)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-22 18:37:46
+
+<img src="https://cdn1.telesco.pe/file/rDIdUwDLAWdL7kLyBDPzoHGGbW1K1m5ITnoQIdWtejPQxbgrBwKR6koo-C4r-R1tNqf7sfZTynLLOHYIhjDdzu8s3cTMjXpUA37_nhCdliS9JFc5bbovFacguK9XOdMW2iX-x3CBr_B9V171P1wn1CFSfpOqNCuK7kaHMHnvKy-JVRgu5mSSqe19Ir5Vg_oIbHFoPnfR_59KSa7hQTdmjSYljmbmo4En4mdgklKYkHWcIBnqQRXbQWjxSFkZln9Agv30gEKkpVTvvTxXnJki7HbGVflrFhYnLcvLDGAb0UINfa15G9YTWds8z900gbT4O8JhoBGQc6rVA1i-5cXaEg.jpg" width="400"><br>
+
+بررسی اسناد بودجه ایران نشان می‌دهد که چگونه نهادهای نظامی جمهوری اسلامی به سهامدار اصلی نفت کشور تبدیل شده‌اند.
+دولت ابتدا برای تامین بخشی از اعتبارات نظامی به نیروهای مسلح نفت خام تحویل می‌داد.
+این رویه در سال‌های بعد گسترش یافت و در بودجه ۱۴۰۵، سهم نیروهای مسلح به سه‌چهارم نفتی رسید که پس از کسر سهم شرکت ملی نفت و صندوق توسعه ملی برای بودجه در نظر گرفته شده است.
+فکت‌نامه در گزارشی که ۳۰ آذر منتشر شد، ارزش نفت خام اختصاص‌یافته به نیروهای مسلح در قوانین بودجه سال‌های ۱۴۰۰ تا ۱۴۰۵ را ۳۵ میلیارد دلار برآورد کرده است. این سهمیه در کنار ردیف‌های اصلی بودجه سپاه، ارتش و دیگر نهادهای نظامی به آن‌ها اختصاص یافته است.
+@
+factnameh
+با احتساب سهمیه نفت خام، ارزش مجموع اعتبارات نظامی در این شش سال به حدود ۹۰ میلیارد دلار می‌رسد. طبق محاسبات فکت‌نامه، در هر یک از سال‌های ۱۴۰۴ و ۱۴۰۵ بیش از یک‌چهارم منابع بودجه عمومی، با احتساب منابع هدفمندی یارانه‌ها و سهمیه نفت، به نهادهای نظامی اختصاص یافت.
+رقم ۳۵ میلیارد دلار بر پایه سهمیه‌های درج‌شده در قوانین بودجه محاسبه شده است. مرکز پژوهش‌های مجلس در گزارش بررسی لایحه بودجه ۱۴۰۴، به واگذاری نفت بر اساس مصوبات خارج از بودجه هم اشاره کرده است. به نوشته فکت‌نامه، ارزش سهمیه خارج از بودجه در سال ۱۴۰۳ حدود یک‌ونیم برابر سهمیه مصوب همان سال بود. رقم این واگذاری‌ها برای همه سال‌ها روشن نیست.
+مکاتبات سال ۱۴۰۰ میان سپاه پاسداران، بنیاد مستضعفان و سازمان برنامه و بودجه نشان می‌دهد که قرار بود بخشی از درآمد فروش نفت سهمیه‌ای سپاه صرف ساخت آزادراه تهران–شمال شود. طبق تفاهم‌نامه، سپاه باید ماهانه ۸۰۰ میلیارد تومان از محل سهمیه نفت طرح «شهید قاسم سلیمانی» به بنیاد مستضعفان می‌پرداخت. به گزارش فکت‌نامه، درآمد فروش نفت در این طرح در اختیار سپاه بود و پرداخت به بنیاد از مسیر خزانه انجام نمی‌شد.
+واگذاری نفت خام به نیروهای مسلح از بودجه ۱۳۹۹ گسترش یافت و از سال ۱۴۰۰ به یکی از راه‌های تامین مالی نهادهای نظامی تبدیل شد. ماده ۱۰۲ قانون برنامه هفتم دولت را موظف کرده است اگر تامین اعتبارات دفاعی ممکن نباشد، به درخواست ستاد کل نیروهای مسلح بخشی از سهم تعیین‌شده را به شکل نفت خام و میعانات گازی تحویل دهد و معادل ریالی آن را در حساب خزانه ثبت کند.
+افزایش سهمیه نفت نیروهای مسلح هم‌زمان با کاهش سهم مستقیم درآمدهای نفتی در بودجه عمومی رخ داد. طبق بررسی فکت‌نامه، این سهم از حدود ۲۹ درصد در سال ۱۳۹۶ به کمتر از چهار درصد در سال ۱۴۰۵ رسید. در همین فاصله، سهم درآمدهای مالیاتی از منابع عمومی بودجه از حدود ۳۰ درصد به حدود ۵۰ درصد افزایش یافت.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79538)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-22 18:34:40
+
+<img src="https://cdn1.telesco.pe/file/Qeb57e585vKzvjiWFm4nRagMDvNH6j2R21E8b6FabC28fJGAOvHEqAtN1dQxUvhLu218BqAwtlyUxlDHuomL261n9Pj_6qmsWcX7KHUsXtAhlB0yfTGV3LJ_HsaJiGfl2SUPsezV17Qq43zZFw_z7qLw_vCd3J0sKK_w6wHrhb8svxWZ7Cz2lAymlCnlBs4P3jjwLaKv2usesteEBVsv-QWcn5eubWXl8SP51Mz3_Ac-eECRUSA43kMFZSnvbQKfCHGoO40LrE_YtRYcNtZwVGQeN0L66qeQSXpBsGNgUHNWhKWkPcSpOuybkuMEU5-tkYDc4lrtZ8upKvzz34vKXQ.jpg" width="400"><br>
+
+قوه قضاییه جمهوری اسلامی در آذرماه دست‌کم ۶۵ نفر، از جمله یک زن را در زندان‌های ایران اعدام کرد.
+وب‌سایت حقوق بشری هرانا سه‌شنبه اول دی در تازه‌ترین گزارش ماهانه خود درباره وضعیت حقوق بشر در ایران نوشت در آذرماه علاوه بر اجرای احکام اعدام، دست‌کم ۱۷ مورد صدور حکم اعدام، از جمله برای یک کودک‌مجرم، ثبت شده است.
+این وب‌سایت همچنین از ثبت ۱۴ مورد تایید حکم اعدام در دیوان عالی کشور در ماه گذشته خبر داد.
+در این گزارش به برخی موارد تایید احکام اعدام زندانیان سیاسی در دیوان عالی کشور، از جمله حسن سلطانی نجف‌آبادی، عباس مختاری قلعه‌سفیدی، مهدی بابایی و نوید کریمی، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، و امید مردمیدان قزلجه، میلاد سلیمانی‌زاده و امید معرف‌خانی، از بازداشت‌شدگان جنبش «زن، زندگی، آزادی»، اشاره شده است.
+هرانا همچنین از صدور حکم اعدام برای محمدرضا حبیبیان، رضا بدوی و حسین شبان، سه متهم سیاسی، از سوی دادگاه انقلاب خبر داد. این افراد در پرونده‌هایی مرتبط با اتهام عضویت در یکی از گروه‌های اپوزیسیون بازداشت شده‌اند.
+جمهوری اسلامی در ماه‌های گذشته، به‌ویژه پس از اعتراضات دی‌ماه، بر شدت سرکوب شهروندان افزوده و به روند صدور و اجرای احکام اعدام شتاب بخشیده است.
+اعضای کارزار «سه‌شنبه‌های نه به اعدام» اول دی‌ماه در بیانیه‌ای به تایید احکام اعدام شماری از زندانیان سیاسی در دیوان عالی کشور، از جمله امید جانمی و چهار تن از بازداشت‌شدگان اعتراضات دی‌ماه محبوس در زندان دستگرد اصفهان، اشاره کردند.
+iranintl
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79537)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-22 06:48:20
@@ -28,7 +133,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 03:46:58
 
-<img src="https://cdn1.telesco.pe/file/hM26TOI-WemwZWN4bJNLXF1C8zru6cDhzBXeQkNnZHS26Uryq2VxXc6HE8VL5S2u3Zleg7XBjNfuO5DdR53TDeRGeHgjzG0-q5KEU9pcAZorYuVpWSyEn1UKlvU_RQNYLca1sJdoSkNSUX_r4U_JucCjG1nM53ms3UuirGWGU85S8CBoxUO907Oi2TfHigKHaYRW6HC9o5XxHRedhIBfKxUTCIvB2WOqGOJhnsMocxAKMLYGJcp_lLps_sa9xIurS-0vYApHdBkG2QwwM5KG8vUZqfhxGVzRTPZmIJF7EC0TW6Cppah_oO9438cFvZ1J6TTJbIJKAJlENdCIvBQqbw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/CnHLf3dGQqKoMyfAxYT4oc6UpEc0-XHdt23mgBWOXU1_Kb16jqc8tzFAv4iFRelwsX1Yzn_4VcnQcgWV4POpaT5CCQ61-sxiqfVJK8AVFukJaBshEl_80wPyt5ahtl1BlQBILRbONI9PgPAHxJo0it-mGoR29RPv4rlS2TML9wVeVRthQAJh9CYG_OQcjzjCqAmNFf2NI4YivmsDLuSDIh7cHyNh_iMmtsunSsVnw3ya9QCk2qMx947ccmccW1-Dh9SsClKAUbSMHi00oAmN_QT8MNgIFfXfPxaxnhz21DY8gziqEMGNXXsNRGRhxos936uth-dUZobdl4R4mWShyQ.jpg" width="400"><br>
 
 کتائب حزب‌الله عراق، گروه شبه‌نظامی مورد حمایت جمهوری اسلامی، بامداد سه‌شنبه یکم دی اسامی چهار کشته حمله به خودرویی در استان ذی‌قار در جنوب عراق را اعلام کرد و آمریکا و اسرائیل را مسوول این حمله دانست.
 این گروه در بیانیه‌ای اسامی کشته‌شدگان را «ابوالمجتبی»، «مجتبی عظیمی»، «یوسف بورسه» و «مصطفی سراج» اعلام کرد.
@@ -47,7 +152,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 02:40:15
 
-<img src="https://cdn4.telesco.pe/file/VsKSgC40PJnVcNx9k-u6Jxyd_kGl_ZuUfPFQPtsJcZc9bFNaPb5wdqsBFzlHI_aMzZxxoDXgIa9leKIwFvRIQeEQFcxmY911buyZKzAeC5OZDxptE-ZvWXinfqzFZEx7LFXzy15zx5MYDKWz_UQLJBkysTwtBY4Xt41oq5hOvYI6dblkEFxtsQ1xSt1xWqJYc4bOMchdZyNnaXT_Uzctyp78mV-0HVTqwtbkfcVjlS_ZOt64vL50lwZaN2V5xhCITT4Wj-_YmDLHQ1yX55LEaRXarkXeSCPc2nj_YdK67yjbFmboU2YVJNhr785mZ5WkLtFKMyI2brQcmjlAa9Wnwg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/CmD6H8NzXlU2kcxfG1AyFInCwoAZNeIS3hf4XTPnnRNSETHjOYRcSgijXzj5u5NzNc1mJJexRUmbnGEzAvGaA1KzS685pOU9ld_x0v3N6E6SGFgIZt3_NOWqXeF0XN8MWxU0iLOu4vBN1IcmfvpUDCbCV-FKqm-CUbXrt_T3aGYMQiNhB2cNy9s3pTJchDH378YIr8ih0_Mnt4g5CWRdT9DNuFrtcc5qcOC-P35aUn9UIBt-pM_EuSQsQ-bkFlHfZXMYRWnkEII5yFIByB7iqu63auO62gYPKYZYrmXE1wzmACzkqtz0h-mq_TnJ5Lt_IzO4ktf_XvA0tJj1oqrAhA.jpg" width="400"><br>
 
 سپاه پاسداران بامداد سه‌شنبه اعلام کرد که نیروی هوافضای این نهاد موضع استقرار سامانه دفاع موشکی پاتریوت در پایگاه هوایی علی‌السالم کویت را با رمز «یا جواد الائمه ادرکنی» با موشک‌های زمین‌به‌زمین هدف قرار داده است.
 به گزارش روابط عمومی سپاه، در بیانیه‌ای آمده است که این حمله در پاسخ به «نقض حریم هوایی» ایران و «تجاوز ارتش آمریکا به مواضعی در منطقه جاسک» انجام شد.
@@ -126,7 +231,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-21 19:48:03
 
-<img src="https://cdn4.telesco.pe/file/F7lTGIvRIcVZ-NRAGaBP2UrddtbTY9XfEIZq6IFSq8bOSTjZAV4dw1CnoTPfzqsJ1r67P_TwgdynbH_DrCz4Afm0C9qbicSeUDwxJrOg5juX47CeRdkTlF3lUEqNTVS16Ed-ynaI_b9YKqh4cazw_vq0g8GOGmQQsVTxpXMZcrkedBpjGhakw0ttwBl2qr9Czv9bItlyoqc71_WuvvmUHHFVcmmeh-JmwlagF9RDTjrz-5s4JGNmGqTy9RSOIGrNiabr7gtOJ5eW-8a9YnQk7irmdOaXazez9DC3u8kMGMlVk-b_7TjbYBY0XiSx2riHccRWPkoaqyPS_LynZ0vQhw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/hf-6hhsYSbF1nOcH1ipOAuryDvzwswxCKWF4c2wBO7pgEtUv5HY-VxTrJ1aJUwSSPL8DFTQvbIj29XVchrSsJQZBYd7193qozXtTDcDO9yZwRKMykuAprFHGH8eMtxi7qwBxbiJyYuH9GOnZYrYMvHqCHloBa5FLqEp48BsACrFfvtErJuBHhBdoODI0DvrBNFpPcLkEe-A0o9PD3LzmbR5z3E0Op4_cXRG45ZJd8Ia7toynE2VlXXjWmgiqVd6o-zQeA3rDiuHHcQ_YmC1mqkKP6CEDd2ow9UR2PxpK3NbB94N5UOKOU_TOktJhaPoGXrrcmI37_bF7QopWkffclA.jpg" width="400"><br>
 
 حکم اعدام سعید رمضان‌پور (رمضانی‌پور) و اسماعیل دولت‌آبادی‌نژاد، دو تن از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴ که در زندان وکیل‌آباد مشهد محبوس هستند، در دیوان عالی کشور تایید شد.
 به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، دیوان عالی کشور اخیرا حکم اعدام این دو زندانی را تایید کرده است.
@@ -147,7 +252,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-21 18:35:42
 
-<img src="https://cdn1.telesco.pe/file/HN8kwPg5gxN41sFThybOe66YpKtPX-n_fR20uhKOQuDFbhd53WiKJ-MN0xah2sQBpgye6yC8OPusNzgvti63idjYBuWY3WqPnxdMqXhG5hqj6iqtwg_vrKEe75hMV0Zut7fhzgcLLcfFrBszVuikHvns41mI76pbfyCi_hMxlK7Y8HBSkjW6hBgFDkqb_D8vBW1Hx_GXxZRNViQV04THndvpfkEGvz7UAbEaQpsTCW061_6DX7dGZw-hGQduW189VJ--x-VIK4PeP7WEvqa9VApYjoyHdmQVrUWAkS0l_m38nxQauKeqsNRF82MYCOs53al_m0p3xaSJtyFGlLzyQg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/bach32hCn7iYWU985s8zwWqsxdQXL7UEw5izKd7TGhpACJGezgYQyyn1-MFdtu7ktu93V3gP9-Ax9mEoJqxdzMnCpwnR9fshPvbq8o8zkJTlTC3tNY_A22_lkR-EJC3NEbSRme2cad0uWlmt8SXVw1TqmHb_yvKi7QVv4V80pu5RYm68BxRIwrM9H6dnvpvvJb3wfyX_sWEmNTNgT6USa6vviKbCbQoS2oQPKsFa3bAKCUUmxfk52c_sEzqnFzvmL5gC-oCdZtW6mpEQov9_4qYWXKwLCEhvQTzx0tVKh9wDy2kj795v4AsDOTkozuGA9Kbh5-oekVC2Ik6AESu0DA.jpg" width="400"><br>
 
 صابرین‌نیوز، نزدیک به نیروی قدس سپاه پاسداران، هویت یکی از کشته‌شدگان انفجار صفادشت ملارد را رضا شهرابی فراهانی، پژوهشگر، مخترع و مدیرعامل شرکت «صنایع شیمیایی پیمان‌پژوه سینا» و فعال در حوزه نفت، گاز، پتروشیمی و صنایع شیمیایی اعلام کرد.
 پیش از این برخی رسانه‌ها فرشاد لاهوتی، متخصص تجهیزات بی‌سیم، و حسین شهرابی فراهانی، مهندس هوافضا و مدیر پروژه‌های ماهواره‌ای فجر و امید، را دو جان‌باخته این انفجار معرفی کرده بودند.
@@ -183,7 +288,7 @@ VahidOnLive
 
 ###### 🔵 Post time: 2026-12-21 18:17:40
 
-<img src="https://cdn1.telesco.pe/file/J1svI2DMjhWC8eeuYvvGIQ0SSFDaLDexmhSso8lqKcsAlm0UBQdzxQZ0Za7OU1WrB_HHge8kBiZxrM_m2wFS_BFGS5mtoBhGwZjp5KqMA_QBfv_P4uixvffQPSt0Dfu4r3R7CqdjvrQ5p76Br75sae_mcwW5I8M2xTgy9liylm0TZFVxgHz8ns5kdHxnl9uc3VD2R4r7Y0HY1PqJOx2nB6cybms3IAcu0xZRCtvUrgSUxG_zkLmeV4eykuRt9EOPjtVhT1Kj6evZw8H9VkYj2Gycy6JORc2k31Ssw9RlTuJUXllrYc0dDjT071TUX7pPpqW2zsk08i4rYxXcGXQPYA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/Epaw13gjGOlZm_U0bJaLhkmtpvq_7NjnSbgej1CPYcJWb-DeAXFfgJFVHV-FCo8-yjB3TSgQ9fU2OTPSgHZGVXg6GnkvoakWU_ug5Puz1qurQY_7-dBViucGl6z0av79coDdFVhPqyZMJ8lp9oxusO-vBVXf7hhtSWsPnLWWs57PuNw2Ycg6YA_PAQATJ0FgICcYzjLfEQon1EWPKOzUY_jNkTyG_2tYUrZPcB4fO_EgzDeZVwSU18eqv0SaaJSqfFoL2v2CwZ1xM4BEpgOU4QAM7OGOhZRJr442wI9BNwazp_juqCtCRtVP-_AERPwC6Aty9l_MSCugvNfkZfdjkw.jpg" width="400"><br>
 
 پست ترامپ، ترجمه ماشین:
 ایران دارد به‌شدت شکست می‌خورد و از سر استیصال به دنبال تسلیم شدن یا رسیدن به توافق است و دموکرات‌ها همین حالا، در کمال ناباوری، با جلوگیری از تصویب لایحه سالانه مجوز دفاع ملی، به ایران «گواهی امید» داده‌اند.
@@ -208,7 +313,7 @@ realDonaldTrump
 
 ###### 🔵 Post time: 2026-12-21 17:52:28
 
-<img src="https://cdn4.telesco.pe/file/B7CGU1v7-q616rdl1QmkvP8g4izUhMwV87UryKWLE_jWxNpPNLTEkWTRvg0rfCJm6V_Ki9SHU94jvRXqc168yw-qj7y_RUsqSFZYTPUsFgOmt89UL19BU4H5Bi-B-yBXKC7ceCRCsW1f_UlGMO856a8sdK6D8qFqh1SyCTvCnHr_S-LlZ-niPnXRKFbNQhqVdQ2PyMkXpsKbkO0ksIArbzDvoTy2F-z_W0qOSn2T7b9wFdfesDwVUfiFe8SmLF4qdbRpycWoFM8m27y0ViKTVwfTk8DCRBVRkqwmASD5ceRo9_Qb06aI5OydWi2i25rdvAlijVa5v813GR7ZYj1LZA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/CwHZGS5T97vGsXPa8HCMMa-OL792NE85RJ0qh8COkgdf0vy0qcDNaeXJZ-CjC6guPHMPCOj-0WBiZUQtkFekPSFaepQ7KbkM6lL3AN1MbCf_5zf5HQIrd-N5nyhFbUMr9nj31wYDq5domKFbfB4-C8TGKGqMyak5_XEYTUNpUYYZNGmOUQVn6rmTv17QBDsV0-FnD6Y-VeUJ8BnMS4Uh8v5C0XA4ehFy0LXcv-cRRJuUW5EkNFkNZKZr6IqONE-_Mwhm_i5rLmGjurlGn8sEJCakRBD_4DgjweYcKDMPOqA1SC8Q4a0SM6xAa0Vp3A-fHKd7-KZGZ7X31b4C6191dA.jpg" width="400"><br>
 
 بنیامین نتانیاهو، نخست‌وزیر پیشین و رهبر کنونی اپوزیسیون اسرائیل، در نشست فراکسیون لیکود گفت که گادی آیزنکوت، نخست‌وزیر، و آویگدور لیبرمن، وزیر دفاع جدید این کشور، بلافاصله پس از تشکیل دولت، آماده‌سازی‌ها برای یک حمله گسترده علیه ایران را متوقف کرده‌اند.
 نتانیاهو گفت او و یسرائیل کاتز، وزیر دفاع پیشین، روز ۹ دسامبر پس از تأخیرهای مکرر در عملیات مشترک پیشنهادی با آمریکا، به ارتش اسرائیل دستور داده بودند ظرف چند روز برای حمله به ایران آماده شود. به گفته او، آن‌ها قصد داشتند در صورت لزوم حتی بدون مشارکت واشنگتن دست به این اقدام بزنند، اما با روی کار آمدن دولت آیزنکوت در روز بعد، نخستین تصمیم او و لیبرمن لغو این دستور بود.
@@ -264,7 +369,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-20 16:57:25
 
-<img src="https://cdn4.telesco.pe/file/A3KVD9IZMrVZsLAV93kvr-XJPZp1dA30AWYGmfk1Ru0X27tQFb8bK6fsApPRK_VkOIeMAugY9Yd-yTlDElBL8wIWwamcyyYqSMB9E7l5jcjodbK3t44sLhTA5nDJb7fv1kDDnG-8eb5CqufdZbgqKhwaR4y9000Szk_F3mO9C2_1Ndsd9T6R10KGrHye6ODjxR_74YwR3Hwzoce9ptBvcYxxW9EebcsPgZ02SnnAK_nzi-SVkzv4Iug4cyYxOahNNTvU5CVDOHWqJaPoad-wdEkVsbhTExEZeLQoziJpHZAplJhPYbiAOCRW1EgZoWoUdIRbWx3kslrgNPpvsvTLQg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/BAz9JLuCno1UpJ1sUkJnEyH5Vk03qMeP3VLDVR6DAb1Z4c1IBibuKyKB1DYtaTkqMtKQZp3NVSLsewLpAyIv_KjW00lHBSK7Xtg168J7S0vO2yib6wOlkKn5w1v4GCSx23Gob2atdHOhZTmF4jtuxyfsMJUM_BdAcrmE-Hq142s-6d5lsA_Cubk9MMsI4I_joEy4dZeRCNz0Ya23sj-o7uqLLjIyce-Kdh8JgNuvZo49f9cbhBNFLKigoHJS2JLXufDLLZ07bjIB3PDOS6haR0X4jRRNco7ENr469RS_kowLpDJFWzeoHxqnIVN8mRjjWJlv7JTqFpxCrf135eLKiw.jpg" width="400"><br>
 
 به گزارش رسانه‌ها در ایران با تصویب هیئت وزیران و به‌منظور صرفه‌جویی در مصرف انرژی، سه‌شنبه اول دی‌ماه، تمامی ادارات و مراکز دولتی کشور تعطیل خواهند بود.
 بر اساس این گزارش شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خود ادامه می‌دهند و آموزش نیز به‌صورت مجازی با دو ساعت تأخیر برقرار خواهد بود.
@@ -293,98 +398,6 @@ mohamedtabriz
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79521)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:55:14
-
-<img src="https://cdn4.telesco.pe/file/XaQNnExf1io79vAQ9K-ffF9C6xTLcZO8KuWcXsgtBrxeu8oJm7Bn6lCDu92YpQ3kbl3GBGty9JTCaZUX7U5igLzn0S2oko9rKtTamcixZMxj_09ccZvmjRpoGkckhW4CE10MWm9oBN7CKho9yywDR1Z-gErBx23h74fzlIaRacq5hRN34mvvMFsBtfDJirxa5wnWFsekpcvbQTq92PyNNus0be_iBg4WH6Zvc-D9pEUoBzyZYf63IhvIrpa3bSs_gE6a2hX3hbgjQUHEsOBg-2UQpGyO8VhmsAu--tZvBlS7KMf0Lc5UpzC1hxMkTesE7BvktDtl_vgH1HgCO5K45g.jpg" width="400"><br>
-
-در پی انتشار گزارش‌هایی از انفجار دو خودرو در محدوده امیرآباد صفادشت در شهرستان ملارد، خبرگزاری فارس اعلام کرد برآورد اولیه نشان می‌دهد این حادثه یک «ترور هدفمند» بوده است.
-فارس گزارش داد در این حادثه دو نفر کشته شدند که یکی از آن‌ها مدیر و دیگری راننده «یک شرکت خصوصی دانش‌بنیان» در نزدیکی محل حادثه بودند.
-همزمان، خبرگزاری تسنیم نوشت، انفجار صفادشت «جنبه امنیتی داشته و حادثه معمولی» نبوده است. تسنیم، افراد کشته شده را «یکی از کارشناسان ارشد و متخصصان یک شرکت دانش بنیان و راننده‌اش» معرفی کرده است.
-به گزارش فارس، صبح یکشنبه ۲۹ آذر، یک دستگاه خودروی نیسان آبی در محدوده امیرآباد صفادشت منفجر شد و آتش ناشی از آن به یک دستگاه خودروی سمند سفیدرنگ که در مجاورت آن پارک شده بود، سرایت کرد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79520)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:54:40
-
-<img src="https://cdn4.telesco.pe/file/EU5v3LLYsEi4BFD7SZf2Pohhp-WWDFO8X8_pipVwImBotbvWyY5w8Ka-sQRaN717qYDe2CEkyrWF8i5w32GOT09uzma5RPwI5pq5uErDCxoOBN9dXGYu3IhmsNdr17044l_ncpsLQlJdmJWZiSLM2gY6sKrraATF7TxPIB5DQ9A_IeUZ0sANhwiUYcywMOOovA6DhA9s7cfXLRjCGtEt2GiuXREkspWq4E_mKVNU6h_plYWpOYasnkQ9pK3Nh_KsjZsq3sabCI3cUUAl_aqU3U6NQniV17isBEHFDrMSjnUZ6NZiPwYhq0MyTi62SBkNJq7YZRN48EMxpYL8QfGrNA.jpg" width="400"><br>
-
-بنیاد ملی بازی‌های رایانه‌ای: عرضه و توزیع بازی جی‌تی‌ای ۶ در ایران ممنوع است
-بنیاد ملی بازی‌های رایانه‌ای در ایران عرضه و توزیع بازی جی‌تی‌ای ۶ در فروشگاه‌ها و وبسایت‌ها را ممنوع اعلام کرد.
-رضا احمدی، معاون نظارت بنیاد ملی بازی‌های رایانه‌ای گفت که کمیته تعیین مصادیق محتوای مجرمانه این تصمیم را با توجه به ماهیت محتوایی این اثر گرفته است که به گفته او حاوی مضامینی مانند «خشونت شدید و واقع‌گرایانه، شوخی‌ها و ادبیات مختص بزرگسالان، نمایش برهنگی، محتوای جنسی، روابط نامتعارف، مصرف مواد مخدر و مشروبات الکلی و همچنین بازنمایی فعالیت‌های مجرمانه» است.
-بازی ویدیویی «جی‌تی‌ای ۶» حدود یک ماه پیش، پس از ۱۳ سال انتظار دوست‌داران بازی‌های کامپیوتری منتشر شد و شور و شوق زیادی را در بین آن‌ها ایجاد کرد.
-این بازی، جدیدترین نسخه از مجموعه بازی‌های شبیه‌ساز دنیای تبهکاری شرکت راک‌استار است که نزدیک به سه دهه قدمت دارد و به یکی از محبوب‌ترین مجموعه‌های بازی در تاریخ تبدیل شده است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79519)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:54:06
-
-<img src="https://cdn4.telesco.pe/file/fFCHLiXLmXAODAMwo_uH_oTgAWkQF1VOLbk9FjNlSxMRtb0gsuI9osgBupAA6IFHg7Yf44K6kvah3nQLPM0MjmOpmF0TuRXueTBAtOSPQo0ZNVeXVMBXHTQNLHz-ASbGeMssMQ4uIKQUksBoOa33f1jziTEb-lly7t9DGbmD6D8lYF6H56NvCW8Ild1ng5G5gdrDjOPmCqsOekPmI8C9NNLEOnC3HU2LxWs9DNhCyXpSyNBlk2y7a-a1jGqNU7jbIE1145oaBqiq3YS0aBNeb6zbQaJ18K-P22Bq5BbFqC_EmANGa7idhVV3mmSMwHp6Pwl0iusEB6Zz5JiGoBWcWw.jpg" width="400"><br>
-
-«رضوانه احمدخان‌بیگی»، فعال مدنی و زندانی سیاسی، شامگاه گذشته همراه دختر دوساله‌اش، «مه‌فر لاله‌زاری»، از زندان اوین بیرون آمد. مه‌فر نزدیک به شش ماه همراه مادرش در بند زنان اوین نگهداری می‌شد. «به‌فر لاله‌زاری»، همسر احمدخان‌بیگی و پدر این کودک، همچنان در زندان اوین به سر می‌برد.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79518)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:53:47
-
-<img src="https://cdn4.telesco.pe/file/KLTx3yhQslsdQjKVliRAnRj3oJOnE_Zc8Fz7iOtYDKzoYk_yRc_l7HeukSDYxnKrsWot2ETYrjpfjHkIxR7I33R0YwxIKvon40MBA1mdUiItqe4bcO7MT9E6G0Ne3LFLTMFI3nGxlFaTByK6yPskcGyJ-DUHpqbASF-MdgcErV03itId91Cv4B5z7BGhmWLW7JijTDPmmP6t16_2vhn3r-tZc4ePooGTLX_gHcFp_0qcN9L2CVWWVIiJ6jqOMcYO2nCVH2kr4_2aFSG3Navk-Ut0ECGIh9DosCgRXeshUGRhy41oRNA_JAbrXUF7VAdMbtCVbBf41-Wh_PxtNgPx4g.jpg" width="400"><br>
-
-مارکو روبیو، وزیر خارجه آمریکا، می‌گوید واشینگتن به دستیابی به راه‌حلی برای پایان جنگ با ایران نزدیک‌تر نشده، اما تردد در تنگه هرمز تا ۸۰ درصد احیا شده و تنها نفتی که از خاورمیانه خارج نمی‌شود، نفت ایران است.
-آقای روبیو در مصاحبه با شبکه تلویزیونی فاکس‌نیوز که بخش‌هایی از آن شامگاه شنبه ۲۸ آذر منتشر شد، در پاسخ به این پرسش که آیا آمریکا به حل‌وفصل جنگ با ایران نزدیک‌تر شده است، گفت: «نه».
-او با این حال افزود که جهان به‌طور ملموسی خود را با شرایط کنونی تطبیق داده است.
-وزیر خارجه آمریکا گفت: «تنها نفتی که در حال حاضر از خاورمیانه خارج نمی‌شود، نفت ایران است. نفت همه کشورهای دیگر از منطقه خارج می‌شود.»
-وزیر خارجه آمریکا در عین حال اذعان کرد که انتقال گاز طبیعی از منطقه «اندکی دشوارتر» است و جمهوری اسلامی همچنان کشتی‌های عبوری از این آبراه را هدف شلیک قرار می‌دهد.
-او گفت با این حال «خبر خوب» این است که تردد در این آبراه که برای بسیاری از نقاط جهان شریانی حیاتی به شمار می‌رود، تا حد زیادی و به میزان ۸۰ درصد احیا شده است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79517)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-20 16:53:24
-
-
-
-هم‌زمان با بارش برف در شهرهای مختلف ایران، خانواده‌های کشته‌شدگان اعتراضات دی ۱۴۰۴ با حضور بر آرامگاه‌شان، یاد آن‌ها را گرامی داشتند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79516)
 
 ---
 
