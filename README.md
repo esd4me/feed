@@ -3,8 +3,27 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-22 04:37:13 </h5>
+<h5> 🟢 Updated at: 2026-12-22 11:44:00 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-22 06:48:20
+
+<img src="https://cdn4.telesco.pe/file/Mi3gB6tNkmHyS15rm5QQ1rti6H2FIRoa9UjYRAguwmaETw2raeRaDiXQZIfwAuoRkQdBuQqKBpmcB2nydRKwcYv7kzVNKZFhj301yFdaEa9-NXXEw98uSPmqv7XPZ7c6sGBmQrHyitshLw6C_CQ6AUxUY2HBDzgoEAnyovH5tdZPKW0uYPHxq4RqKAmiabABZBILv8Hfxbr_aS_XyZTVE4H7RIiDUdoEuX3uqKBEM3kttS_ryro56cd80IVYyWL8tnu94dzExj7nQb1U3AfBvEucYmJY8p4J6WfCoa7ZC9evT-3noe1Q41baqnY8ulDUg84bUsZlddxeKG8N7LCIag.jpg" width="400"><br>
+
+اکسیوس به نقل از سه منبع که مستقیما از موضوع اطلاع دارند گزارش داد رضا شهرابی فراهانی، فعال حوزه صنایع شیمیایی که یک‌شنبه در انفجاری در صفادشت در حومه تهران کشته شد، پروژه تسلیحات شیمیایی جمهوری اسلامی را هدایت می‌کرد.
+رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل شرکت صنایع شیمیایی پیمان پژوه سینا بود و مقام‌های جمهوری اسلامی او را «دانشمند» می‌خوانند.
+رسانه‌های ایران گزارش دادند بمبی هنگام عبور خودروی او منفجر شد و فراهانی و «راننده‌اش» در این انفجار کشته شدند. فرماندار شهرستان ملارد به رسانه‌های ایران گفت نتیجه تحقیقات نشان داده است فراهانی در حمله‌ای هدفمند کشته شده است.
+هنوز هیچ کشور یا سازمانی مسئولیت بمب‌گذاری منجر به کشته شدن رضا شهرابی فراهانی را نپذیرفته است، اما مفسران سیاسی جمهوری اسلامی اسرائیل را مظنون اصلی دانسته‌اند.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79536)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-22 03:46:58
@@ -243,33 +262,6 @@ VahidHeadline
 
 
 
-###### 🔵 Post time: 2026-12-20 17:44:48
-
-<img src="https://cdn1.telesco.pe/file/bM3T5PYD-BSp6S1ulICBVL8GZlMglT1tcNBcNpPuTKg5zq2BkqvSUxqt2eJE1Tp3vpOmRMg6tZT3SAS8IKYdkjENId3kcTnYf-pCXh-yZpfp6YjaH4FVdfqB7zjuYE1A95LIwfb88KYqdoGKsDyvpdtfHqyq8Icaq-922T1N3nd6kYLHMHWgANdtqCKNrrac_fUFb0dCxHkFH7ilLt_WwM2f4Zqq9ukp_Q0XmsDOg3a4IdTfrGAHHndazKgiParU49t1FjVb4JULx-GMMUjz-GSVA9NTz1SUfE227QrAIf3v_vua4WnQ__8dyUOdOj2fD3-G4hVycYOuhVWgtL8zfQ.jpg" width="400"><br>
-
-🔄
-آپدیت:
-فرشاد لاهوتی تکذیب کرد
-پیش از آپدیت:
-العربیه به نقل از منابع خود گزارش داد فرشاد لاهوتی، از کارشناسان ارشد حوزه ارتباطات بی‌سیم، یکی از دو فرد کشته شده در جریان حادثه انفجار و آتش‌سوزی خودروهای نیسان آبی و سمند سفید در صفادشت تهران است.
-تسنیم، خبرگزاری وابسته به سپاه، پیش‌تر با «امنیتی» خواندن این حادثه، گزارش داده بود متخصص و کارشناس ارشد یک شرکت دانش‌بنیان، به همراه راننده‌اش در این حادثه «ترور» شدند.
-پس از انتشار خبر اولیه درباره این حادثه در ظهر یکشنبه، یک پایگاه خبری داخلی بدون مطرح کردن اسم کوچک، از کشته شدن دو فرد با نام‌های «لاهوتی» و «شهرایی» در جریان این حادثه خبر داده بود.
-@
-VahidOOnLine
-عکسی با اسم این شخص داره در کانال‌های تلگرامی داخل کشور پخش میشه که از تصویر بالا استخراج شده. تصویر بالا مربوط به خبر یک مراسم تقدیر در سال ۱۳۹۲ است.
-این تصاویر از "نیسان آبی" منفجر شده
-که دارند با شرح واقعه امروز پخش می‌کنند مربوط به
-سال گذشته
-است.
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79523)
-
----
-
-
-
 ###### 🔵 Post time: 2026-12-20 16:57:25
 
 <img src="https://cdn4.telesco.pe/file/A3KVD9IZMrVZsLAV93kvr-XJPZp1dA30AWYGmfk1Ru0X27tQFb8bK6fsApPRK_VkOIeMAugY9Yd-yTlDElBL8wIWwamcyyYqSMB9E7l5jcjodbK3t44sLhTA5nDJb7fv1kDDnG-8eb5CqufdZbgqKhwaR4y9000Szk_F3mO9C2_1Ndsd9T6R10KGrHye6ODjxR_74YwR3Hwzoce9ptBvcYxxW9EebcsPgZ02SnnAK_nzi-SVkzv4Iug4cyYxOahNNTvU5CVDOHWqJaPoad-wdEkVsbhTExEZeLQoziJpHZAplJhPYbiAOCRW1EgZoWoUdIRbWx3kslrgNPpvsvTLQg.jpg" width="400"><br>
@@ -308,7 +300,7 @@ mohamedtabriz
 
 ###### 🔵 Post time: 2026-12-20 16:55:14
 
-<img src="https://cdn4.telesco.pe/file/rpjNHxFC28kXforvL2fi_li31ILB_1LS2QO95uX3BmLJNzugWFrrna9R5cPHh00aU8wa0xZkVKKVrOH-wPmDhTTevBN-9249bpIBz6r-bNEkKLaiciua6-r-ClHrjuZNLS2x5Q_yuWZludLsbTG2CvTnxXWjngP0JxV8DviA2kVOoxKGN_JPye5TXXqAUJd21ugTCULSRySAJM0OwvX2Cyl6JLsUcpKSVsVPdJ9dljguwWUub8DHVLuNgEK-sLfqzaCSbS_d9uevc156PU2erFbL-cZGj9-gWvezZCujk-MLNT5Y-jasuJuODI7YnmlfNkap78hyUn2g-b856TLokw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/XaQNnExf1io79vAQ9K-ffF9C6xTLcZO8KuWcXsgtBrxeu8oJm7Bn6lCDu92YpQ3kbl3GBGty9JTCaZUX7U5igLzn0S2oko9rKtTamcixZMxj_09ccZvmjRpoGkckhW4CE10MWm9oBN7CKho9yywDR1Z-gErBx23h74fzlIaRacq5hRN34mvvMFsBtfDJirxa5wnWFsekpcvbQTq92PyNNus0be_iBg4WH6Zvc-D9pEUoBzyZYf63IhvIrpa3bSs_gE6a2hX3hbgjQUHEsOBg-2UQpGyO8VhmsAu--tZvBlS7KMf0Lc5UpzC1hxMkTesE7BvktDtl_vgH1HgCO5K45g.jpg" width="400"><br>
 
 در پی انتشار گزارش‌هایی از انفجار دو خودرو در محدوده امیرآباد صفادشت در شهرستان ملارد، خبرگزاری فارس اعلام کرد برآورد اولیه نشان می‌دهد این حادثه یک «ترور هدفمند» بوده است.
 فارس گزارش داد در این حادثه دو نفر کشته شدند که یکی از آن‌ها مدیر و دیگری راننده «یک شرکت خصوصی دانش‌بنیان» در نزدیکی محل حادثه بودند.
