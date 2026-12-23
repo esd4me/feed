@@ -3,24 +3,40 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-23 05:22:39 </h5>
+<h5> 🟢 Updated at: 2026-12-23 11:33:09 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-23 06:28:50
+
+<img src="https://cdn4.telesco.pe/file/gMHtrEnorzE2Bz9KlqSmkX5RpCsmXn1850PLZsA6tyKOdhOX6jzCLQO5TdKcyFeNYPPkJmy9tTn1TaYH5KanAj4CR33nMTXdVZaSgP_q5JwBj_om6lbkvhoymAq2l9qm5dwoaa0fy2gqy5SGXFU8YFSKCROxUDqAIU-8YwHuL8ry-UfF4cO85F1I6VLUo2z22bZs84TWUkzWojS7DytQ9ILRH8k-bhnfX4tntsGy8Ko-PSG9f3AX567yc3yahPo0xTuXT8qcjp8vzmHOEEG-PN6gyXv4lZsgMPpKrDtRVkglWa20E2dUAyDjvuua3eo4bpc-D2PAc6Q5sF82JalPZg.jpg" width="400"><br>
+
+کلینت ایستوود، بازیگر و کارگردان سرشناس آمریکایی، در ۹۶ سالگی درگذشت.
+سوزی آرونز، نماینده ایستوود، سه‌شنبه شب ۲۲ دسامبر / اول دی در بیانیه‌ای گفت: «او در آرامش و در مزرعه‌اش در کارمل کالیفرنیا، در میان تپه‌های سرسبز و درختان کهنسال بلوط، مادرون و کاج درگذشت.»
+او افزود: «دوران فعالیت حرفه‌ای ایستوود هفت دهه را در بر گرفت؛ از نخستین نقشی که نامش در تیتراژ آن در سال ۱۹۵۵ ثبت شد تا کارگردانی و بازی در فیلم‌هایی که تا دهه نود زندگی‌اش ادامه داشت. او چهار جایزه اسکار برای کارگردانی و تهیه‌کنندگی دو فیلم وسترن تجدیدنظرطلبانه «نابخشوده» و «دختر میلیون‌دلاری» دریافت کرد. ایستوود در سال‌های پایانی فعالیتش نیز با فیلم‌هایی مانند «گرن تورینو» و «تک‌تیرانداز آمریکایی» به موفقیت‌های چشمگیری در گیشه دست یافت.»
+ایستوود همچنین کارگردانی چندین فیلم را بر عهده داشت که بازیگران آنها بعدها برنده جایزه اسکار شدند؛ از جمله شان پن، هیلاری سوانک، جین هکمن، تیم رابینز و مورگان فریمن.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79550)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-23 03:27:40
 
 
 
-دونالد ترامپ، رئیس‌جمهوری آمریکا، روز سه‌شنبه در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در اقامتگاه مارالاگو در فلوریدا اعلام کرد که درباره ایران «هیچ برنامه فوری‌ای در کار نیست» و آمریکا «به دنبال هیچ اقدام فوری نیست».
-او با توصیف شرایط داخلی ایران گفت: «ایران در وضعیت بسیار بدی قرار دارد. نرخ تورم آن‌ها به ۳۰۱ درصد رسیده است.»
-ترامپ افزود: «آن‌ها پولی ندارند، نفت ندارند. تنها برای یک هفته دیگر نفت دارند و پس از آن هیچ نفتی نخواهند داشت.»
-@
-VahidOOnLine
-گادی آیزنکوت، نخست‌وزیر اسرائیل، دونالد ترامپ، رییس‌جمهوری آمریکا، را «بهترین دوست اسرائیل» خواند و از نقش او در تامین امنیت و رفاه این کشور قدردانی کرد.
-آیزنکوت گفت‌وگوی خود با ترامپ را «بسیار خوب» دانست و ابراز امیدواری کرد همکاری دو کشور به ساختن آینده‌ای بهتر برای مردم آمریکا، اسرائیل و منطقه و نسل‌های آینده بینجامد.
-او همچنین به نمایندگی از مردم اسرائیل، مراتب سپاسگزاری خود را از حمایت ترامپ در دوران جنگ و صلح ابراز کرد.
-@
-VahidOOnLine
+دونالد ترامپ، رئیس‌جمهوری آمریکا، روز سه‌شنبه در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در اقامتگاه مارالاگو در فلوریدا:
+▪️
+«برنامهٔ فوری در کار نیست. من دنبال اقدام فوری نیستم. اوضاع ایران خیلی بد است. نرخ تورمشان ۳۰۱ درصد است. پول ندارند. نفت ندارند. فقط یک هفتهٔ دیگر نفت دارند. بعد از آن دیگر نفت ندارند. نیروی دریایی‌شان هم از بین رفته.»
+▪️
+«فکر نمی‌کنم بی‌بی بدون ما حمله می‌کرد. نه، بی‌بی برای ما احترام قائل بود و ما از نظر نظامی کشور بسیار قدرتمندی هستیم، قدرتمندترین کشور دنیا. نه، حمله نمی‌کرد. می‌دانم که گفت شاید حمله می‌کرد، ولی فکر نمی‌کنم بدون ما حمله می‌کرد.»
+▪️
+«نه، درباره‌اش حرف نزدیم. اما ایران بهتر است مراقب رفتارش باشد. فهمیدید چه گفتم؟ بهتر است مراقب رفتارش باشد.»
 📡
 @VahidOnline
 
@@ -170,7 +186,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 18:37:46
 
-<img src="https://cdn1.telesco.pe/file/rDIdUwDLAWdL7kLyBDPzoHGGbW1K1m5ITnoQIdWtejPQxbgrBwKR6koo-C4r-R1tNqf7sfZTynLLOHYIhjDdzu8s3cTMjXpUA37_nhCdliS9JFc5bbovFacguK9XOdMW2iX-x3CBr_B9V171P1wn1CFSfpOqNCuK7kaHMHnvKy-JVRgu5mSSqe19Ir5Vg_oIbHFoPnfR_59KSa7hQTdmjSYljmbmo4En4mdgklKYkHWcIBnqQRXbQWjxSFkZln9Agv30gEKkpVTvvTxXnJki7HbGVflrFhYnLcvLDGAb0UINfa15G9YTWds8z900gbT4O8JhoBGQc6rVA1i-5cXaEg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/m__9UqdrG4Q7dicSjHZpM-UUe1FNu27Pze2UrEIJBQgftEUwWvB7Xbs0N71gBcWnfYda8rz_nFhYnhEu9kC2M8EsD85KfB2w0AaNJyJYVyu73Bj-XuncsKLyBl0IB228-zEY9VfI7DCjdx2ZxoZWiL9WwrD0agzW6TNPzI9RtapNj20xsZZotwa5M470dhVnKHV8DtDm7c7FdBHK8h5UAeRP-T4mTMWOyeZs0sTKog2cPATa6YUjNjDVNiJOCANAXs3BWhpuDvkeukrDIn4xZAj5x4lzXpCxX0j7bQY2rXaPxVN94idkJhW6-xTplgqtZivha1YQSAYUKKMb7neT3g.jpg" width="400"><br>
 
 بررسی اسناد بودجه ایران نشان می‌دهد که چگونه نهادهای نظامی جمهوری اسلامی به سهامدار اصلی نفت کشور تبدیل شده‌اند.
 دولت ابتدا برای تامین بخشی از اعتبارات نظامی به نیروهای مسلح نفت خام تحویل می‌داد.
@@ -217,7 +233,7 @@ iranintl
 
 ###### 🔵 Post time: 2026-12-22 06:48:20
 
-<img src="https://cdn4.telesco.pe/file/Mi3gB6tNkmHyS15rm5QQ1rti6H2FIRoa9UjYRAguwmaETw2raeRaDiXQZIfwAuoRkQdBuQqKBpmcB2nydRKwcYv7kzVNKZFhj301yFdaEa9-NXXEw98uSPmqv7XPZ7c6sGBmQrHyitshLw6C_CQ6AUxUY2HBDzgoEAnyovH5tdZPKW0uYPHxq4RqKAmiabABZBILv8Hfxbr_aS_XyZTVE4H7RIiDUdoEuX3uqKBEM3kttS_ryro56cd80IVYyWL8tnu94dzExj7nQb1U3AfBvEucYmJY8p4J6WfCoa7ZC9evT-3noe1Q41baqnY8ulDUg84bUsZlddxeKG8N7LCIag.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/lGNqsypAdA8BZ0KXEC4lG5Wj0f9Ifh7nlcueBzBoha5LMHQB37T4hDYWCZAr7gF_wdJbiL-qLMUVp3jbeVnzV9pkDx8IHnVA5xcUbxtVN1nWAzAZiqLXwITTWs1oIU7NY63NyX_g0M0V2vONByfEKXRkt3jxi4Ha53AwXHdJx9NM2-BDQFUXoQgk-YCnnvZdpTEZ1Gkk2tMyYFGFqLwMaUCb9tPlvK_cZ3RlOn22aePRMejkpjutjfFms2MH-LM1C0CSlfCLDsovbMGPJRNRkn9yl5CaCsDC6RGTYxyHAcExHTUQq0ivZKCQninpY9oYhhIF7SEIk3t6nO8gSBd1lQ.jpg" width="400"><br>
 
 اکسیوس به نقل از سه منبع که مستقیما از موضوع اطلاع دارند گزارش داد رضا شهرابی فراهانی، فعال حوزه صنایع شیمیایی که یک‌شنبه در انفجاری در صفادشت در حومه تهران کشته شد، پروژه تسلیحات شیمیایی جمهوری اسلامی را هدایت می‌کرد.
 رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل شرکت صنایع شیمیایی پیمان پژوه سینا بود و مقام‌های جمهوری اسلامی او را «دانشمند» می‌خوانند.
@@ -367,23 +383,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79529)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 18:21:06
-
-<img src="https://cdn1.telesco.pe/file/GheFCMf76hzw7N66IIn8Q4zZr1lBCcnWpk4RxkS68SxGmfUaygZurY1e2_sGknSmmj7yGt1J4lqzZwjijRBPOwy0liYALKa49ULHVu8tZCaNphdZFhg5sjNk9sQ22iRQaQRer6sInkIBcLMQ4SWNXWvc47FxvzFkbyJsZxOz8WwsztFJRHScPWqUBzHwRKubh8zRymSDGrOmKVxpt8rwbHvX3ZxESF1IRS6ZaTHweFd7thfY8V_uiVpyJqBI1QgQHpAHA6JYFusuZTu-2T701jDnc_V59SVk9dW_SPTBNP4vfgGSQAO8sT6b1uvRURH_pr2knoWdkEef9084abKABw.jpg" width="400"><br>
-
-فرشاد لاهوتی، متخصص ارتباطات بی‌سیم، گزارش‌ها درباره کشته شدنش در انفجار خودرو در صفادشت را تکذیب کرد و گفت هنگام حادثه در ایران نبوده و هرگز با هیچ برنامه یا سازمان هسته‌ای، دفاعی یا نظامی در جهان همکاری نداشته است.
-او همچنین از رسانه‌ها خواست گزارش‌های خود را در این‌باره اصلاح کنند.
-@
-VahidOnLive
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79528)
 
 ---
 
