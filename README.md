@@ -3,8 +3,114 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-23 11:33:09 </h5>
+<h5> 🟢 Updated at: 2026-12-23 19:38:24 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-23 17:27:40
+
+<img src="https://cdn1.telesco.pe/file/BuhnpeI51qmvP74j5glrGcaBTGPOoZOOU8UHaTsVZgGtOfx4MutxfEp3TPRnfA0d-tHEMhznOlW8huS3WCAJT0tqBDIjKLxdR6Q4JUry33vUcD4gQXQ-P0y6i6RFE33pv9A9s87mF2cwOWsgsU6cR002Q1pPmjvsDbk-Qsaw6LEqh2QZt5RFCw1RQYSE4-keweBRY-tWSZfNVu-CHgBgZV2Z80LyiSygslZZPdADOrb1G-3JvdNx3tJj5rlhYCMQJ2l0HiSNx9oz0zDNKPUK7AuXVSKGyss-4FzC9z88bGiLoXt9Mr8VZqTDEGRKyURlJVZgOVOXsaQrOwzs2B1zGA.jpg" width="400"><br>
+
+تاکر کارلسون، مجری محافظه‌کار آمریکایی، در شبکه اجتماعی ایکس مدعی شد پیت هگست، وزیر دفاع آمریکا، در نشست مارالاگو با گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار حمله به زیرساخت‌های غیرنظامی انرژی ایران طی ۱۰ روز آینده شده است. به ادعای کارلسون، مارکو روبیو تنها مقام حاضر در نشست بود که ظاهرا از این پیشنهاد حمایت کرد.
+پیت هگست در واکنش به این اظهارات، ادعای کارلسون را «کاملا دروغ» و «تلاشی شرم‌آور برای بدنام کردن» خود و همسرش خواند. دونالد ترامپ نیز پس از دیدار با آیزنکوت اعلام کرد که در حال حاضر برنامه فوری برای عملیات نظامی جدید علیه ایران وجود ندارد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79557)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-23 17:24:46
+
+
+
+«شما ندیدید آن‌جا را چطور ویران کردند.»
+این پاسخ «محمد محمدی گلپایگانی»، رییس دفتر علی خامنه‌ای، به پرسش خبرنگاران درباره سرنوشت وصیت‌نامه دومین رهبر جمهوری اسلامی است.
+او می‌گوید جست‌وجو در ویرانه‌های محل زندگی و دفتر کار خامنه‌ای همچنان ادامه دارد.
+حدود ده ماه از حمله ۹ اسفند آمریکا و اسرائیل به مجموعه معروف به «بیت رهبری» و کشته‌شدن علی خامنه‌ای می‌گذرد و وصیت‌نامه او هنوز منتشر نشده است.
+پس از حمله، مقام‌های جمهوری اسلامی مدعی شدند که وصیت‌نامه در بمباران از بین رفته است.
+اگرچه سال‌ها پیش گفته می‌شد نسخه‌ای از آن در حرم امام هشتم شیعیان در مشهد نگهداری می‌شود.
+گلپایگانی در این گفت‌وگو درباره سرنوشت آن نسخه توضیحی نمی‌دهد.
+وصیت‌نامه رهبر در فرهنگ سیاسی جمهوری اسلامی می‌تواند سندی سیاسی و امنیتی باشد.
+گلپایگانی که از حمله جان به در برد، در پاسخ به پرسش درباره این سند، از ویرانی بیت و ادامه جست‌وجو در محل می‌گوید.
+هنوز روشن نیست در این جست‌وجوها نسخه‌ای از وصیت‌نامه پیدا شده است یا نه.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79556)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-23 17:21:40
+
+<img src="https://cdn4.telesco.pe/file/YvjhVv_JcabqrSZ-FBYpsSKGOvp5fCEMVSasdKngDxp_nkZhYMJywn8OeCglQy0EVAEdwGa2ziJJWM0yVWhwJwXnkf5Chx7Lc_Y38MrOdwBS_2Tp-hI2oHa1rS0sXrTIBgdvH9PcCDq26vwmPx626hTr4EzIlwZswFluIB_pGyVxGaaxNmd--pN8ljBZ8_Pu-xnELH_Ecbwry5GSkhWut4-zDu8TCbODtoKPIw7KEdV8ZC95ALEet7_raZ8jTsaNrVNBA4mJf9CHylSXTQE8UOm-JQJevdye67WRwgEqTgKhn3L1jKPsWnfNRxXwq60ZLPdTNlZhhORcs1xwTLsGOA.jpg" width="400"><br>
+
+روزنامه نیویورک‌تایمز گزارش داد که نهادهای اطلاعاتی آمریکا در بررسی پهپادهای ساخت ایران که امسال در حملات به نیروهای آمریکایی در خاورمیانه به کار گرفته شده‌اند، تراشه‌های پیشرفته شرکت آمریکایی انویدیا را کشف کرده‌اند.
+این روزنامه روز سه‌شنبه اول دی‌ماه به نقل از مقام‌های دفاعی آمریکا و کشورهای متحد آن نوشت که ایران به‌رغم ممنوعیت فروش تراشه‌های آمریکایی به این کشور از سال ۱۹۹۵، این قطعات را از طریق شبکه‌ای از واسطه‌ها در جنوب شرق آسیا و چین به دست آورده است.
+سخنگوی انویدیا در واکنش به این گزارش اعلام کرد که این شرکت با استفاده نیروهای نظامی متخاصم از محصولاتش مخالف است و از تلاش‌ها برای مقابله با قاچاق و سوءاستفاده از فناوری خود حمایت می‌کند.
+وزارت خارجه جمهوری اسلامی به درخواست نیویورک‌تایمز برای اظهارنظر پاسخ نداده است.
+جنسن هوانگ، مدیرعامل انویدیا، پیش‌تر در ۱۲ آذرماه در جلسه‌ای در سنای آمریکا، از گزارش‌ها درباره استفاده ایران از یک ماهواره چینی مجهز به فناوری این شرکت برای هدف قرار دادن نیروهای آمریکایی ابراز تأسف کرده و وعده بررسی موضوع را داده بود.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79553)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-23 17:18:51
+
+<img src="https://cdn1.telesco.pe/file/eyYLtm5JiNPVaQ9I-wZxIldHn5KiM4t2RWr13gTojXaO_IF_81ntCYo1yvjDqU8C6nR3XWUhSEyXGmtF718ODFpUv2saabqMTazG-LkCL39LBjn4oqWcU1szO_tWr2GiqU5K3CEtdxZawcdBEPb4x9BUj-QWk0p4zsvkMgO4JuFUjg9D1m-aVDVdZQoARTi23N5dQg0v63HXmHG8dwTpsIKcag4qKeOcFC_TtUX5cCYjdDUsydcQafx-vg9N2VlnFSjMnNkNUqbpBcJ0AA29qjoBh8am93wU_fha-iDhduc2iCf2_40EM-k91ocf3QeQUD-x5sDJhNFQEgPf-mlbAw.jpg" width="400"><br>
+
+«غزل تقی‌پور»، خواهر دادخواه «معین تقی‌پور»، از کشته‌شدگان اعتراضات دی ماه ۱۴۰۴ بازداشت شد.
+در حساب اینستاگرام غزل تقی‌پور از بازداشت او به‌دست سپاه پاسداران و توقیف حسابش، یک بنر با لوگوی سپاه پاسداران منتشر شده است.
+معین تقی‌پور، نوجوان ۱۷ ساله، در اعتراضات دی‌ماه ۱۴۰۴ در کرج با شلیک گلوله کشته شد.
+در پیامی که در صفحه غزل تقی‌پور منتشر شده، دلیل بازداشت او «اقدام تبلیغی علیه نظام» عنوان شده است.
+در این پیام مشخص نشده که او چه زمانی بازداشت شده و کجا نگهداری می‌شود.
+معین تقی‌پور در کرج مغازه داشت.
+او شامگاه ۱۹ دی ۱۴۰۴ در جریان اعتراضات این شهر هدف گلوله قرار گرفت.
+پیکر معین حدود یک روز بعد به خانواده‌اش تحویل داده شد و تحت تدابیر امنیتی در کرج به خاک سپرده شد.
+خانواده تقی‌پور گفته‌اند برای دادن تعهد تحت فشار قرار گرفتند و در برگزاری مراسم ترحیم با محدودیت روبه‌رو شدند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79552)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-23 17:16:38
+
+<img src="https://cdn4.telesco.pe/file/SwZbQCntOp0zY1t1-vdsF1LKNBQKNhkE0vtSCK60ECBOigrWDTFFpl93DFvP6UQonmPQjUUS4Rp366p9oAb5i6q7pmD5SCZTGBkKTC5ueOroT6Bcccy1wOv7qJxh8Dz-M_CKPPu2gmdxc98qeCbDIqmcCALrh2ZNUlxcuHe_C7iZwrjgQAVnceubC9zj_FeAD5pFK9bF3A-ySAsNblJlhfrp-HHiGLV4uMs6Itm7Ktx4QShBJtg8nD9J8nqSBA3W9y4uK9Vk-F-ziuCpa1LjHM-AfKBuS0J1Vq-41pPBdBik6bxW0qyT0cLtZMQAQc1wip7CA8uDgRW-Qz8oyapnQA.jpg" width="400"><br>
+
+«حمیدرضا وصالی»، پزشک و فعال سیاسی، اعلام کرد که دیوان عالی کشور حکم اعدام برادرش، «امیرعلی وصالی»، را تایید کرده است. او در شبکه اجتماعی ایکس
+هشدار
+داد که برادرش در خطر اجرای حکم قرار دارد و از رسانه‌ها و فعالان حقوق بشر خواست برای جلوگیری از اعدام او اقدام کنند.
+وصالی، که در درمان مجروحان اعتراضات دی‌ماه ۱۴۰۴ مشارکت داشته، گفت برادرش در این فعالیت‌ها نقشی نداشته است. به گفته او، با وجود اتهام‌های سنگینی که علیه امیرعلی مطرح شده، مدرک مستندی برای اثبات آن‌ها ارائه نشده است. او پرونده برادرش را به فعالیت‌های خود مرتبط دانست و نوشت: «نباید کسی را به جرم برادر بودن اعدام کنند.»
+حمیدرضا وصالی پیش‌تر گفته بود ماموران ۱۵ فروردین ۱۴۰۵ مادر و برادرش را برای فشار بر او بازداشت کردند. به گفته او، مادرش به زندان کچویی و امیرعلی به زندان قزل‌حصار منتقل شده‌اند. او همچنین گفته بود برادرش هشت ماه را در سلول انفرادی گذرانده است. عنوان دقیق اتهام‌ها و متن حکم در پیام وصالی منتشر نشده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79551)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-23 06:28:50
@@ -128,7 +234,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 19:42:02
 
-<img src="https://cdn4.telesco.pe/file/aYHMmxfwC0_cEFNJnQjyDUUUJKKg8sVTGSSrKgxbUQvC4mkDSuBgDe2hWJp9-63jV2QxFiMybUMh1a3pfOIjxS8j8f785_fQkLijfg7bRXNZQS7fuFJH2E02jKTfIe2zr4t9Zlqrf5iDdiyaPZ-R31BYd8ENjsRAt9vgY_jPqP8tHw0971wWOUfoWHw5W2E0PfY8K4jmC81DrQ5Ewa4HypkTL32TLbNct1ZhP05pMO0vOZsGOxKwX70W3SqJtlAGGE5ijA40OX37Skmrh6B97i_Y0LmCLeEsnLyc7f9wIh_B6Cy9c9dLEk72RV20cOmgWErXIz3obaHJGyUyj_QD0g.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/jIf94YjmAzMaJQ0pZOO0tbTaJ3NjSjiwn_6VFjrLCl1OV2dc1h8u91f8HlnTrlVDT6_KeZSjHE5SB7agahQAYicbMJYfb3EB7-jGSWk0QRCiD-UEYFuL-MxCLvnhzcdphtuLkhDajTB8nyu58lShIQ5P9eJy86DqNeXOr9JmEiriPd7sFZTWDLBlaA6eGmD6MHVZN8jYQopdiUTOWiT5wk_XsNua-o9IpWxz9NMVRBthmZFyUUIg_YwcFwg7yGysejGCXlkr-wHjS0Aks8iS2pemUM__rx6hd-Av4-EKAr8DKIFxvtQaANtGf-k9-fvvQiVXVyp_755b5_bh3Pfgpw.jpg" width="400"><br>
 
 مرکز عملیات تجارت دریایی بریتانیا روز سه‌شنبه اول دی‌ماه از اصابت پرتابه‌های ناشناس به سه کشتی در نزدیکی بندر فاو عراق، بندر خورفکان امارات متحده عربی و پایانه نفتی جازان عربستان سعودی خبر داد.
 به گزارش خبرگزاری رویترز، حمله به کشتی حامل گاز طبیعی مایع در آب‌های امارات موجب آتش‌سوزی شد که مهار شده است. در حمله به نفتکش در نزدیکی بندر فاو عراق نیز تلفات جانی یا آسیب زیست‌محیطی گزارش نشده است.
@@ -148,7 +254,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-22 18:41:39
 
-<img src="https://cdn4.telesco.pe/file/hbF_Ta1KFP3GygBifmKdKTycPuUAzDhdXoD8EU1nRqs1_ek74FiQfFU3r3Cn1RNOvyaVMcuYir_GkutFw6Cb-9sNDhlpsOCuu55dNetf4s49DnDG58D1jokiEVrELtuyhELa794bEiZaTd2ZX6VKvJu10MU4yGYGxYRuPFLzgI_PNi69D8bLxeVLF2XmDdRyYxqtNsX6lqTrudn0uFToyswLif6oMv5oYW1v9T1aUJDXZVGdzbmV3j7G5mEIzWN5TaPu07a1cznjIYf2UQikc9Y0zJLZdL0q6plFM4Rs_8cIxol_Yzn3iGWRbnXcYgBCKliHW_BgXmXGJM73NZJsuA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/VDOjMqTIjQIs6DZgVcFaZ1zyzuk4bCdwpubdtMuF_tp8cVUEIiDbWFRPBR-DAOPKbqPE0qdfOJRVSwvERqY0UhbioEnPI9qb3l6J5z0RRG2nLiybNj6Do4fa-BmydDtCJBSO2it3acOtaHn7cWOFBVB-aQYNH--j5YFvnVI-tZqCq428M7Ac_wCvdp1R6PbadrP8dnPkEPFv84pWLVfqnztiZD6-oIa8CRgsvtcMmr1KWXWtTXSFgr1_tTASrxNSRRnqJhKVz1Pl7ZX8e6MWtMcd0KiVAASeMl2henXSiPjqHsOpyK6AJyb5rRD5Ngop5dIu0SwsCHtN9chVh3X7fQ.jpg" width="400"><br>
 
 نایجل فاراژ، رهبر حزب راست‌گرای «اصلاح بریتانیا» روز دوشنبه ۳۰ آذرماه با انتشار پیامی در اکس و با انتقاد شدید از سیاست‌های مهاجراتی دو حزب «کارگر» و «محافظه‌کار»، وعده داد که در صورت به قدرت رسیدن، فهرست قرمز صدور روادید برای کشورهایی با بالاترین نرخ جرایم، تشکیل خواهد داد و اتباع ایران و افغانستان هم در این فهرست خواهند بود.
 فاراژ در این پیام نوشت: «سیاست‌های مرزهای باز احزاب کارگر و محافظه‌کار، وضعیت اضطراری جرایم مهاجران را در بریتانیا به وجود آورده است. دولت حزب «اصلاح»، یک «فهرست قرمز» ایجاد خواهد کرد که صدور ویزا برای اتباع کشورهایی را که بالاترین نرخ جرم و جنایت را دارند، ممنوع می‌کند.»
@@ -166,7 +272,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 18:39:27
 
-<img src="https://cdn4.telesco.pe/file/WISWKMdnJM5qXwvI6jhLbeIAnRJ1Mb4xwhyPCa_C95XG__7hfwhH9MhPUxYTFGFLzVWseSI1RI5_iX_0ErQxL7tXDjDoZRKYAcgJ7urFh8Ch6k74hH74pZ5asPx6ngIedyMcoKffUrl2glQBlfwX9_95BJwT-fCRmcD-0rv9Bq744wIKZ95qJvRDJrVsfQF7FKKR6eHiiPrlOJdryvC5h61NVEnhCb7eMu_agOnW5vpM88jXi7VR8lDvGVMuT-Bzc4idYHW4ikDVc8MDfVMyKQsS6rjrYzESwQaggvF6dGfAr6FoH_Ij42ejXbO99Dbv0DFcVZv-IpXKLisKT1tXKw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/bfCyhLzodr2culkQ7JjP-X-9WETSKFWY3uoSH3D7DtZqcq2NZmfNB9muiZg0zwKqFfGfTX08-UD5voz7cuj47oY4qXXipbaVnpeTmLdvsaznRw2SUQAJhc_G9Ii12DLK_nq7ahannW_ENLLF5DRBr6Rq8T9QNwejYjm_h33jSji3SbQqjuDRWJdBslzb2JUrIhiKKHZpytE4VZzd9J0CxYf83vgo4Uqt17U7tiA6Pf1ANp_C7t18comufzcjnDnORuhAgnQO-2RQkIpTtUEhl5hSXDqDgXOFOuSQrNNIqqLPyjXcEqKVEvogwnGLTBJrKUd3myFfQxa7600nFZExTA.jpg" width="400"><br>
 
 «محسن رضایی»، دبیر شورای عالی امنیت ملی جمهوری اسلامی، در واکنش به آنچه «ترورهای عجولانه» خواند، در حساب کاربری‌اش در شبکه اجتماعی ایکس نوشت که «انتقامی دردناک» در انتظار عاملان آن‌هاست. او مدعی شد که دشمنان جمهوری اسلامی پس از شکست در میدان نبرد و ناکامی در محاصره اقتصادی ایران به ترور روی آورده‌اند.
 اظهارات محسن رضایی پس از انتشار خبر کشته‌شدن سه  سپاهی در حمله پهپادی در استان ذی‌قار عراق و گزارش رسانه‌های وابسته به سپاه درباره انفجار مرگبار در صفادشت ملارد مطرح شد. بغداد هنوز عامل حمله ذی‌قار را معرفی نکرده و مقام‌های رسمی ایران نیز ادعای ترور در صفادشت را تایید نکرده‌اند.
@@ -212,7 +318,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-22 18:34:40
 
-<img src="https://cdn1.telesco.pe/file/Qeb57e585vKzvjiWFm4nRagMDvNH6j2R21E8b6FabC28fJGAOvHEqAtN1dQxUvhLu218BqAwtlyUxlDHuomL261n9Pj_6qmsWcX7KHUsXtAhlB0yfTGV3LJ_HsaJiGfl2SUPsezV17Qq43zZFw_z7qLw_vCd3J0sKK_w6wHrhb8svxWZ7Cz2lAymlCnlBs4P3jjwLaKv2usesteEBVsv-QWcn5eubWXl8SP51Mz3_Ac-eECRUSA43kMFZSnvbQKfCHGoO40LrE_YtRYcNtZwVGQeN0L66qeQSXpBsGNgUHNWhKWkPcSpOuybkuMEU5-tkYDc4lrtZ8upKvzz34vKXQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/QLV4Fa-N3xnY1IIH9Kv5dbVm8MBpR6_GY1p6Z2H9J1UAOZsn64iow5jtHLSe9GxcVBJn5df8CrQTbKQvRxZIRR8_dZPHXcCXol4HOg6Rb53QZU0jwc7MmSVptmAuE2tupE5hClPtUwt5dqXHl9XjSlPa84nTwIr7GysE6NwpyRdKILn3YX0VMpQXkbcd8yW7x55vvj1s0h32awfCOFBY4etm2Nvnnz5Ck8Wh79Y-mxoRkq4e9c1YgYjPZBrvv-1OWnL8Urh9-M_hOaXGTcxyUCDNv17SKqYEOI-eKTq_pg_ikYXHAR6aU6PuCTCL81A8agvbqhzlMYnnWRltC2FCpw.jpg" width="400"><br>
 
 قوه قضاییه جمهوری اسلامی در آذرماه دست‌کم ۶۵ نفر، از جمله یک زن را در زندان‌های ایران اعدام کرد.
 وب‌سایت حقوق بشری هرانا سه‌شنبه اول دی در تازه‌ترین گزارش ماهانه خود درباره وضعیت حقوق بشر در ایران نوشت در آذرماه علاوه بر اجرای احکام اعدام، دست‌کم ۱۷ مورد صدور حکم اعدام، از جمله برای یک کودک‌مجرم، ثبت شده است.
@@ -226,163 +332,6 @@ iranintl
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79537)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 06:48:20
-
-<img src="https://cdn4.telesco.pe/file/lGNqsypAdA8BZ0KXEC4lG5Wj0f9Ifh7nlcueBzBoha5LMHQB37T4hDYWCZAr7gF_wdJbiL-qLMUVp3jbeVnzV9pkDx8IHnVA5xcUbxtVN1nWAzAZiqLXwITTWs1oIU7NY63NyX_g0M0V2vONByfEKXRkt3jxi4Ha53AwXHdJx9NM2-BDQFUXoQgk-YCnnvZdpTEZ1Gkk2tMyYFGFqLwMaUCb9tPlvK_cZ3RlOn22aePRMejkpjutjfFms2MH-LM1C0CSlfCLDsovbMGPJRNRkn9yl5CaCsDC6RGTYxyHAcExHTUQq0ivZKCQninpY9oYhhIF7SEIk3t6nO8gSBd1lQ.jpg" width="400"><br>
-
-اکسیوس به نقل از سه منبع که مستقیما از موضوع اطلاع دارند گزارش داد رضا شهرابی فراهانی، فعال حوزه صنایع شیمیایی که یک‌شنبه در انفجاری در صفادشت در حومه تهران کشته شد، پروژه تسلیحات شیمیایی جمهوری اسلامی را هدایت می‌کرد.
-رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل شرکت صنایع شیمیایی پیمان پژوه سینا بود و مقام‌های جمهوری اسلامی او را «دانشمند» می‌خوانند.
-رسانه‌های ایران گزارش دادند بمبی هنگام عبور خودروی او منفجر شد و فراهانی و «راننده‌اش» در این انفجار کشته شدند. فرماندار شهرستان ملارد به رسانه‌های ایران گفت نتیجه تحقیقات نشان داده است فراهانی در حمله‌ای هدفمند کشته شده است.
-هنوز هیچ کشور یا سازمانی مسئولیت بمب‌گذاری منجر به کشته شدن رضا شهرابی فراهانی را نپذیرفته است، اما مفسران سیاسی جمهوری اسلامی اسرائیل را مظنون اصلی دانسته‌اند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79536)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 03:46:58
-
-<img src="https://cdn1.telesco.pe/file/CnHLf3dGQqKoMyfAxYT4oc6UpEc0-XHdt23mgBWOXU1_Kb16jqc8tzFAv4iFRelwsX1Yzn_4VcnQcgWV4POpaT5CCQ61-sxiqfVJK8AVFukJaBshEl_80wPyt5ahtl1BlQBILRbONI9PgPAHxJo0it-mGoR29RPv4rlS2TML9wVeVRthQAJh9CYG_OQcjzjCqAmNFf2NI4YivmsDLuSDIh7cHyNh_iMmtsunSsVnw3ya9QCk2qMx947ccmccW1-Dh9SsClKAUbSMHi00oAmN_QT8MNgIFfXfPxaxnhz21DY8gziqEMGNXXsNRGRhxos936uth-dUZobdl4R4mWShyQ.jpg" width="400"><br>
-
-کتائب حزب‌الله عراق، گروه شبه‌نظامی مورد حمایت جمهوری اسلامی، بامداد سه‌شنبه یکم دی اسامی چهار کشته حمله به خودرویی در استان ذی‌قار در جنوب عراق را اعلام کرد و آمریکا و اسرائیل را مسوول این حمله دانست.
-این گروه در بیانیه‌ای اسامی کشته‌شدگان را «ابوالمجتبی»، «مجتبی عظیمی»، «یوسف بورسه» و «مصطفی سراج» اعلام کرد.
-پیش‌تر سرکنسول جمهوری اسلامی در بصره از کشته شدن سه ایرانی در این حمله خبر داده بود. تسنیم، رسانه وابسته به سپاه پاسداران، نیز هم‌زمان با انتشار اسامی کشته‌شدگان، تصویری از سه نفر با لباس نظامی منتشر کرد.
-واشینگتن‌پست به نقل از یک مقام آمریکایی گزارش داده بود نیروهای آمریکا اعضای یک گروه شبه‌نظامی وابسته به جمهوری اسلامی را در نزدیکی ناصریه در جنوب عراق هدف قرار دادند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79535)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 02:40:15
-
-<img src="https://cdn4.telesco.pe/file/CmD6H8NzXlU2kcxfG1AyFInCwoAZNeIS3hf4XTPnnRNSETHjOYRcSgijXzj5u5NzNc1mJJexRUmbnGEzAvGaA1KzS685pOU9ld_x0v3N6E6SGFgIZt3_NOWqXeF0XN8MWxU0iLOu4vBN1IcmfvpUDCbCV-FKqm-CUbXrt_T3aGYMQiNhB2cNy9s3pTJchDH378YIr8ih0_Mnt4g5CWRdT9DNuFrtcc5qcOC-P35aUn9UIBt-pM_EuSQsQ-bkFlHfZXMYRWnkEII5yFIByB7iqu63auO62gYPKYZYrmXE1wzmACzkqtz0h-mq_TnJ5Lt_IzO4ktf_XvA0tJj1oqrAhA.jpg" width="400"><br>
-
-سپاه پاسداران بامداد سه‌شنبه اعلام کرد که نیروی هوافضای این نهاد موضع استقرار سامانه دفاع موشکی پاتریوت در پایگاه هوایی علی‌السالم کویت را با رمز «یا جواد الائمه ادرکنی» با موشک‌های زمین‌به‌زمین هدف قرار داده است.
-به گزارش روابط عمومی سپاه، در بیانیه‌ای آمده است که این حمله در پاسخ به «نقض حریم هوایی» ایران و «تجاوز ارتش آمریکا به مواضعی در منطقه جاسک» انجام شد.
-سپاه پاسداران با بیان اینکه حق پاسخ‌گویی «بدون محدود شدن به جغرافیای محل تجاوز» برای جمهوری اسلامی محفوظ است، افزود که هیچ مبدأ تجاوزی «بدون تعارف و مماشات، هدف پاسخ قاطع قرار خواهد گرفت.»
-@
-VahidOOnLine
-چندین ساعت پیش از حمله به کویت، فقط دو پیام از جاسک داشتم که از شنیده شدن صدای انفجار می‌گفتند.
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79534)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 01:16:36
-
-<img src="https://cdn1.telesco.pe/file/entmq2jlecLhuc4DXHjBilAW9xD-2Ksf-Xs87fFHgMhYMD-qtjZc111a2eopeP4_ICyx_v-7izUHbyIyxc6uA2MR9d6sJNgadfe8QTkaD1olCuob5G9mMQLIwnm1fEqvX5qumgGfaOE1SuCm683Mr4751-y_SeOyn473w5tc7RGeSlL9ZCla9C19hGCcDPyetWsriVH5uNaPkyeeYGNmTFQWIgU2iRpD8j4sxZ_AQHpm7ZBIuORE4Ta8zseMBXGfg9CWaloizJpMtX-fLngG73BgEXjfTJxI-17M9IG2fZ1bhh8aS6vlYRu40GmYRYAo6UcXi13zy8U9dQPNLWfFkg.jpg" width="400"><br>
-
-هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت
-آپدیت:
-ستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.
-این نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.
-@
-VahidOnLive
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79533)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 21:24:50
-
-<img src="https://cdn1.telesco.pe/file/Siuc-wjygwEknxLZRy5UEvW5lKysWubftS-FSZeSZRPiLY2urbLc7SLVdV9fLTe82YwsR6WU-XgjEgNZYNze8NnfaZwf6ElT7L8-7-fFVo01Zc6ov3fbRb1RxSKa8QCOqOVrgxP4QVlcgTtCmvIlskuyZ115y3_IYT5riHXS7KESkgAY5Olb09r7Z6dXlPdB-RXN9Gf2Oc1P7IBmvbUneqge11CW492GOy2ROLDU9yR1PxHXjns9fj8QFTOGpRK3ZKgFg4v-sj9XnJLJXKM0dWjyRulDVOI55OqYae441V9e_VpFl-CgA64E2zNHvUKHbjRn6uvkHg6Fhc0CH_fp_A.jpg" width="400"><br>
-
-'حمله به خودرو در عراق که چهار کشته بر جا گذاشت کار آمریکا بود'
-شبکه آی۲۴نیوز دوشنبه ۳۰ آذر به نقل از یک مقام آمریکایی گزارش داد آمریکا عامل انفجاری در عراق بود که در آن چهار نفر، از جمله دو ایرانی، کشته شدند.
-VahidOnLive
-سرکنسول جمهوری اسلامی در بصره: سه ایرانی در پی انفجار خودرو در جنوب عراق کشته شدند
-الجزیره دوشنبه ۳۰ آذر به نقل از سرکنسول جمهوری اسلامی در بصره گزارش داد سه ایرانی بر اثر جراحات ناشی از انفجار یک خودرو در منطقه بطحاء در استان ذی‌قار در جنوب عراق کشته شدند.
-پیش‌تر یکی از فرماندهان کتائب حزب‌الله عراق گفته بود دو نفر از چهار کشته حمله به خودرو در جاده بغداد به بصره ایرانی بودند.
-اما مدیر دفتر شبکه المیادین در بغداد شمار ایرانیان کشته‌شده را سه نفر اعلام کرده بود.
-@
-VahidOnLive
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79532)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 19:52:29
-
-
-
-ویدیوهای منتشر شده در شامگاه دوشنبه ۳۰ آذر ۱۴۰۵، از حمله پهپادی به یک خودرو در عراق حکایت دارند.
-منابع عراقی به شبکه الجزیره گفتند در  این حمله در بزرگراه بغداد به بصره در استان ذی‌قار عراق، چهار نفر از جمله دو نیروی جمهوری اسلامی کشته شدند.
-خبرنگار اسکای‌نیوز عربی هم از انتشار گزارش‌هایی درباره هدف قرار گرفتن یک مقام ایرانی در حمله به خودرویی در جاده بین‌المللی بغداد به بصره خبر داد.
-با این حال، هویت کشته‌شدگان و جزییات مربوط به گزارش هدف قرار گرفتن یک مقام ایرانی هنوز مشخص نشده است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79531)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 19:48:03
-
-<img src="https://cdn4.telesco.pe/file/hf-6hhsYSbF1nOcH1ipOAuryDvzwswxCKWF4c2wBO7pgEtUv5HY-VxTrJ1aJUwSSPL8DFTQvbIj29XVchrSsJQZBYd7193qozXtTDcDO9yZwRKMykuAprFHGH8eMtxi7qwBxbiJyYuH9GOnZYrYMvHqCHloBa5FLqEp48BsACrFfvtErJuBHhBdoODI0DvrBNFpPcLkEe-A0o9PD3LzmbR5z3E0Op4_cXRG45ZJd8Ia7toynE2VlXXjWmgiqVd6o-zQeA3rDiuHHcQ_YmC1mqkKP6CEDd2ow9UR2PxpK3NbB94N5UOKOU_TOktJhaPoGXrrcmI37_bF7QopWkffclA.jpg" width="400"><br>
-
-حکم اعدام سعید رمضان‌پور (رمضانی‌پور) و اسماعیل دولت‌آبادی‌نژاد، دو تن از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴ که در زندان وکیل‌آباد مشهد محبوس هستند، در دیوان عالی کشور تایید شد.
-به گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، دیوان عالی کشور اخیرا حکم اعدام این دو زندانی را تایید کرده است.
-سعید رمضان‌پور و اسماعیل دولت‌آبادی‌نژاد پیش‌تر در شعبه اول دادگاه انقلاب مشهد به ریاست قاضی غلامرضا اکبری، با اتهاماتی از جمله «اقدام علیه امنیت کشور» و «تخریب اموال عمومی» به اعدام محکوم شده بودند.
-این دو نفر در پرونده‌ای مشترک با ابراهیم دولت‌آبادی‌نژاد، مهدی رسولی و محمدرضا میری محاکمه شدند. سه متهم دیگر این پرونده که از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴ بودند، در اردیبهشت‌ماه سال جاری اعدام شدند.
-اسماعیل دولت‌آبادی‌نژاد برادر و سعید رمضان‌پور (رمضانی‌پور) برادر همسر ابراهیم دولت‌آبادی‌نژاد هستند.
-نیروهای امنیتی این دو شهروند را در جریان اعتراضات سراسری دی‌ماه ۱۴۰۴ بازداشت کردند. آن‌ها همچنان در زندان وکیل‌آباد مشهد نگهداری می‌شوند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79530)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-21 18:35:42
-
-<img src="https://cdn1.telesco.pe/file/YQJ9mscfh59Ngcs2cetiW31PLgmNEsLirKz5i6s9cFaKaDD1cPrNQWmikPsHpMT5k2gYIoMh-stzF6WfWJfhUT-aVK-xZxE8NFmJO99jpBI11MqrbCg8yGDpDR9CGc9cNgY_v6I4MH-3Hd7jmS3s1Y0_np99KNDO8dfbvZafDwfV5QZYpMXRbE9s5PZAZ4GAZeG68jZ6QaMTajSz7N4XDtz0zxP7--z50dXwetlpcni0hvGtLlJrYMmwpXE-xfmFHkwW-t03exEtHkngEJOu9pXSxuMPvEmJuqCL4TQqhDM5ngf6HpGD62YB7GQdIonOIzErnVUVP3X0TD-4IFbYLA.jpg" width="400"><br>
-
-صابرین‌نیوز، نزدیک به نیروی قدس سپاه پاسداران، هویت یکی از کشته‌شدگان انفجار صفادشت ملارد را رضا شهرابی فراهانی، پژوهشگر، مخترع و مدیرعامل شرکت «صنایع شیمیایی پیمان‌پژوه سینا» و فعال در حوزه نفت، گاز، پتروشیمی و صنایع شیمیایی اعلام کرد.
-پیش از این برخی رسانه‌ها فرشاد لاهوتی، متخصص تجهیزات بی‌سیم، و حسین شهرابی فراهانی، مهندس هوافضا و مدیر پروژه‌های ماهواره‌ای فجر و امید، را دو جان‌باخته این انفجار معرفی کرده بودند.
-لاهوتی خبر مرگ خود را تکذیب کرد و روابط عمومی مجموعه «امیدفضا» نیز اعلام کرد حسین شهرابی فراهانی هنگام وقوع حادثه در محل نبوده است.
-تا زمان تنظیم این خبر، مقام‌های رسمی جمهوری اسلامی درباره علت حادثه و هویت کشته‌شدگان اظهارنظری نکرده‌اند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79529)
 
 ---
 
