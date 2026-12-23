@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-23 19:38:24 </h5>
+<h5> 🟢 Updated at: 2026-12-24 01:13:26 </h5>
 </div>
 
 
@@ -195,7 +195,7 @@ axios
 
 ###### 🔵 Post time: 2026-12-22 21:46:37
 
-<img src="https://cdn1.telesco.pe/file/G4FJfUJMrYX88hhVZJnZq9HBxatn1M4B7hk9zKAIBS4xUP0gBnrHmgExUZvoSHyUJam3xWOmJQscqPaGDYg2aMQCMahHTggjaRXtbqtfBS6aO6Kpftgur4mbkDoOKTsgofCIZqxvtS-AlhIjDmjOc-tHIGXOf1x8tO9SripUaJsXXGl6GTaOtNNytxsTAquxv1x6lYETCy6tRxrMD4-P3SPAgFkyqeIEHIzhmRnJu5v1c31ukZ2CjsNQowqn5wVSNo-27bK65OI9ZllHanh3CU9zKAtPwQwlT0aTSP9PftDWCPnjaJLNcbBZhzoaShP2OcuIIEwhxvib554Lemgl-w.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/BwuBSbtqGam_SF0lcUiiS9EKbO8CJK18VzNMMNwfwz9aydv8MeOyxbnsU7QXJv2rvnVglVaQWHWBC-7_H8LmriKjeP_2DahCb7hR-gPW1v4scaTkBQwoV28EHGQHYnvlqsywQ0mDa98Bc24mKRcOqE9UXyYw3SmQO03atNjN_NYoR_FX2GGh4tD-rRPdeV9tfO2xmJhDADqcU2yeG9NW4opUIcBrjKKJS3hr435qCOCHQKV-htLMnggEPt8M9a5EJcRooMNPyTKogbcFHce5lyBdoV567ek54roms-iv6bXOylk_izSGoAY-klzw5MDaI3uV2IzQqoTvzQWstoNPXg.jpg" width="400"><br>
 
 پست ترامپ ترجمه ماشین:
 نیویورک تایمز باز هم مقاله‌ای نوشته تا پیروزی‌های پرشمارم را کوچک جلوه دهد، از جمله گرینلند که عملاً آن را به قیمت صفر دلار خریده‌ایم، به‌جای ۱۰ تریلیون دلاری که بعضی‌ها می‌گویند ارزشش را دارد، یا ونزوئلا که یک پیروزی کامل و تمام‌عیار بود و جنگش تا حالا بیست برابر هزینه‌اش را برگردانده است.
@@ -234,7 +234,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 19:42:02
 
-<img src="https://cdn4.telesco.pe/file/jIf94YjmAzMaJQ0pZOO0tbTaJ3NjSjiwn_6VFjrLCl1OV2dc1h8u91f8HlnTrlVDT6_KeZSjHE5SB7agahQAYicbMJYfb3EB7-jGSWk0QRCiD-UEYFuL-MxCLvnhzcdphtuLkhDajTB8nyu58lShIQ5P9eJy86DqNeXOr9JmEiriPd7sFZTWDLBlaA6eGmD6MHVZN8jYQopdiUTOWiT5wk_XsNua-o9IpWxz9NMVRBthmZFyUUIg_YwcFwg7yGysejGCXlkr-wHjS0Aks8iS2pemUM__rx6hd-Av4-EKAr8DKIFxvtQaANtGf-k9-fvvQiVXVyp_755b5_bh3Pfgpw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/mSCvWHFVB-_OyXk9IoU-Bo_HFL8WVcvLdNuj7xIPSj9YdTUUWsmu8oqKQ7kjZwLhd3mIqA04J33wd6EpkKpEKEKEikPsN_s0AmRylOSftg6_ZlDFPDTS7HAZYZLQBc7m2Hs5WYQJpvHEJM0VCu3U6oy7BM2uJFs65n4pm8XeeUVFmImd4YP4KbFDv8MV8G6LY9P4_OjM01zOJrmrrqm4Ebqg2jT-U_b-Ss3SoKmdO8XMdIJkv7DazrKp_XS97qFDCohpZRUCXtvwoHylzvSyN_IikTwDvdTLgEYz3bQGi3A1QwS8Bpp-M3jQi1LL1uo1FrLCbmZcWefbI4TunPP21w.jpg" width="400"><br>
 
 مرکز عملیات تجارت دریایی بریتانیا روز سه‌شنبه اول دی‌ماه از اصابت پرتابه‌های ناشناس به سه کشتی در نزدیکی بندر فاو عراق، بندر خورفکان امارات متحده عربی و پایانه نفتی جازان عربستان سعودی خبر داد.
 به گزارش خبرگزاری رویترز، حمله به کشتی حامل گاز طبیعی مایع در آب‌های امارات موجب آتش‌سوزی شد که مهار شده است. در حمله به نفتکش در نزدیکی بندر فاو عراق نیز تلفات جانی یا آسیب زیست‌محیطی گزارش نشده است.
