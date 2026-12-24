@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-24 01:13:26 </h5>
+<h5> 🟢 Updated at: 2026-12-24 05:34:30 </h5>
 </div>
 
 
@@ -234,7 +234,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 19:42:02
 
-<img src="https://cdn4.telesco.pe/file/mSCvWHFVB-_OyXk9IoU-Bo_HFL8WVcvLdNuj7xIPSj9YdTUUWsmu8oqKQ7kjZwLhd3mIqA04J33wd6EpkKpEKEKEikPsN_s0AmRylOSftg6_ZlDFPDTS7HAZYZLQBc7m2Hs5WYQJpvHEJM0VCu3U6oy7BM2uJFs65n4pm8XeeUVFmImd4YP4KbFDv8MV8G6LY9P4_OjM01zOJrmrrqm4Ebqg2jT-U_b-Ss3SoKmdO8XMdIJkv7DazrKp_XS97qFDCohpZRUCXtvwoHylzvSyN_IikTwDvdTLgEYz3bQGi3A1QwS8Bpp-M3jQi1LL1uo1FrLCbmZcWefbI4TunPP21w.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Oriq1KyD5OHEVkJGALiKgjLtKB-bxVvblLQtEWNzwBzyP4V0umkZaFmjHK8OHONyCNGrpALpsHd4EjGC3y6ZDBPmmuRx-QlrX-amb1JK5as0wBtuWFjy-QDAhjZLNQU1ThmasMlsMdDoQf-IC_DrvnCI-XHEFXNrcPHbT4WjP4irR60mcBEFV0CRJx20f9jc4AxlOpZwKokHQOQUfAGOPOoUdeNqUJP9iHs3zOASu3KlJbqNSWV8eBVNyPaOv1snmMLseXHLKncqAOiVcLOC6nRHJLutnByBPhUUpeQid8tAjpRlxEYUVwdBH0tocLKmIHxF6Yzm_ZlGKHUvKHIS3A.jpg" width="400"><br>
 
 مرکز عملیات تجارت دریایی بریتانیا روز سه‌شنبه اول دی‌ماه از اصابت پرتابه‌های ناشناس به سه کشتی در نزدیکی بندر فاو عراق، بندر خورفکان امارات متحده عربی و پایانه نفتی جازان عربستان سعودی خبر داد.
 به گزارش خبرگزاری رویترز، حمله به کشتی حامل گاز طبیعی مایع در آب‌های امارات موجب آتش‌سوزی شد که مهار شده است. در حمله به نفتکش در نزدیکی بندر فاو عراق نیز تلفات جانی یا آسیب زیست‌محیطی گزارش نشده است.
