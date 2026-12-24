@@ -3,13 +3,87 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-24 13:09:43 </h5>
+<h5> 🟢 Updated at: 2026-12-24 20:26:11 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-24 18:13:17
+
+
+
+یک کاسب بازار با انتشار ویدیویی کوتاه قیمت برخی کالاهای ضروری و مورد نیاز شهروندان را دربازه زمانی فروردین ۱۴۰۵ تا دی‌ماه مقایسه کرده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79567)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-24 18:07:49
+
+<img src="https://cdn4.telesco.pe/file/UCMZ7NxJEZObPH4ZqqPZCuHBuvfirEShet_s03hKGSJ3GfuVdrb43ainf9GekX3FOGNlbB2muZw5Lho65NJUk_BS1Ofc2rWL6XaTCSU0T9CcZLl8UMgh3ZY6iar_JHENdyXOwuZBbZxRpEOmxtMVDD3w88SIeWpAMeckZOi4Tr54w4SVS_ocpyxGip4jwhAQszP2xa9lPzFBke2407ES2WP6SqqWPx0-rgclhavazPdQHLAzxlXGaIahIDbnYhgg9mEHa8SJDicmQIyhcOkN_FIDQqcysPHvIMwXR6Pu_SbWTL_g0ZEZCB5ri2-zR0v7GL2hiVk_-1FzSjjqqffwRw.jpg" width="400"><br>
+
+امانوئل مکرون، رئیس‌جمهوری فرانسه، در پیامی در شبکه اجتماعی ایکس اعلام کرد که با مسعود پزشکیان، رئیس‌جمهوری اسلامی ایران، گفت‌وگو کرده و «شدیدترین محکومیت» پاریس را نسبت به «اقدامات خصمانه ایران علیه فرانسه» به او ابلاغ کرده است. مکرون تأکید کرد که این اقدامات ابتدایی‌ترین قواعد حاکم بر روابط میان دولت‌ها را نقض می‌کند و باید فوراً متوقف شود.
+رئیس‌جمهوری فرانسه در این گفت‌وگو همچنین بر پایبندی پاریس به ادامه مذاکرات با میانجی‌گری بازیگران منطقه‌ای برای دستیابی به یک راه‌حل پایدار جهت پایان دادن به بحران خاورمیانه، به سود تمام ملت‌های منطقه از جمله مردم ایران، تأکید کرد.
+مکرون تصریح کرد که چنین راه‌حلی باید به‌طور مشخص شامل «احیای کامل آزادی کشتیرانی در تنگه هرمز»، «ازسرگیری بازرسی‌های آژانس بین‌المللی انرژی اتمی برای اطمینان از این‌که ایران هرگز به سلاح هسته‌ای دست نخواهد یافت» و «ایجاد یک چارچوب امنیتی منطقه‌ای برای صلح و امنیت همگان» باشد. او افزود فرانسه آماده است نقش کامل خود را در این تلاش ایفا کند.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79566)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-24 18:07:26
+
+<img src="https://cdn4.telesco.pe/file/siBkul5u-YSkVZ4l89hSCQgJNTEP1E5V9iffgcN-dDyLSqwYjac5mKdIKapvAkwFQyafNkbiEET0H3y6hd7gp1FG9reLI9jdt7cdZu5HkEBkq4zupo4BuFqSTXugr-t57p6PlWLfv3mYzHf72D6DRw8YbbFwAzQNYCvH12o3RAblThyAmu-kfojs58rZPVjnwLfJW-phwCixijys2d3moZoK1k0VxST_KVvyBXBSJpTXNpe5OVvWIHjBMGOVCYPwPfhqAk9kjfZUvqt2guhDTC4ybqbjXMpGSpMNPi-2VnWZuue816UuQTw5GbTeXc_jrONEhLqjVd2P7fZgPF0IGw.jpg" width="400"><br>
+
+شهریار شمس، فعال دانشجویی و دانشجوی اخراجی ِدانشگاه آزاد تهران شمال، روز چهارشنبه، دوم دی‌ماه، در حساب کاربری خود در شبکه اجتماعی ایکس اعلام کرد که بابت پنج اتهام در مجموع به ۴۳ سال حبس محکوم شده است.
+بر اساس تصویر دادنامه‌ای که او بخشی از آن را منتشر کرده، در صورت تأیید این حکم، بالاترین مجازات یعنی ۲۰ سال حبس برای او قابل اجرا خواهد بود.
+«انتشار اخبار کذب»، ارسال فیلم، عکس و اطلاعات به رسانه‌های خارج از ایران در زمان جنگ ۴۰ روزه، اجتماع و تبانی علیه امنیت داخلی، استفاده از تجهیزات استارلینک و تبلیغ علیه نظام از جمله اتهام‌های اوست.
+شهریار شمس، ۲۷ ساله، ۱۹ مردادماه سال جاری بازداشت و پس از حدود چهار ماه، با وثیقه ۲۰ میلیارد تومانی به طور موقت آزاد شد.
+او در پیام خود نوشته است که به این حکم اعتراض کرده است.
+این فعال دانشجویی پیشتر در جریان اعتراضات سراسری «زن، زندگی، آزادی» در سال ۱۴۰۱ نیز دو بار بازداشت شده بود.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79565)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-24 18:07:06
+
+<img src="https://cdn1.telesco.pe/file/bb-qGyqJc7-lLFADznb8fgQCr3fnZPetsKI2ZdCD9yIzqiz7_6Fn2f5WZ1cHyAkIOCqUFcf1u6rZRzlIskgfQq12VZhIbR3c_SiWSJJcbsAZAzdnyokGAUGgEQBNk1LAMTXg_V6o_ZvPS0O7A3TNRb9c6-X_awKVb5m6SjYmD57bazPn-wosxriw7D8_V0ynuSxE1oWbHrToXIukXD8j2Vtl987mMoNkoBi49mdDD3Rkys5DTCp4CKU-eJG3XWGXOfKAmGFiVXfDetB_JH5_oARmPJxuHYJFKCzRk_cMugKuRZXy_29Y0-z_0vQ2uM3CFT6fSuiHflQ2wR_4ogAvlg.jpg" width="400"><br>
+
+دادگاه انقلاب اصفهان «امیرحسین طغیانی»، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، را به اتهام «محاربه» به اعدام محکوم کرد. طغیانی در زندان دستگرد اصفهان محبوس است.
+خبرگزاری هرانا پنجشنبه سوم دی‌ماه ۱۴۰۵ به نقل از یک منبع مطلع نزدیک به خانواده طغیانی از صدور این حکم خبر داد. جزئیات اتهام‌ها و مصادیق آن‌ها همچنان در دست بررسی است.
+امیرحسین طغیانی و پدرش، «محمدمهدی‌ طغیانی»، در بهمن‌ماه ۱۴۰۴ در ارتباط با اعتراضات دی‌ماه در زرین‌شهر اصفهان بازداشت و پس از مدتی به زندان دستگرد منتقل شدند.
+رسانه‌های حقوق بشری پیش‌تر گزارش داده بودند که دادگاه انقلاب محمدمهدی‌ طغیانی را به اتهام‌هایی از جمله «اقدام علیه امنیت ملی و تشکیل گروه به قصد براندازی» به ۲۱ سال حبس محکوم کرده است. نیروهای امنیتی پدر را از روی تصاویر پهپادی اعتراضات شناسایی و مدتی بعد بازداشت کردند.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79564)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-23 17:27:40
 
-<img src="https://cdn1.telesco.pe/file/BuhnpeI51qmvP74j5glrGcaBTGPOoZOOU8UHaTsVZgGtOfx4MutxfEp3TPRnfA0d-tHEMhznOlW8huS3WCAJT0tqBDIjKLxdR6Q4JUry33vUcD4gQXQ-P0y6i6RFE33pv9A9s87mF2cwOWsgsU6cR002Q1pPmjvsDbk-Qsaw6LEqh2QZt5RFCw1RQYSE4-keweBRY-tWSZfNVu-CHgBgZV2Z80LyiSygslZZPdADOrb1G-3JvdNx3tJj5rlhYCMQJ2l0HiSNx9oz0zDNKPUK7AuXVSKGyss-4FzC9z88bGiLoXt9Mr8VZqTDEGRKyURlJVZgOVOXsaQrOwzs2B1zGA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/BJatW-_uiVHv1n_W7U3S8_OVJqsJsNPfOL5cnav0SGfK0X2KKNnA0NQiyNEkw-1bhXj-YQx0VlA90nD4OEnGerXKM8azGhl4sVMFYHK7EleMhj9a9umskxsszAveCcChjyfbpX3CtxRYiFxHM70dEXML3VxfkpjQhLaukQ0f1KGi0IGVF0dqVZsgPPJo1doDroNorOAJ1B3pEue4BnBxMvxBnFeX5VPH3qtJ4gO7rAq5uB-N0FCULZsHrNZOGJsH6-v-jYaYpS2m10NjGFM2SE-aLJodq0cSwXkD5H8DhZ-GsGm3n_y4B3n_p1ZkbQVUIHGlKm1NcodpY1Va92QgpQ.jpg" width="400"><br>
 
 تاکر کارلسون، مجری محافظه‌کار آمریکایی، در شبکه اجتماعی ایکس مدعی شد پیت هگست، وزیر دفاع آمریکا، در نشست مارالاگو با گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار حمله به زیرساخت‌های غیرنظامی انرژی ایران طی ۱۰ روز آینده شده است. به ادعای کارلسون، مارکو روبیو تنها مقام حاضر در نشست بود که ظاهرا از این پیشنهاد حمایت کرد.
 پیت هگست در واکنش به این اظهارات، ادعای کارلسون را «کاملا دروغ» و «تلاشی شرم‌آور برای بدنام کردن» خود و همسرش خواند. دونالد ترامپ نیز پس از دیدار با آیزنکوت اعلام کرد که در حال حاضر برنامه فوری برای عملیات نظامی جدید علیه ایران وجود ندارد.
@@ -51,7 +125,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:21:40
 
-<img src="https://cdn4.telesco.pe/file/YvjhVv_JcabqrSZ-FBYpsSKGOvp5fCEMVSasdKngDxp_nkZhYMJywn8OeCglQy0EVAEdwGa2ziJJWM0yVWhwJwXnkf5Chx7Lc_Y38MrOdwBS_2Tp-hI2oHa1rS0sXrTIBgdvH9PcCDq26vwmPx626hTr4EzIlwZswFluIB_pGyVxGaaxNmd--pN8ljBZ8_Pu-xnELH_Ecbwry5GSkhWut4-zDu8TCbODtoKPIw7KEdV8ZC95ALEet7_raZ8jTsaNrVNBA4mJf9CHylSXTQE8UOm-JQJevdye67WRwgEqTgKhn3L1jKPsWnfNRxXwq60ZLPdTNlZhhORcs1xwTLsGOA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/k7B2f8i8UEQMBqf-8RYFiREPrZve1VnjfDD9J9_Y--xfuFiXcJjE1H3GIT36E5M4iBZZVJBpUNyMsOS9OxIQO302CsdngkzpZjG8KAXEZGXFD8DVdnA1CX1NuA4t3CgA3M5hPPqT8qodoEBtl3WdOW7Gy_lX1zqwmu_7lcI0WD41hWm0m9E4aDtbtFqBXD49gkBZ5UaKB7vz3yA2peynUhkuqZHXrZxr66dM1q25xiq0ot1hl1cTitKBjOX2IE9LcqfhYyMecGGOzaPt06cMxm9BdebQE55VgUR55aWUVAFpdw8-64_Q8xrcGnnQNsnbqUm6VP4FUjyg8px8-8Q7jw.jpg" width="400"><br>
 
 روزنامه نیویورک‌تایمز گزارش داد که نهادهای اطلاعاتی آمریکا در بررسی پهپادهای ساخت ایران که امسال در حملات به نیروهای آمریکایی در خاورمیانه به کار گرفته شده‌اند، تراشه‌های پیشرفته شرکت آمریکایی انویدیا را کشف کرده‌اند.
 این روزنامه روز سه‌شنبه اول دی‌ماه به نقل از مقام‌های دفاعی آمریکا و کشورهای متحد آن نوشت که ایران به‌رغم ممنوعیت فروش تراشه‌های آمریکایی به این کشور از سال ۱۹۹۵، این قطعات را از طریق شبکه‌ای از واسطه‌ها در جنوب شرق آسیا و چین به دست آورده است.
@@ -71,7 +145,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:18:51
 
-<img src="https://cdn1.telesco.pe/file/eyYLtm5JiNPVaQ9I-wZxIldHn5KiM4t2RWr13gTojXaO_IF_81ntCYo1yvjDqU8C6nR3XWUhSEyXGmtF718ODFpUv2saabqMTazG-LkCL39LBjn4oqWcU1szO_tWr2GiqU5K3CEtdxZawcdBEPb4x9BUj-QWk0p4zsvkMgO4JuFUjg9D1m-aVDVdZQoARTi23N5dQg0v63HXmHG8dwTpsIKcag4qKeOcFC_TtUX5cCYjdDUsydcQafx-vg9N2VlnFSjMnNkNUqbpBcJ0AA29qjoBh8am93wU_fha-iDhduc2iCf2_40EM-k91ocf3QeQUD-x5sDJhNFQEgPf-mlbAw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/obVZB3WRqNbWwHn_7z7YaWPjyylDvygEEQgulu9hxfydeeI_lUXx24CVCcyGQZ1gaqosWIxyUkBOCHFi39KGP4FJUZ67kDUI-cGyY2DM7tb0C3KjsQ_3V-6z5TYqhiWMZ7jCwOygJFWF3Yy4PA25VT7IWJPYfMfzO8F10BUxTotKQMUSbguELApIN9EuMl8oiJYVpUSNYrlryFF2ECO3gE8-qRlTo_WMZHH7EufEnDoc0GqqfhkUtuqXqiwPw3FFpbILZz9Gd6f5wvH1OxbqQ1AosdvIb7qNG5CAyNB44vmbXeQ-EmgG_of4P_LzkNLm2-qX15OKXpuTPr-pNRsviQ.jpg" width="400"><br>
 
 «غزل تقی‌پور»، خواهر دادخواه «معین تقی‌پور»، از کشته‌شدگان اعتراضات دی ماه ۱۴۰۴ بازداشت شد.
 در حساب اینستاگرام غزل تقی‌پور از بازداشت او به‌دست سپاه پاسداران و توقیف حسابش، یک بنر با لوگوی سپاه پاسداران منتشر شده است.
@@ -95,7 +169,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:16:38
 
-<img src="https://cdn4.telesco.pe/file/SwZbQCntOp0zY1t1-vdsF1LKNBQKNhkE0vtSCK60ECBOigrWDTFFpl93DFvP6UQonmPQjUUS4Rp366p9oAb5i6q7pmD5SCZTGBkKTC5ueOroT6Bcccy1wOv7qJxh8Dz-M_CKPPu2gmdxc98qeCbDIqmcCALrh2ZNUlxcuHe_C7iZwrjgQAVnceubC9zj_FeAD5pFK9bF3A-ySAsNblJlhfrp-HHiGLV4uMs6Itm7Ktx4QShBJtg8nD9J8nqSBA3W9y4uK9Vk-F-ziuCpa1LjHM-AfKBuS0J1Vq-41pPBdBik6bxW0qyT0cLtZMQAQc1wip7CA8uDgRW-Qz8oyapnQA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/uQEbch6tZf96bdiMxMqPlbB0Tmby1o0E9BdqMRV14TYYZDietZj_q6fpiYK6viKDKqbanGnpG0mYUJPWupvNPTtxzOMGFl0V_Vv4Jc0O-i6o4pGpTwr92RvhAAlHQcA6fGHeSS0isz9CoU2u7aZQFKU4JnPdhcT_3JesLb6-pUHymmHf5fUSnL2XvYB-PHy2NL2AO53fO7BSsNsT_zSeBY35OnHRnXI64N0X3Ywa3Fkx4uJ6sdRXRWo5bVIMdGS_PhMUOouxEB2ZvI611kPlW08DRmH1Az6LS3I6XdCEekftxb3A1109NpCqIkq7-78zYgbIcST6sdjpldffP1x07Q.jpg" width="400"><br>
 
 «حمیدرضا وصالی»، پزشک و فعال سیاسی، اعلام کرد که دیوان عالی کشور حکم اعدام برادرش، «امیرعلی وصالی»، را تایید کرده است. او در شبکه اجتماعی ایکس
 هشدار
@@ -247,91 +321,6 @@ VahidHeadline
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79541)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 18:41:39
-
-<img src="https://cdn4.telesco.pe/file/VDOjMqTIjQIs6DZgVcFaZ1zyzuk4bCdwpubdtMuF_tp8cVUEIiDbWFRPBR-DAOPKbqPE0qdfOJRVSwvERqY0UhbioEnPI9qb3l6J5z0RRG2nLiybNj6Do4fa-BmydDtCJBSO2it3acOtaHn7cWOFBVB-aQYNH--j5YFvnVI-tZqCq428M7Ac_wCvdp1R6PbadrP8dnPkEPFv84pWLVfqnztiZD6-oIa8CRgsvtcMmr1KWXWtTXSFgr1_tTASrxNSRRnqJhKVz1Pl7ZX8e6MWtMcd0KiVAASeMl2henXSiPjqHsOpyK6AJyb5rRD5Ngop5dIu0SwsCHtN9chVh3X7fQ.jpg" width="400"><br>
-
-نایجل فاراژ، رهبر حزب راست‌گرای «اصلاح بریتانیا» روز دوشنبه ۳۰ آذرماه با انتشار پیامی در اکس و با انتقاد شدید از سیاست‌های مهاجراتی دو حزب «کارگر» و «محافظه‌کار»، وعده داد که در صورت به قدرت رسیدن، فهرست قرمز صدور روادید برای کشورهایی با بالاترین نرخ جرایم، تشکیل خواهد داد و اتباع ایران و افغانستان هم در این فهرست خواهند بود.
-فاراژ در این پیام نوشت: «سیاست‌های مرزهای باز احزاب کارگر و محافظه‌کار، وضعیت اضطراری جرایم مهاجران را در بریتانیا به وجود آورده است. دولت حزب «اصلاح»، یک «فهرست قرمز» ایجاد خواهد کرد که صدور ویزا برای اتباع کشورهایی را که بالاترین نرخ جرم و جنایت را دارند، ممنوع می‌کند.»
-این فهرست شامل کشورهایی مانند سومالی، عراق، ایران، آلبانی و افغانستان خواهد بود.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79540)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 18:39:27
-
-<img src="https://cdn4.telesco.pe/file/bfCyhLzodr2culkQ7JjP-X-9WETSKFWY3uoSH3D7DtZqcq2NZmfNB9muiZg0zwKqFfGfTX08-UD5voz7cuj47oY4qXXipbaVnpeTmLdvsaznRw2SUQAJhc_G9Ii12DLK_nq7ahannW_ENLLF5DRBr6Rq8T9QNwejYjm_h33jSji3SbQqjuDRWJdBslzb2JUrIhiKKHZpytE4VZzd9J0CxYf83vgo4Uqt17U7tiA6Pf1ANp_C7t18comufzcjnDnORuhAgnQO-2RQkIpTtUEhl5hSXDqDgXOFOuSQrNNIqqLPyjXcEqKVEvogwnGLTBJrKUd3myFfQxa7600nFZExTA.jpg" width="400"><br>
-
-«محسن رضایی»، دبیر شورای عالی امنیت ملی جمهوری اسلامی، در واکنش به آنچه «ترورهای عجولانه» خواند، در حساب کاربری‌اش در شبکه اجتماعی ایکس نوشت که «انتقامی دردناک» در انتظار عاملان آن‌هاست. او مدعی شد که دشمنان جمهوری اسلامی پس از شکست در میدان نبرد و ناکامی در محاصره اقتصادی ایران به ترور روی آورده‌اند.
-اظهارات محسن رضایی پس از انتشار خبر کشته‌شدن سه  سپاهی در حمله پهپادی در استان ذی‌قار عراق و گزارش رسانه‌های وابسته به سپاه درباره انفجار مرگبار در صفادشت ملارد مطرح شد. بغداد هنوز عامل حمله ذی‌قار را معرفی نکرده و مقام‌های رسمی ایران نیز ادعای ترور در صفادشت را تایید نکرده‌اند.
-@
-VahidHeadline
-ایرنا در این گزارش آورده است که مصطفی مجید سجیرات، عضو سپاه استان خوزستان بود. ساعاتی پیش خبرگزاری ایسنا گزارش کرده بود که یوسف پرسه، عضو سپاه استان گیلان بوده است.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79539)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 18:37:46
-
-<img src="https://cdn1.telesco.pe/file/NZSMyIY0ZtjJSNCzX6s2_-_ZZVwVBBboJJ13NNh87TvUweBopV9iQ2USoe5xZDbK-epZgNDG8JAo0qS7u35YcpKc7CjJEC4y_7E5Z6VSDGyRMTBAiGNqtlx7IKfq9SD7zhKGup3cCDrgTkMhErXHO77Y56HIBiALPAL8d5l5kDatnpe0O3oT4HfLY3qe6hbIB_Hrji2qV7BWBXj6CEnwFhez-phzMA2hnmmk1H9vdBwT4bHSzYVz7CxVVKscGkMDkhMNUr2jOYJRLmhnds16gQpxJmKYr61Ov2j95QeEWcVYD4bR_VaC3yEq3W2QotN3IIazHTyPzCUXEWz4dSUw9Q.jpg" width="400"><br>
-
-بررسی اسناد بودجه ایران نشان می‌دهد که چگونه نهادهای نظامی جمهوری اسلامی به سهامدار اصلی نفت کشور تبدیل شده‌اند.
-دولت ابتدا برای تامین بخشی از اعتبارات نظامی به نیروهای مسلح نفت خام تحویل می‌داد.
-این رویه در سال‌های بعد گسترش یافت و در بودجه ۱۴۰۵، سهم نیروهای مسلح به سه‌چهارم نفتی رسید که پس از کسر سهم شرکت ملی نفت و صندوق توسعه ملی برای بودجه در نظر گرفته شده است.
-فکت‌نامه در گزارشی که ۳۰ آذر منتشر شد، ارزش نفت خام اختصاص‌یافته به نیروهای مسلح در قوانین بودجه سال‌های ۱۴۰۰ تا ۱۴۰۵ را ۳۵ میلیارد دلار برآورد کرده است. این سهمیه در کنار ردیف‌های اصلی بودجه سپاه، ارتش و دیگر نهادهای نظامی به آن‌ها اختصاص یافته است.
-@
-factnameh
-با احتساب سهمیه نفت خام، ارزش مجموع اعتبارات نظامی در این شش سال به حدود ۹۰ میلیارد دلار می‌رسد. طبق محاسبات فکت‌نامه، در هر یک از سال‌های ۱۴۰۴ و ۱۴۰۵ بیش از یک‌چهارم منابع بودجه عمومی، با احتساب منابع هدفمندی یارانه‌ها و سهمیه نفت، به نهادهای نظامی اختصاص یافت.
-رقم ۳۵ میلیارد دلار بر پایه سهمیه‌های درج‌شده در قوانین بودجه محاسبه شده است. مرکز پژوهش‌های مجلس در گزارش بررسی لایحه بودجه ۱۴۰۴، به واگذاری نفت بر اساس مصوبات خارج از بودجه هم اشاره کرده است. به نوشته فکت‌نامه، ارزش سهمیه خارج از بودجه در سال ۱۴۰۳ حدود یک‌ونیم برابر سهمیه مصوب همان سال بود. رقم این واگذاری‌ها برای همه سال‌ها روشن نیست.
-مکاتبات سال ۱۴۰۰ میان سپاه پاسداران، بنیاد مستضعفان و سازمان برنامه و بودجه نشان می‌دهد که قرار بود بخشی از درآمد فروش نفت سهمیه‌ای سپاه صرف ساخت آزادراه تهران–شمال شود. طبق تفاهم‌نامه، سپاه باید ماهانه ۸۰۰ میلیارد تومان از محل سهمیه نفت طرح «شهید قاسم سلیمانی» به بنیاد مستضعفان می‌پرداخت. به گزارش فکت‌نامه، درآمد فروش نفت در این طرح در اختیار سپاه بود و پرداخت به بنیاد از مسیر خزانه انجام نمی‌شد.
-واگذاری نفت خام به نیروهای مسلح از بودجه ۱۳۹۹ گسترش یافت و از سال ۱۴۰۰ به یکی از راه‌های تامین مالی نهادهای نظامی تبدیل شد. ماده ۱۰۲ قانون برنامه هفتم دولت را موظف کرده است اگر تامین اعتبارات دفاعی ممکن نباشد، به درخواست ستاد کل نیروهای مسلح بخشی از سهم تعیین‌شده را به شکل نفت خام و میعانات گازی تحویل دهد و معادل ریالی آن را در حساب خزانه ثبت کند.
-افزایش سهمیه نفت نیروهای مسلح هم‌زمان با کاهش سهم مستقیم درآمدهای نفتی در بودجه عمومی رخ داد. طبق بررسی فکت‌نامه، این سهم از حدود ۲۹ درصد در سال ۱۳۹۶ به کمتر از چهار درصد در سال ۱۴۰۵ رسید. در همین فاصله، سهم درآمدهای مالیاتی از منابع عمومی بودجه از حدود ۳۰ درصد به حدود ۵۰ درصد افزایش یافت.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79538)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-22 18:34:40
-
-<img src="https://cdn1.telesco.pe/file/QLV4Fa-N3xnY1IIH9Kv5dbVm8MBpR6_GY1p6Z2H9J1UAOZsn64iow5jtHLSe9GxcVBJn5df8CrQTbKQvRxZIRR8_dZPHXcCXol4HOg6Rb53QZU0jwc7MmSVptmAuE2tupE5hClPtUwt5dqXHl9XjSlPa84nTwIr7GysE6NwpyRdKILn3YX0VMpQXkbcd8yW7x55vvj1s0h32awfCOFBY4etm2Nvnnz5Ck8Wh79Y-mxoRkq4e9c1YgYjPZBrvv-1OWnL8Urh9-M_hOaXGTcxyUCDNv17SKqYEOI-eKTq_pg_ikYXHAR6aU6PuCTCL81A8agvbqhzlMYnnWRltC2FCpw.jpg" width="400"><br>
-
-قوه قضاییه جمهوری اسلامی در آذرماه دست‌کم ۶۵ نفر، از جمله یک زن را در زندان‌های ایران اعدام کرد.
-وب‌سایت حقوق بشری هرانا سه‌شنبه اول دی در تازه‌ترین گزارش ماهانه خود درباره وضعیت حقوق بشر در ایران نوشت در آذرماه علاوه بر اجرای احکام اعدام، دست‌کم ۱۷ مورد صدور حکم اعدام، از جمله برای یک کودک‌مجرم، ثبت شده است.
-این وب‌سایت همچنین از ثبت ۱۴ مورد تایید حکم اعدام در دیوان عالی کشور در ماه گذشته خبر داد.
-در این گزارش به برخی موارد تایید احکام اعدام زندانیان سیاسی در دیوان عالی کشور، از جمله حسن سلطانی نجف‌آبادی، عباس مختاری قلعه‌سفیدی، مهدی بابایی و نوید کریمی، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، و امید مردمیدان قزلجه، میلاد سلیمانی‌زاده و امید معرف‌خانی، از بازداشت‌شدگان جنبش «زن، زندگی، آزادی»، اشاره شده است.
-هرانا همچنین از صدور حکم اعدام برای محمدرضا حبیبیان، رضا بدوی و حسین شبان، سه متهم سیاسی، از سوی دادگاه انقلاب خبر داد. این افراد در پرونده‌هایی مرتبط با اتهام عضویت در یکی از گروه‌های اپوزیسیون بازداشت شده‌اند.
-جمهوری اسلامی در ماه‌های گذشته، به‌ویژه پس از اعتراضات دی‌ماه، بر شدت سرکوب شهروندان افزوده و به روند صدور و اجرای احکام اعدام شتاب بخشیده است.
-اعضای کارزار «سه‌شنبه‌های نه به اعدام» اول دی‌ماه در بیانیه‌ای به تایید احکام اعدام شماری از زندانیان سیاسی در دیوان عالی کشور، از جمله امید جانمی و چهار تن از بازداشت‌شدگان اعتراضات دی‌ماه محبوس در زندان دستگرد اصفهان، اشاره کردند.
-iranintl
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79537)
 
 ---
 
