@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-24 05:34:30 </h5>
+<h5> 🟢 Updated at: 2026-12-24 13:09:43 </h5>
 </div>
 
 
@@ -115,7 +115,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 06:28:50
 
-<img src="https://cdn4.telesco.pe/file/gMHtrEnorzE2Bz9KlqSmkX5RpCsmXn1850PLZsA6tyKOdhOX6jzCLQO5TdKcyFeNYPPkJmy9tTn1TaYH5KanAj4CR33nMTXdVZaSgP_q5JwBj_om6lbkvhoymAq2l9qm5dwoaa0fy2gqy5SGXFU8YFSKCROxUDqAIU-8YwHuL8ry-UfF4cO85F1I6VLUo2z22bZs84TWUkzWojS7DytQ9ILRH8k-bhnfX4tntsGy8Ko-PSG9f3AX567yc3yahPo0xTuXT8qcjp8vzmHOEEG-PN6gyXv4lZsgMPpKrDtRVkglWa20E2dUAyDjvuua3eo4bpc-D2PAc6Q5sF82JalPZg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/g35avDgmDcNly5A2CwdgK_R8-PLwnIJ75oocfnGwDTmKOD7sNyKg_CPqHBTA_ijV-9N8DaoOtiKU6B7HZFGFMVzzCf0a09OvI3E-DUXvwq5ozISuH6cr96hqxxEsvS3PpDattBq5cgvxstL7okKjBw6SjoXyBPSVZXMuxuyX5Z3XYnFZYihgoPNLr_ZSkdRaFWdVkxNPvqWRx12xxS9DeXBJ76KQHFOlgyJjrKAclc4MmEHSeWJgksklwdJjYsfZ60B8pSiZm63-Eq2W55YY-Yg-YL0xp0pVOYHf3x1n_Uo6_tCUfR2rGiioCKTWtStzCnmn0Xqe_eFuL_dMFICqJA.jpg" width="400"><br>
 
 کلینت ایستوود، بازیگر و کارگردان سرشناس آمریکایی، در ۹۶ سالگی درگذشت.
 سوزی آرونز، نماینده ایستوود، سه‌شنبه شب ۲۲ دسامبر / اول دی در بیانیه‌ای گفت: «او در آرامش و در مزرعه‌اش در کارمل کالیفرنیا، در میان تپه‌های سرسبز و درختان کهنسال بلوط، مادرون و کاج درگذشت.»
@@ -234,7 +234,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 19:42:02
 
-<img src="https://cdn4.telesco.pe/file/Oriq1KyD5OHEVkJGALiKgjLtKB-bxVvblLQtEWNzwBzyP4V0umkZaFmjHK8OHONyCNGrpALpsHd4EjGC3y6ZDBPmmuRx-QlrX-amb1JK5as0wBtuWFjy-QDAhjZLNQU1ThmasMlsMdDoQf-IC_DrvnCI-XHEFXNrcPHbT4WjP4irR60mcBEFV0CRJx20f9jc4AxlOpZwKokHQOQUfAGOPOoUdeNqUJP9iHs3zOASu3KlJbqNSWV8eBVNyPaOv1snmMLseXHLKncqAOiVcLOC6nRHJLutnByBPhUUpeQid8tAjpRlxEYUVwdBH0tocLKmIHxF6Yzm_ZlGKHUvKHIS3A.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Tuz82nqcw6lvvM_SATsU4BowUUDU18RBRYAycGDerti5ZzvH4HWDmKeGTR791O_P2-hOFtx_di60YvedmrV1sVPqGUHxyBcLALo3VCjCv2rSFjFEnPj1yGNiaVR4lsIcARSPlZmgeGIUOhyd-9SUpa7QRyYjJOlq1tm0IQQ90byjGDL9eX0FMdxdiyHxtKz4kUkV7KRHgUwzd-OzUFI1F9Q9XQHf5ny3zEVeFZEO15zTVzUnGcS3L24o3u05a6XvuOjl0TfnKzu7hWDTynYRSxZm1Jizd4UjARu2W7WsM3OpcjUPeg2hxj1Vp2BncKW2eWIsEvC48pVzamLdkW9HpQ.jpg" width="400"><br>
 
 مرکز عملیات تجارت دریایی بریتانیا روز سه‌شنبه اول دی‌ماه از اصابت پرتابه‌های ناشناس به سه کشتی در نزدیکی بندر فاو عراق، بندر خورفکان امارات متحده عربی و پایانه نفتی جازان عربستان سعودی خبر داد.
 به گزارش خبرگزاری رویترز، حمله به کشتی حامل گاز طبیعی مایع در آب‌های امارات موجب آتش‌سوزی شد که مهار شده است. در حمله به نفتکش در نزدیکی بندر فاو عراق نیز تلفات جانی یا آسیب زیست‌محیطی گزارش نشده است.
@@ -292,7 +292,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-22 18:37:46
 
-<img src="https://cdn1.telesco.pe/file/m__9UqdrG4Q7dicSjHZpM-UUe1FNu27Pze2UrEIJBQgftEUwWvB7Xbs0N71gBcWnfYda8rz_nFhYnhEu9kC2M8EsD85KfB2w0AaNJyJYVyu73Bj-XuncsKLyBl0IB228-zEY9VfI7DCjdx2ZxoZWiL9WwrD0agzW6TNPzI9RtapNj20xsZZotwa5M470dhVnKHV8DtDm7c7FdBHK8h5UAeRP-T4mTMWOyeZs0sTKog2cPATa6YUjNjDVNiJOCANAXs3BWhpuDvkeukrDIn4xZAj5x4lzXpCxX0j7bQY2rXaPxVN94idkJhW6-xTplgqtZivha1YQSAYUKKMb7neT3g.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/NZSMyIY0ZtjJSNCzX6s2_-_ZZVwVBBboJJ13NNh87TvUweBopV9iQ2USoe5xZDbK-epZgNDG8JAo0qS7u35YcpKc7CjJEC4y_7E5Z6VSDGyRMTBAiGNqtlx7IKfq9SD7zhKGup3cCDrgTkMhErXHO77Y56HIBiALPAL8d5l5kDatnpe0O3oT4HfLY3qe6hbIB_Hrji2qV7BWBXj6CEnwFhez-phzMA2hnmmk1H9vdBwT4bHSzYVz7CxVVKscGkMDkhMNUr2jOYJRLmhnds16gQpxJmKYr61Ov2j95QeEWcVYD4bR_VaC3yEq3W2QotN3IIazHTyPzCUXEWz4dSUw9Q.jpg" width="400"><br>
 
 بررسی اسناد بودجه ایران نشان می‌دهد که چگونه نهادهای نظامی جمهوری اسلامی به سهامدار اصلی نفت کشور تبدیل شده‌اند.
 دولت ابتدا برای تامین بخشی از اعتبارات نظامی به نیروهای مسلح نفت خام تحویل می‌داد.
