@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-25 05:29:34 </h5>
+<h5> 🟢 Updated at: 2026-12-25 12:18:26 </h5>
 </div>
 
 
@@ -318,7 +318,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 06:28:50
 
-<img src="https://cdn4.telesco.pe/file/g35avDgmDcNly5A2CwdgK_R8-PLwnIJ75oocfnGwDTmKOD7sNyKg_CPqHBTA_ijV-9N8DaoOtiKU6B7HZFGFMVzzCf0a09OvI3E-DUXvwq5ozISuH6cr96hqxxEsvS3PpDattBq5cgvxstL7okKjBw6SjoXyBPSVZXMuxuyX5Z3XYnFZYihgoPNLr_ZSkdRaFWdVkxNPvqWRx12xxS9DeXBJ76KQHFOlgyJjrKAclc4MmEHSeWJgksklwdJjYsfZ60B8pSiZm63-Eq2W55YY-Yg-YL0xp0pVOYHf3x1n_Uo6_tCUfR2rGiioCKTWtStzCnmn0Xqe_eFuL_dMFICqJA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/uydXgrh4o6j4zqETx3yArMZJr5HjFHqQL-wRRUkn0LC-KAUkL27HQ2wvecDKQTYBQ2rjBYW5QS11GSEXC0KILBOnP7lSp8swsUux89rrfs5chrkOzcL6lOqSb3TecihRJtyrlNftoi9ikKI_X4CBE44Vs-8BjNaV_SXyahd1fyBFoZRSjd9Gbbrmkjtu8JmJ7caR34btz7Odijq4hUErOk51i3JUg7T0BG5VWpTWOT_vmJeDGPFCEidNaK_hv8qB1CcvPk5rg9LlRYcZmBJEinwGN8Nmnm_dQf89kWD7F64KaMjYIqcmmKFdfoqZ8zheKOqHbLmmQMMykmOs6F1Wgg.jpg" width="400"><br>
 
 کلینت ایستوود، بازیگر و کارگردان سرشناس آمریکایی، در ۹۶ سالگی درگذشت.
 سوزی آرونز، نماینده ایستوود، سه‌شنبه شب ۲۲ دسامبر / اول دی در بیانیه‌ای گفت: «او در آرامش و در مزرعه‌اش در کارمل کالیفرنیا، در میان تپه‌های سرسبز و درختان کهنسال بلوط، مادرون و کاج درگذشت.»
