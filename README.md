@@ -3,8 +3,29 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-25 12:18:26 </h5>
+<h5> 🟢 Updated at: 2026-12-25 19:37:46 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-25 19:35:46
+
+<img src="https://cdn1.telesco.pe/file/DcqJ4EnQNaa2rglUhTl9JKGM_KiZ-As9zal2RAcWUKhJKTlPzLvscchuWkVVT-uGN0rHoTFsCo6NrxDriE4Q00nwLvdBZn7mnd5_fGG0mG6J-CH1altWY8gUfLo7JzVfv0N7og7oBHusxdYJcH4cLpIXJ-JfwNXps2u4w4rAwNM16QKxE3fBllr9KLeBtOXvESjbYipN2_fTGjDXJOwp50SCXP0IkiTLFILq6GCwC_ejLzqOCU3yNaqi8VdHx-5fqKpWdc_ke0g7nrOp4Be36c_f6fUpfbnP_EzwQlqrubL8A3YwNwRd3o-ej8ApUQ0ti-M_fepqX_hvk156hoB1dQ.jpg" width="400"><br>
+
+خبرگزاری هرانا جمعه ۴دی۱۴۰۵ گزارش داد که «علی آقابابایی» از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، از سوی دادگاه انقلاب اصفهان به اعدام و ۱۱ سال حبس محکوم شده است.
+آقابابایی، شهروند اهل کردآباد اصفهان که در زندان دستگرد این شهر محبوس است، با اتهام‌های «محاربه»، «بغی»، «اغوا یا تحریک مردم به جنگ و درگیری با یکدیگر» و «توهین به رهبری» مواجه شده است.
+یک منبع مطلع نزدیک به خانواده آقابابایی به هرانا گفته است که آتش زدن پایگاه بسیج از جمله مصادیق اتهام‌های مطرح‌شده علیه این زندانی است.
+هه‌نگاو نیز ۲۹ آذرماه از صدور حکم اعدام و ۱۱ سال حبس برای آقابابایی خبر داده و گزارش کرده بود که او در جریان اعتراضات مجروح شده و پس از بازداشت، برای اخذ اعتراف اجباری تحت شکنجه قرار گرفته است.
+نام علی آقابابایی پیش‌تر نیز در فهرست ۱۸ محکوم به اعدام پرونده کردآباد اصفهان منتشر شده بود.
+تا لحظه انتشار این خبر، متن دادنامه در دسترس نیست و مشخص نشده است که حکم اعدام او بر اساس کدام‌یک از عناوین اتهامی صادر شده است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79574)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-25 04:42:20
@@ -60,7 +81,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-24 23:01:34
 
-
+<img src="https://cdn1.telesco.pe/file/v6VUcLYALFZI19_A3erUf0qxCxoHmSEcemNtOjb68Z4awNSjcikx6MghVfpOKpj1zmxh5v0l8jo_hK9pyvB50hHOp4yoAYyXuoBvv37M4vTKV0hsSziTrE5ixagBmo0pzS1AzAC93kCAUOmlwbmt5f4bfL7sD0Z3xQzkTzTsOOiUvw-XufIATJzt4DVUI8NtjeVKP3Lf0vVQLs-qzgvyIuhPz3oaQjSx6vp8hQV6XLjNE1wEs7MVIem9V0tcn2Ejk390zTXxNnHRXhAZpDAMwdwRRZyQu4adMD4pPE2JmDPHWn4_GGRtQHQSy_h2l-Vx4T0aK1fhNHFO6qswap2DpA.jpg" width="400"><br>
 
 پست اسکات بسنت، وزیر خزانه‌داری آمریکا
 ترجمه و توضیح ماشین:
@@ -154,7 +175,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-24 18:07:49
 
-<img src="https://cdn4.telesco.pe/file/UCMZ7NxJEZObPH4ZqqPZCuHBuvfirEShet_s03hKGSJ3GfuVdrb43ainf9GekX3FOGNlbB2muZw5Lho65NJUk_BS1Ofc2rWL6XaTCSU0T9CcZLl8UMgh3ZY6iar_JHENdyXOwuZBbZxRpEOmxtMVDD3w88SIeWpAMeckZOi4Tr54w4SVS_ocpyxGip4jwhAQszP2xa9lPzFBke2407ES2WP6SqqWPx0-rgclhavazPdQHLAzxlXGaIahIDbnYhgg9mEHa8SJDicmQIyhcOkN_FIDQqcysPHvIMwXR6Pu_SbWTL_g0ZEZCB5ri2-zR0v7GL2hiVk_-1FzSjjqqffwRw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/IWO6Vx41tp8Tsn1vpFZIGdWuQuK-N-rNIu39Rh0DMG9hIaETth-9EA86Kzxva6PiF65W0wU8Z6nLbvMSxUywpaWCT11gtY_9szDA6ZetSlty6soo5C7snu07lc7kAlkiI9KI7yeYuez7CYJUa1vUo6j7zfUImgAsjArYs1Fx6NXv9cKY-K_tSwAoGZI2uKpZ4BjMBxDH1CI6iX0h2InusxBU4BEG1sHHt4BQHTT51txujUiJm3RTTmRafkYAQvcYjy9XRrDzNg11LC9XCXzoDg1SBwhfdxwh1G5VaG5D02ylmBBHI9503zLnEFCghXbs1zXNGw7tOONJZfxSBNdL8A.jpg" width="400"><br>
 
 امانوئل مکرون، رئیس‌جمهوری فرانسه، در پیامی در شبکه اجتماعی ایکس اعلام کرد که با مسعود پزشکیان، رئیس‌جمهوری اسلامی ایران، گفت‌وگو کرده و «شدیدترین محکومیت» پاریس را نسبت به «اقدامات خصمانه ایران علیه فرانسه» به او ابلاغ کرده است. مکرون تأکید کرد که این اقدامات ابتدایی‌ترین قواعد حاکم بر روابط میان دولت‌ها را نقض می‌کند و باید فوراً متوقف شود.
 رئیس‌جمهوری فرانسه در این گفت‌وگو همچنین بر پایبندی پاریس به ادامه مذاکرات با میانجی‌گری بازیگران منطقه‌ای برای دستیابی به یک راه‌حل پایدار جهت پایان دادن به بحران خاورمیانه، به سود تمام ملت‌های منطقه از جمله مردم ایران، تأکید کرد.
@@ -172,7 +193,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-24 18:07:26
 
-<img src="https://cdn4.telesco.pe/file/siBkul5u-YSkVZ4l89hSCQgJNTEP1E5V9iffgcN-dDyLSqwYjac5mKdIKapvAkwFQyafNkbiEET0H3y6hd7gp1FG9reLI9jdt7cdZu5HkEBkq4zupo4BuFqSTXugr-t57p6PlWLfv3mYzHf72D6DRw8YbbFwAzQNYCvH12o3RAblThyAmu-kfojs58rZPVjnwLfJW-phwCixijys2d3moZoK1k0VxST_KVvyBXBSJpTXNpe5OVvWIHjBMGOVCYPwPfhqAk9kjfZUvqt2guhDTC4ybqbjXMpGSpMNPi-2VnWZuue816UuQTw5GbTeXc_jrONEhLqjVd2P7fZgPF0IGw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/N8QOLZWSBLr2rX6_Reh4TJ7qypBORQqNf_p9akVF4IE7lziLdOH9BS0i6wZeAQor1y6OYRyQogNxF5ElLsHkxIXykqQMw8b_ozxJTTtkFcK3-YY-_xRVO1dpYKcHxBxO4-zWy4ZXlv0U2l2e5I7ZkTeS9SSdI3CNxsS7cKzC1EBWldthT3RTuCfvLYigkoZsbJcNytDrCoTCOj91C6RULhXvvP3p4vdYxVD11wiSt1BAzNBXwm9mYCtt37XGjLpsqnddIxajo3O56cHabqIZ40VsqEtAsIAnXCqlnVV_xsSxUKsJ_5M0BQAONTfU5myThkKeWFaqDmXvNBRh9oQ1fA.jpg" width="400"><br>
 
 شهریار شمس، فعال دانشجویی و دانشجوی اخراجی ِدانشگاه آزاد تهران شمال، روز چهارشنبه، دوم دی‌ماه، در حساب کاربری خود در شبکه اجتماعی ایکس اعلام کرد که بابت پنج اتهام در مجموع به ۴۳ سال حبس محکوم شده است.
 بر اساس تصویر دادنامه‌ای که او بخشی از آن را منتشر کرده، در صورت تأیید این حکم، بالاترین مجازات یعنی ۲۰ سال حبس برای او قابل اجرا خواهد بود.
@@ -193,7 +214,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-24 18:07:06
 
-<img src="https://cdn1.telesco.pe/file/bb-qGyqJc7-lLFADznb8fgQCr3fnZPetsKI2ZdCD9yIzqiz7_6Fn2f5WZ1cHyAkIOCqUFcf1u6rZRzlIskgfQq12VZhIbR3c_SiWSJJcbsAZAzdnyokGAUGgEQBNk1LAMTXg_V6o_ZvPS0O7A3TNRb9c6-X_awKVb5m6SjYmD57bazPn-wosxriw7D8_V0ynuSxE1oWbHrToXIukXD8j2Vtl987mMoNkoBi49mdDD3Rkys5DTCp4CKU-eJG3XWGXOfKAmGFiVXfDetB_JH5_oARmPJxuHYJFKCzRk_cMugKuRZXy_29Y0-z_0vQ2uM3CFT6fSuiHflQ2wR_4ogAvlg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/V-gEPmUzDgg5IvhEn8mk9NrEg4qOWE_6_-6Lg4mo4gpG3XOYJlHFMCdqrFQNuS2WGX92i1Fi9sd15ytbefdCWKAbyywLOzFaajQKSX4vurW34pWYFL63KdhoJkArDY6LfVU7G7MsEj1wITxDas4fGSnp5I3wvCr7SzKpC2VX_iVjCFLvSrowqOEKa1Ya73A8A9_nnSJ-tSO6FntrhA7CHA4tLqK0Ya_gMgcYsUiN_ik_KWxJgFVlgNhRmq3Kr85PxAO8rj1PPT9-kzWECsECBenwDJ4Wmas6bdJYs5QCscNbJACMhpFnJuw2deReAF1mrLBxC50fmczZxMPT8kckKg.jpg" width="400"><br>
 
 دادگاه انقلاب اصفهان «امیرحسین طغیانی»، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، را به اتهام «محاربه» به اعدام محکوم کرد. طغیانی در زندان دستگرد اصفهان محبوس است.
 خبرگزاری هرانا پنجشنبه سوم دی‌ماه ۱۴۰۵ به نقل از یک منبع مطلع نزدیک به خانواده طغیانی از صدور این حکم خبر داد. جزئیات اتهام‌ها و مصادیق آن‌ها همچنان در دست بررسی است.
@@ -212,7 +233,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:27:40
 
-<img src="https://cdn1.telesco.pe/file/BJatW-_uiVHv1n_W7U3S8_OVJqsJsNPfOL5cnav0SGfK0X2KKNnA0NQiyNEkw-1bhXj-YQx0VlA90nD4OEnGerXKM8azGhl4sVMFYHK7EleMhj9a9umskxsszAveCcChjyfbpX3CtxRYiFxHM70dEXML3VxfkpjQhLaukQ0f1KGi0IGVF0dqVZsgPPJo1doDroNorOAJ1B3pEue4BnBxMvxBnFeX5VPH3qtJ4gO7rAq5uB-N0FCULZsHrNZOGJsH6-v-jYaYpS2m10NjGFM2SE-aLJodq0cSwXkD5H8DhZ-GsGm3n_y4B3n_p1ZkbQVUIHGlKm1NcodpY1Va92QgpQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/bJ_o855MxjmCBJAuq2tL7egCovVqNOUriPjCgWsWQ5RCuig56nz4M_pHzrk-I5ibrXBhQve5_3irMY6Pe6o-PDOWgpI_5Akl-GGmBh_4EQe3VCUQe-LwwF-ysQDXMSVZrryODpimcfuzr4WCbgFHNiWRwNbl80mTHN__mBHn0xjPPfn-RzVxe201ljIpoQLDN-uO9npX-awVRBPGVMB921ZJ7U_o7XNxbPrzCkdRFxRkd5n2YOQhI10RWx_rHtn6BvrRlYQilFhpe0DNL_U1w23F9x0PFwgnoZUmgIhqUqQUI6d-ZdNmx_ZmBMfxdeI-H7_CqCHeVrEUnzvwbD28Cw.jpg" width="400"><br>
 
 تاکر کارلسون، مجری محافظه‌کار آمریکایی، در شبکه اجتماعی ایکس مدعی شد پیت هگست، وزیر دفاع آمریکا، در نشست مارالاگو با گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار حمله به زیرساخت‌های غیرنظامی انرژی ایران طی ۱۰ روز آینده شده است. به ادعای کارلسون، مارکو روبیو تنها مقام حاضر در نشست بود که ظاهرا از این پیشنهاد حمایت کرد.
 پیت هگست در واکنش به این اظهارات، ادعای کارلسون را «کاملا دروغ» و «تلاشی شرم‌آور برای بدنام کردن» خود و همسرش خواند. دونالد ترامپ نیز پس از دیدار با آیزنکوت اعلام کرد که در حال حاضر برنامه فوری برای عملیات نظامی جدید علیه ایران وجود ندارد.
@@ -274,7 +295,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:18:51
 
-<img src="https://cdn1.telesco.pe/file/obVZB3WRqNbWwHn_7z7YaWPjyylDvygEEQgulu9hxfydeeI_lUXx24CVCcyGQZ1gaqosWIxyUkBOCHFi39KGP4FJUZ67kDUI-cGyY2DM7tb0C3KjsQ_3V-6z5TYqhiWMZ7jCwOygJFWF3Yy4PA25VT7IWJPYfMfzO8F10BUxTotKQMUSbguELApIN9EuMl8oiJYVpUSNYrlryFF2ECO3gE8-qRlTo_WMZHH7EufEnDoc0GqqfhkUtuqXqiwPw3FFpbILZz9Gd6f5wvH1OxbqQ1AosdvIb7qNG5CAyNB44vmbXeQ-EmgG_of4P_LzkNLm2-qX15OKXpuTPr-pNRsviQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/gcK_1CsPKCtL5_GhTZi14acTQAlA8hbRwgFmQiz3CEIcVXuA7qXB9jsN6orCmUz6tCSgJ6JIxKvacNHKSt2cCQwRfd-RJ4NA5Ll25vJpTJa8l9nNfeMG9gRMmuFBl7W97J5QwU2XXk7FsBJOOp23ey3eo5Ns88827g7pcqrpA_NVGP9gC9ZuCWtQ91Kpk1kFPlFvIl9c4a9Yvjuuq9T64xNWlMg9rtksy2M_0748PQpmDWWLaODjfJSf78HskMTQ-9ZEmuDFqPEu6Z27rS28GHlv94Z8aeJnjSjS0j1X4BQRBkDS6kHfLxw8D3QcyLRJkAcXvGe3slTxVjOpx-LbIw.jpg" width="400"><br>
 
 «غزل تقی‌پور»، خواهر دادخواه «معین تقی‌پور»، از کشته‌شدگان اعتراضات دی ماه ۱۴۰۴ بازداشت شد.
 در حساب اینستاگرام غزل تقی‌پور از بازداشت او به‌دست سپاه پاسداران و توقیف حسابش، یک بنر با لوگوی سپاه پاسداران منتشر شده است.
@@ -298,7 +319,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:16:38
 
-<img src="https://cdn4.telesco.pe/file/uQEbch6tZf96bdiMxMqPlbB0Tmby1o0E9BdqMRV14TYYZDietZj_q6fpiYK6viKDKqbanGnpG0mYUJPWupvNPTtxzOMGFl0V_Vv4Jc0O-i6o4pGpTwr92RvhAAlHQcA6fGHeSS0isz9CoU2u7aZQFKU4JnPdhcT_3JesLb6-pUHymmHf5fUSnL2XvYB-PHy2NL2AO53fO7BSsNsT_zSeBY35OnHRnXI64N0X3Ywa3Fkx4uJ6sdRXRWo5bVIMdGS_PhMUOouxEB2ZvI611kPlW08DRmH1Az6LS3I6XdCEekftxb3A1109NpCqIkq7-78zYgbIcST6sdjpldffP1x07Q.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Q3y73po81-V50njwU6jqZNA5nZqAOC1VwtM699Km93CGz-RIB6Dny_IY8l_RUYpo-qSJ1ZXoFIGgTA_y4ma6gqO3O9wXtVNNtppzOykHv5ppoOp9DYb-6bH8tAs2KlxVH7u07AQQvjymsxPEx4MYYKBUcmPVa4V97nmDM_CPu1JsR2dALEAIynV3XazKfcPjVj87j_5IW8fpp48cQObTFn7ERkFEPE8nTAkUZb_zxJESKO7sMFlTg2nDTBJEqNyMFw0bebwvvpA1Nx7NfEGya238dkmaKihofdbkvHaZ9m46JwFKncSUCBetcqv5p6LINwQiOKdUuEDxto0Xopf_cg.jpg" width="400"><br>
 
 «حمیدرضا وصالی»، پزشک و فعال سیاسی، اعلام کرد که دیوان عالی کشور حکم اعدام برادرش، «امیرعلی وصالی»، را تایید کرده است. او در شبکه اجتماعی ایکس
 هشدار
@@ -330,26 +351,6 @@ VahidHeadline
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79550)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-23 03:27:40
-
-
-
-دونالد ترامپ، رئیس‌جمهوری آمریکا، روز سه‌شنبه در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در اقامتگاه مارالاگو در فلوریدا:
-▪️
-«برنامهٔ فوری در کار نیست. من دنبال اقدام فوری نیستم. اوضاع ایران خیلی بد است. نرخ تورمشان ۳۰۱ درصد است. پول ندارند. نفت ندارند. فقط یک هفتهٔ دیگر نفت دارند. بعد از آن دیگر نفت ندارند. نیروی دریایی‌شان هم از بین رفته.»
-▪️
-«فکر نمی‌کنم بی‌بی بدون ما حمله می‌کرد. نه، بی‌بی برای ما احترام قائل بود و ما از نظر نظامی کشور بسیار قدرتمندی هستیم، قدرتمندترین کشور دنیا. نه، حمله نمی‌کرد. می‌دانم که گفت شاید حمله می‌کرد، ولی فکر نمی‌کنم بدون ما حمله می‌کرد.»
-▪️
-«نه، درباره‌اش حرف نزدیم. اما ایران بهتر است مراقب رفتارش باشد. فهمیدید چه گفتم؟ بهتر است مراقب رفتارش باشد.»
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79548)
 
 ---
 
