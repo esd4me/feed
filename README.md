@@ -3,8 +3,27 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-26 23:18:49 </h5>
+<h5> 🟢 Updated at: 2026-12-27 02:44:35 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-27 01:40:09
+
+<img src="https://cdn4.telesco.pe/file/LsEpJzRJFElaF1L_tvIevGVlIO8x80v0jVzRju-6ZJuqMmDqWjPVVFOKjXB4g8JAW_8cTjUGljvuJmweIgN7rmIfLgISgW_1ZutJ3P3yfTUlhkL8kuHevEEX_kGTKsbtDacoQGqX1yTBQT2qRQ8OSICBaZmaUHtJeET0AbxPD3IwirwtqVhiy_iSwaPC5FHzI6S2T9rF8doBYFLooa0TJz5Rvsd8E5rapogQWpSNasXNWkjWHG01XSHvNsR8ayM__H1MIOfuv-OokYhTBNOjbqf-wQO6L80cJw0AeipssYWrCn51Yt79TB7X6Y_EEAb0HJxx4JUwP5s6gmYvGQLozw.jpg" width="400"><br>
+
+ارتش اسرائیل تایید کرده است که بلال ابوعیسی، رئیس ستاد نظامی حزب‌الله ، را در جبل لبنان کشته است.
+بلال ابو عیسی جانشین در آبان ۱۴۰۴، پس از کشته شدن هیثم علی طباطبایی، به ریاست ستاد نظامی حزب‌الله منصوب شده بود.
+این نخستین بار طی چند ماه گذشته است که چنین حمله هوایی‌ در منطقه‌ای فراتر از جنوب لبنان انجام می‌شود. در ماه‌های گذشته اسرائیل عمدتا جنوب لبنان را هدف قرار داده بود. این حمله در حالی رخ می‌دهد که هواداران حزب‌الله اعتراضات خود را علیه دولت لبنان تشدید کرده‌اند.
+آنها ساعت‌هاست که دوباره تمام جاده‌های منتهی به فرودگاه بیروت را با تپه‌هایی از خاک و آوار مسدود کرده‌اند. رویارویی بین حزب‌الله و دولت لبنان بیش از سه هفته است که ادامه دارد. این رویارویی با تصمیم دولت لبنان برای ارجاع توقیف محموله مواد منفجره حزب‌الله به شورای قضایی آغاز شد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79585)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-26 22:29:16
@@ -18,9 +37,6 @@
 سازمان توسعه تجارت ایران در ۲۷ آبان‌ ممنوعیت صادرات پیاز، سیب‌زمینی و گوجه‌فرنگی را اعلام کرده بود. این تصمیم به درخواست وزارت جهاد کشاورزی و با هدف افزایش عرضه در بازار داخلی و جلوگیری از ادامه رشد قیمت‌ها اتخاذ و در هفتم آذر نیز دستورالعمل اجرایی آن به گمرکات کشور ابلاغ شده بود.
 @
 VahidHeadline
-@
-VahidOOnLine
-تصویر آخر بالا مربوط به یک ماه پیشه.
 📡
 @VahidOnline
 
@@ -32,7 +48,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-26 01:20:45
 
-<img src="https://cdn4.telesco.pe/file/nj3zYVhx-7dWsyUQoHAuS57X8KunVTpz6hCYNcr35TG1fgjeuWlWFWECsS8iFobJXGJ4Y9k4h6wNt1H0ncQPQemNuhVFgMM4Gw6ndyBGkXYZu8_3SkOgttnMudDte31EI8AqmIOl-bKI7tfVA8YCGIWb52rq0y0Qm66Uih30QvEQGsY8S0EV4v4CuIN5lMQ0ICspal-Udvgm0POvlujoJuw1NoajesZT7NmmW_YNWILzdS1R7dOa_G_V5dHbe5Cyi9pMZVCJSHN0dZv_-o_OG9wWkSLQdtgJpIcTjDuXoY0Ta0M45x6S17joogi4S9NxIESBBoUXobZzMIamHuxXxA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/rVmSjxUvjcaehmN87_tiwNdX5oaE6kHEmYhkQTX36cOrwt7icCjfVoFPyTeb011-Md0U7-Q_Mhex0oKHYJxfewZd4tQMEHNX9OVUzilbzdm4UR_s3guzyBebm6LW2gLLUXYvztMGd2pUPMb6Owo_WMpoIZm5CdOXlLK85f9SljqR4HsnvBB-EjJxZchMWCZvBvAIXnZmDY6lLyQ_H0B_bPLyhjH7vqcJPfX8TL3aGWtHGkWxyxhQ2hwVbVaygJ61fOinuoqTfCoafyUv2P_XNrXAod7DXoq3Ov-KaVZzKrdFfV6hTaMfqEgjVmT-xorhVXKBHxKH5vG3e6YbzF1dcQ.jpg" width="400"><br>
 
 گادی آیزنکوت، نخست‌وزیر اسرائیل، روز جمعه در پیامی در ایکس از توافق با آمریکا برای تشکیل یک «مجمع راهبردی» جهت بررسی «اهداف محقق‌نشدۀ جنگ» و برنامه‌ریزی بلندمدت — فراتر از برنامه‌ریزی عملیاتی — خبر داد.
 او با اشاره به دیدار سه‌شنبه خود با دونالد ترامپ در فلوریدا، این مذاکرات را «عالی و بسیار ارزشمند» خواند و گفت بخش‌های علنی‌نشده آن بهتر است محرمانه بماند. آیزنکوت افزود که پس از بازگشت به اسرائیل، نشست‌های سیاسی و امنیتی برگزار شده و طی هفته‌های آینده وضعیت جبهه‌ها به‌دقت بررسی می‌شود تا برنامه‌ها برای تحقق اهداف باقی‌مانده جنگ بازنگری شوند.
@@ -332,27 +348,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79566)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-24 18:07:26
-
-<img src="https://cdn4.telesco.pe/file/RrTdgvB7097Bd1H9hmoB1vrCPnw08u1wR5HJ1EGbtllxxWTAYLVcq5jTa-Mum1XmPT7DG8ffa9eP4yYuHobO_ihiX3VQg3xdboXksjHlKFf8-vGOgwor6uslKDJyXV3MjnH1PTyBN3e_UaTHTwYk4orNdUuMLyI9u6MX-WgE-o1cwbWMXzBSSKe2Vvsk54bE2tu1r3noyaAOtwnw4vtuHAB0DpFrqc8AUIK1RHZ11HCVw9Rxk5bNTZc3scwFV2u2DsQgh8OwtB8uZ85Oe3XngJqUOb9f7j71J2iLtwn3NF2RsBMg521787LxM9a2VZcw0fkz6YUHub5x4TBEqv7v2Q.jpg" width="400"><br>
-
-شهریار شمس، فعال دانشجویی و دانشجوی اخراجی ِدانشگاه آزاد تهران شمال، روز چهارشنبه، دوم دی‌ماه، در حساب کاربری خود در شبکه اجتماعی ایکس اعلام کرد که بابت پنج اتهام در مجموع به ۴۳ سال حبس محکوم شده است.
-بر اساس تصویر دادنامه‌ای که او بخشی از آن را منتشر کرده، در صورت تأیید این حکم، بالاترین مجازات یعنی ۲۰ سال حبس برای او قابل اجرا خواهد بود.
-«انتشار اخبار کذب»، ارسال فیلم، عکس و اطلاعات به رسانه‌های خارج از ایران در زمان جنگ ۴۰ روزه، اجتماع و تبانی علیه امنیت داخلی، استفاده از تجهیزات استارلینک و تبلیغ علیه نظام از جمله اتهام‌های اوست.
-شهریار شمس، ۲۷ ساله، ۱۹ مردادماه سال جاری بازداشت و پس از حدود چهار ماه، با وثیقه ۲۰ میلیارد تومانی به طور موقت آزاد شد.
-او در پیام خود نوشته است که به این حکم اعتراض کرده است.
-این فعال دانشجویی پیشتر در جریان اعتراضات سراسری «زن، زندگی، آزادی» در سال ۱۴۰۱ نیز دو بار بازداشت شده بود.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79565)
 
 ---
 
