@@ -3,8 +3,31 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-26 18:55:12 </h5>
+<h5> 🟢 Updated at: 2026-12-26 23:18:49 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-26 22:29:16
+
+<img src="https://cdn1.telesco.pe/file/k7Tp0-s1udE9nEIQhmAHQXkUs75GGGgfiu6kGWAjlqKhyxlERaF4oKTRB_J1-x4flEhrJNQ5Bv1mXTNmHBdh7f_40emwLZ652FfccgLfCZ0MDREHin37MsuLjWDOX6tkF4RtnQjlHew13vjfkfAjNbKbWPfbJfccu6mkEFVBXSr9eyRuuJg21OCRgJCehWh7R-cM8jnDtYSY4HivUZSGFuCOra0ShCWhEbdk77dmkvnNgblI7VqTW8w2YkaHqxvUnfsdc5nwN2UAgo_oaA8KblniEopCncgD-CpiwDTKGqR5SOAPeeLZ0rg4ASznlOymgYSRHtccjUG1JevyS2_Ceg.jpg" width="400"><br>
+
+در روزهای اخیر گزارش‌های زیادی از قیمت‌های رو به افزایش گوجه و پیاز در ایران منتشر شده است.
+بر اساس مشاهدات میدانی خبرنگار ایسنا در روز جمعه چهارم دی از خرده‌فروشی‌های سطح شهر و محدوده غرب تهران، هر کیلوگرم گوجه‌فرنگی بین ۳۹۸ تا ۵۳۰ هزار تومان، خیار بین ۱۱۰ تا ۳۹۰ هزار تومان و پیاز بین ۱۸۶ تا ۳۲۲ هزار تومان به فروش می‌رسد.
+رئیس سازمان جهاد کشاورزی استان فارس گفت پایان تولید پاییزه و فاصله زمانی تا اوج برداشت زمستانه، همراه با کاهش دما و تأخیر در رسیدگی و رنگ‌گیری محصول، موجب محدودیت مقطعی عرضه شده است.
+با این حال گزارش‌هایی از احتکار این محصولات در برخی شهرها منتشر شده است.
+سازمان توسعه تجارت ایران در ۲۷ آبان‌ ممنوعیت صادرات پیاز، سیب‌زمینی و گوجه‌فرنگی را اعلام کرده بود. این تصمیم به درخواست وزارت جهاد کشاورزی و با هدف افزایش عرضه در بازار داخلی و جلوگیری از ادامه رشد قیمت‌ها اتخاذ و در هفتم آذر نیز دستورالعمل اجرایی آن به گمرکات کشور ابلاغ شده بود.
+@
+VahidHeadline
+@
+VahidOOnLine
+تصویر آخر بالا مربوط به یک ماه پیشه.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79580)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-26 01:20:45
@@ -245,7 +268,7 @@ BarakRavid
 
 ###### 🔵 Post time: 2026-12-24 21:33:50
 
-<img src="https://cdn1.telesco.pe/file/SfW-YneJqG2zDL0zqAbr7ilGTg8PB0_VwwuPYtp5h5cWF_r-rZF_kceTTDtNypFUMpKF6kE3JIkJY3b5mLK63SH8bF0yaA24l58PYbsVgNckPcREcERv_t5sP0GK23BrKypSsl9xKsqGTyWoY67MM-2eNietUzMky8vIYFMkaORLyG707jia8I4JBlQh0cMVLu5dm2-KHafh1nM33CWDBwAPiMxU_eu11HxR3An8CokDDD8TF1uydJSuDIihRUVmAd0N5iVi_JlY-FvbcV-7JGM2ktf1MRGxBe6u4l0ZWcf8EKyAmYyn8kAmcNIr6MWbUaac9rJT_Ce3Tt3frfCC4A.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/ZTFVLa4Q4j6RjfXkc8atQ0tZ9x6Qwai5CB0qoqYcs9Mtfr7NeETcoIIJGQw1gZ0RCiG9e-92dWwQQcvjt4qtVedeEbZ4ORRTWthHJZBlIds8Kt8IedOCtTgZoNOPiDl3Qo1jZ0lzIsE8sfDO5VVUg1MnXRddAoSkdmFDPrFZHEEU4q2TCQo8s0ze8TqAR43sSNgc_EAbpGtcjoBTgquzHOIMfQu0KyJq__Jeoqr8mbRC_3vPKScRT9ekILBqEG45RJ_Q_uFtuDH1AxAaikkWidAKZlWfWh0q7sqHyS28wDhRAcMZjNzrxeN52-0uZFUUOhzQ__ToPduZE30DUkc-Hg.jpg" width="400"><br>
 
 ترجمه بیانیه عربی مقتدی صدر در تصویر بالا
 بخشی از آن:
@@ -265,7 +288,7 @@ Mu_AlSadr
 
 ###### 🔵 Post time: 2026-12-24 21:32:30
 
-<img src="https://cdn1.telesco.pe/file/dFAg-7bSoFzkZP53x3kabNzHJTiUzaG_32_4vUWCpUTlKVA_ZxosjOMr0SjGi8CLIbtygJM3kw6mpzTn8mRG46bGxPwivubihlAA85QcALC0239NI9ENbh_ecFJv4aAgsgzbK8Skk9grvzdP--ObxbctbEYoxGBApauff1UdrZclgFefHOEp8aNHuxbBBvXLL19Jub5e0QFU0LnYfnxiZpgYQ62EKCIIxmn-TSDjc-pbc_qJyD5tVe40vjuA9mUdSv3gJnfO1EwJQo8adNjsw7-BxSNBhIAnJoovS8KOgw63yvvsLEWhOsMzKLE0Tg6IzYEM9XoVHfhqrfWhk558yw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/rFIAbuNpgmC52PCVeIHme18b9VVoYBBI4qN-jJ62YBLMRQQZyLU_BxEC2xqRdp1F_14aZDzQBXnuRMFNSidNjIZz06R8FHaI-6w0crL4vYO1UF2TVKKfTLeRGh42vXmhs8hGYNxvx5yoBmXJEsrXwMpaetfLX7I1FZM68qYdnTTbC4H5D9WvPvC3KQ3nSxoVi1rUVq64M0HfK9FJRAGvJZgzy_pDXuqRNPwlmHFkzAPP6S8xtHiLd4qpuGzczLY8W8fYRxVyd2N04KK7p5By0GYG-BmhZZdTJ0kheLWuhrN9gSuqGnTWk4iuRg3JnofSOIJIWQpMqefFcFch2OgnzA.jpg" width="400"><br>
 
 اکانت ارتش کویت در X:
 پدافند هوایی کویت هم‌اکنون در حال مقابله با حملات پهپادهای دشمن است.
@@ -330,42 +353,6 @@ VahidHeadline
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79565)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-24 18:07:06
-
-<img src="https://cdn1.telesco.pe/file/mI2LJOl993rHB--R8VKJFb0kvnJzPNe-lJ5UtK9GKf7WCT5wv4506IYLi4OqHs1wly44niqy_RzzSHxQzBA9lARjZ3A-EBCnC51J9FXGXrQXRSZu7oyr7fBCzQ-Nf4ov3jq-CuOj2zyMs72kMnH_1P_l3Hip48dKeEPq-kU_TkjiHcTwV4wrlRLZG0kdvTIGrgm1IWEFBYTL1kwgOjX4WdXih2aunsxXsnQiEme4MNdLps1fli4VKevyh_qCiiHUJCPQfR8vbynOfQ7ucs9PGpyMTreH2H_ldXB9LW8mhs8xFOCbF0k-GIUJr9Q7-Z9Rg-rRKhSZN8MlHZW7K_zGBA.jpg" width="400"><br>
-
-دادگاه انقلاب اصفهان «امیرحسین طغیانی»، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، را به اتهام «محاربه» به اعدام محکوم کرد. طغیانی در زندان دستگرد اصفهان محبوس است.
-خبرگزاری هرانا پنجشنبه سوم دی‌ماه ۱۴۰۵ به نقل از یک منبع مطلع نزدیک به خانواده طغیانی از صدور این حکم خبر داد. جزئیات اتهام‌ها و مصادیق آن‌ها همچنان در دست بررسی است.
-امیرحسین طغیانی و پدرش، «محمدمهدی‌ طغیانی»، در بهمن‌ماه ۱۴۰۴ در ارتباط با اعتراضات دی‌ماه در زرین‌شهر اصفهان بازداشت و پس از مدتی به زندان دستگرد منتقل شدند.
-رسانه‌های حقوق بشری پیش‌تر گزارش داده بودند که دادگاه انقلاب محمدمهدی‌ طغیانی را به اتهام‌هایی از جمله «اقدام علیه امنیت ملی و تشکیل گروه به قصد براندازی» به ۲۱ سال حبس محکوم کرده است. نیروهای امنیتی پدر را از روی تصاویر پهپادی اعتراضات شناسایی و مدتی بعد بازداشت کردند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79564)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-23 17:27:40
-
-<img src="https://cdn1.telesco.pe/file/MDinx0yuWbOMa6iEa768LNFdegA_e02MW59rmOXb229LWGFbeTjQ2SojB0KAiHGiJ_-sfNhK6gOBFn7PPPR0B1HnoCklpQgxO35xequd-u7zKZQaI5aZVtolk77oBtuNhXIAijo-ut2jwnFbrbKPbIKyR2bOVuGXtzV94thU9U2pII-3g6ZvwyzpkQoUV3GUyVujAkfNEUrde-llAMBJsvYxtypGXy1B_29fWitWi-b84coqvCREHTfQg5X6ZxbUFm0WrfWqGg9TCwf8Zea2aBbxuWk1oGjjoWAz9JgsPXxeZE2RgM3JdTK8Y3iPNXTn_ZHdKfUjVX8D2G1DxrmUnA.jpg" width="400"><br>
-
-تاکر کارلسون، مجری محافظه‌کار آمریکایی، در شبکه اجتماعی ایکس مدعی شد پیت هگست، وزیر دفاع آمریکا، در نشست مارالاگو با گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار حمله به زیرساخت‌های غیرنظامی انرژی ایران طی ۱۰ روز آینده شده است. به ادعای کارلسون، مارکو روبیو تنها مقام حاضر در نشست بود که ظاهرا از این پیشنهاد حمایت کرد.
-پیت هگست در واکنش به این اظهارات، ادعای کارلسون را «کاملا دروغ» و «تلاشی شرم‌آور برای بدنام کردن» خود و همسرش خواند. دونالد ترامپ نیز پس از دیدار با آیزنکوت اعلام کرد که در حال حاضر برنامه فوری برای عملیات نظامی جدید علیه ایران وجود ندارد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79557)
 
 ---
 
