@@ -3,8 +3,26 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-26 01:16:01 </h5>
+<h5> 🟢 Updated at: 2026-12-26 05:25:40 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-26 01:20:45
+
+<img src="https://cdn4.telesco.pe/file/nj3zYVhx-7dWsyUQoHAuS57X8KunVTpz6hCYNcr35TG1fgjeuWlWFWECsS8iFobJXGJ4Y9k4h6wNt1H0ncQPQemNuhVFgMM4Gw6ndyBGkXYZu8_3SkOgttnMudDte31EI8AqmIOl-bKI7tfVA8YCGIWb52rq0y0Qm66Uih30QvEQGsY8S0EV4v4CuIN5lMQ0ICspal-Udvgm0POvlujoJuw1NoajesZT7NmmW_YNWILzdS1R7dOa_G_V5dHbe5Cyi9pMZVCJSHN0dZv_-o_OG9wWkSLQdtgJpIcTjDuXoY0Ta0M45x6S17joogi4S9NxIESBBoUXobZzMIamHuxXxA.jpg" width="400"><br>
+
+گادی آیزنکوت، نخست‌وزیر اسرائیل، روز جمعه در پیامی در ایکس از توافق با آمریکا برای تشکیل یک «مجمع راهبردی» جهت بررسی «اهداف محقق‌نشدۀ جنگ» و برنامه‌ریزی بلندمدت — فراتر از برنامه‌ریزی عملیاتی — خبر داد.
+او با اشاره به دیدار سه‌شنبه خود با دونالد ترامپ در فلوریدا، این مذاکرات را «عالی و بسیار ارزشمند» خواند و گفت بخش‌های علنی‌نشده آن بهتر است محرمانه بماند. آیزنکوت افزود که پس از بازگشت به اسرائیل، نشست‌های سیاسی و امنیتی برگزار شده و طی هفته‌های آینده وضعیت جبهه‌ها به‌دقت بررسی می‌شود تا برنامه‌ها برای تحقق اهداف باقی‌مانده جنگ بازنگری شوند.
+نخست‌وزیر اسرائیل تأکید کرد دولتش هنگام تصویب طرح‌های نظامی، علاوه بر هدف حمله، بر نتیجه مطلوب و مناسب‌ترین راه دستیابی به آن تمرکز خواهد کرد و صرفاً به دنبال سریع‌ترین یا پرجلوه‌ترین روش اجرا نخواهد بود.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79579)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-25 23:12:42
@@ -161,7 +179,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-25 04:33:38
 
-<img src="https://cdn4.telesco.pe/file/C720nEF5MQvCZTc71QI08tD0ThBpHZgpe-JAAYe2lnS3hc3sp5Piqlwfbm0_kJScPw2j6SqFyrEIy4wmF59kxlc-tvF2pPZChXWpwnk0BpM4z7KfU1GpxY-RSb1risxJw8At3VE7YHWWCfd8MjopRNtVJZe7-RAWGib_NSYuez21Pf5GlWeHDSMLfx9Olf-g-CpS8hKrvojKfmi4yRVUkRALeehmwuDu0C4gNJ_isRDsLhLyB9UVb2XxJSAczicF7fvhjJ2AnDdXq7DZXnjqRGK5CVx7OYRzhZbQ1yQ16BAlP8SQw19VRGbJ1qhn0fzNiR12WqniRxvclTNvAbI93g.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/clm3X80TylrUKE9N5nCL6nhNMoCLQXBlENTVXrKiTQwo2ZoGhjYiQx2EeD6Ubiok-pEtfbETNTF60uvtPUnF42g4rLOTp9fN-5TtfCHXamddE7J4iz4_zfcaYPq0fWlN6wstk8xMktI42ybRlcn7fewTQ9tHnENqbvWtJ-mWpAQLzVNj4YFeMP4ZxfP7yKL9H-8Y_jWdrsAOC5q8JTejvyQMuT748zrBYgDVVHsmcacOpOBSOi7Ntd3WbGjqLbxroy_NHheHY4auQV6gCj4SJCI_iR9c3ZIAF5y-tM9-9PUv9bJFTMA7jkg5Ji6SJFYPgLGho_5B0sZsIJB-HmbRVg.jpg" width="400"><br>
 
 سپاه پاسداران در پیامی که گفته به مناسبت کریسمس خطاب به مردم آمریکا منتشر می‌کند، ضمن انتقاد از سیاست‌های واشنگتن در خاورمیانه و حمایت این کشور از اسرائیل، هشدار داد که در صورت ازسرگیری حملات نظامی علیه ایران، تولید نفت و گاز در منطقه ممکن است برای چند سال مختل یا متوقف شود؛ اقدامی که به گفته سپاه، پیامدهای اقتصادی گسترده‌ای برای آمریکا و کشورهای غربی خواهد داشت.
 در اطلاعیه مفصل سپاه پاسداران که بامداد جمعه چهارم دی / ۲۵ دسامبر به وقت ایران منتشر شده گفته است:
@@ -338,7 +356,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-23 17:27:40
 
-<img src="https://cdn1.telesco.pe/file/bJ_o855MxjmCBJAuq2tL7egCovVqNOUriPjCgWsWQ5RCuig56nz4M_pHzrk-I5ibrXBhQve5_3irMY6Pe6o-PDOWgpI_5Akl-GGmBh_4EQe3VCUQe-LwwF-ysQDXMSVZrryODpimcfuzr4WCbgFHNiWRwNbl80mTHN__mBHn0xjPPfn-RzVxe201ljIpoQLDN-uO9npX-awVRBPGVMB921ZJ7U_o7XNxbPrzCkdRFxRkd5n2YOQhI10RWx_rHtn6BvrRlYQilFhpe0DNL_U1w23F9x0PFwgnoZUmgIhqUqQUI6d-ZdNmx_ZmBMfxdeI-H7_CqCHeVrEUnzvwbD28Cw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/MDinx0yuWbOMa6iEa768LNFdegA_e02MW59rmOXb229LWGFbeTjQ2SojB0KAiHGiJ_-sfNhK6gOBFn7PPPR0B1HnoCklpQgxO35xequd-u7zKZQaI5aZVtolk77oBtuNhXIAijo-ut2jwnFbrbKPbIKyR2bOVuGXtzV94thU9U2pII-3g6ZvwyzpkQoUV3GUyVujAkfNEUrde-llAMBJsvYxtypGXy1B_29fWitWi-b84coqvCREHTfQg5X6ZxbUFm0WrfWqGg9TCwf8Zea2aBbxuWk1oGjjoWAz9JgsPXxeZE2RgM3JdTK8Y3iPNXTn_ZHdKfUjVX8D2G1DxrmUnA.jpg" width="400"><br>
 
 تاکر کارلسون، مجری محافظه‌کار آمریکایی، در شبکه اجتماعی ایکس مدعی شد پیت هگست، وزیر دفاع آمریکا، در نشست مارالاگو با گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار حمله به زیرساخت‌های غیرنظامی انرژی ایران طی ۱۰ روز آینده شده است. به ادعای کارلسون، مارکو روبیو تنها مقام حاضر در نشست بود که ظاهرا از این پیشنهاد حمایت کرد.
 پیت هگست در واکنش به این اظهارات، ادعای کارلسون را «کاملا دروغ» و «تلاشی شرم‌آور برای بدنام کردن» خود و همسرش خواند. دونالد ترامپ نیز پس از دیدار با آیزنکوت اعلام کرد که در حال حاضر برنامه فوری برای عملیات نظامی جدید علیه ایران وجود ندارد.
@@ -348,31 +366,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79557)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-23 17:24:46
-
-
-
-«شما ندیدید آن‌جا را چطور ویران کردند.»
-این پاسخ «محمد محمدی گلپایگانی»، رییس دفتر علی خامنه‌ای، به پرسش خبرنگاران درباره سرنوشت وصیت‌نامه دومین رهبر جمهوری اسلامی است.
-او می‌گوید جست‌وجو در ویرانه‌های محل زندگی و دفتر کار خامنه‌ای همچنان ادامه دارد.
-حدود ده ماه از حمله ۹ اسفند آمریکا و اسرائیل به مجموعه معروف به «بیت رهبری» و کشته‌شدن علی خامنه‌ای می‌گذرد و وصیت‌نامه او هنوز منتشر نشده است.
-پس از حمله، مقام‌های جمهوری اسلامی مدعی شدند که وصیت‌نامه در بمباران از بین رفته است.
-اگرچه سال‌ها پیش گفته می‌شد نسخه‌ای از آن در حرم امام هشتم شیعیان در مشهد نگهداری می‌شود.
-گلپایگانی در این گفت‌وگو درباره سرنوشت آن نسخه توضیحی نمی‌دهد.
-وصیت‌نامه رهبر در فرهنگ سیاسی جمهوری اسلامی می‌تواند سندی سیاسی و امنیتی باشد.
-گلپایگانی که از حمله جان به در برد، در پاسخ به پرسش درباره این سند، از ویرانی بیت و ادامه جست‌وجو در محل می‌گوید.
-هنوز روشن نیست در این جست‌وجوها نسخه‌ای از وصیت‌نامه پیدا شده است یا نه.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79556)
 
 ---
 
