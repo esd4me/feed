@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-26 11:34:05 </h5>
+<h5> 🟢 Updated at: 2026-12-26 18:55:12 </h5>
 </div>
 
 
@@ -27,7 +27,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-25 23:12:42
 
-<img src="https://cdn1.telesco.pe/file/YPeXQHZv59z_sin-Bb7JsgOwawHGTVA-LSJPJxYZHYz7_dMx8s7_gJhCUP6qDHk460e9iAUt0NkvkmKk2Y8a8dJBYxMhMltUI923vkgHi9qCRG8Ps7QjR19GvvfiQNkyj1hBGV2C5ElN5bcNUtN4EfBnAUqYQrTnD-vD4MABevJQwqvowQFjBLWfjd5HbU4lJoD4AXWzejlG2pi8TzQi48KrbfJ6M_TA7gzJR9iDhDvVNra9Uevzti9SUG1vpUYZtwB9BXexLx_weBVDInTSr-omc1WlgCJzE3FNiJW_BxW7FvsTt5MukXSgmJTS_3ii6CtM6zhBz9ej9PI2nupErQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/q3GRUznm7YQ59-R6yc6YVQelL0WPDOLKl2IcMdpbYJx5gTlZvGXkJw_voF5dHBRNrDySzpE92Zjmz8zawVe85WTMnUaSBADaoLlm9lob6NYf3FxgFYYz4Pp8QKAqx82Dr9CkZHXLRJHoxHSFxG-kT69y952gr864wqreujcXy_9vV-2R8II1mzBx7eA5K4Q8mWtltB8FK2Er22m2AZt5yM9CSTUq28b_vXuDLbgS3yW9qdjQjL32HPECGkrExazN5Dp82985OXShzYavDo2E2L-KWRBrbAHSLanIHbHEvEnkfNZ0qwcKxv0_YQy9mr1PVbnIiaozIYIp-9MqysPLrw.jpg" width="400"><br>
 
 کتائب حزب‌الله مسئولیت حمله به یک پایگاه آمریکایی در کویت را بر عهده گرفت
 کتائب حزب‌الله با انتشار بیانیه‌ای جمعه چهارم دی اعلام کرد نیروهای این گروه پنجشنبه سوم دی یک پایگاه آمریکایی در کویت را هدف قرار دادند. این گروه گفت حمله در واکنش به عملیات اخیر آمریکا علیه عراق انجام شد.
@@ -132,7 +132,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-25 19:35:46
 
-<img src="https://cdn1.telesco.pe/file/DcqJ4EnQNaa2rglUhTl9JKGM_KiZ-As9zal2RAcWUKhJKTlPzLvscchuWkVVT-uGN0rHoTFsCo6NrxDriE4Q00nwLvdBZn7mnd5_fGG0mG6J-CH1altWY8gUfLo7JzVfv0N7og7oBHusxdYJcH4cLpIXJ-JfwNXps2u4w4rAwNM16QKxE3fBllr9KLeBtOXvESjbYipN2_fTGjDXJOwp50SCXP0IkiTLFILq6GCwC_ejLzqOCU3yNaqi8VdHx-5fqKpWdc_ke0g7nrOp4Be36c_f6fUpfbnP_EzwQlqrubL8A3YwNwRd3o-ej8ApUQ0ti-M_fepqX_hvk156hoB1dQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/uPn0cHj1fcBaTjrIji8UurdRk4zO4z1LhxqWNSN6sDtaKWhc6W59i-JiEH4fGPWMSRxus_DrK0Kh9WJ7jDOTKznoa0X8mN42rQeFqb_hYihbvkRIqbq-YveOBk5Q7gt21mwkDlrires9R1obT7NHgAMOYA4n71dqsv2jDd_stiGr7_En7uCLluQ1IKiPi7KTpLJyetp3vuXtz9Ow-57AajFkBZn_kngFTPh_fGTj2_s_41Cl3Y0aQA7AL3cxI_smKsVUSZsrK7UwcHihL6CFlTYrGRZBFpcfdRcacJbOWUz_2Gvxt14pQER6gUyRAHVJSvDVPXEf9QDyeIG1Uqwrsw.jpg" width="400"><br>
 
 خبرگزاری هرانا جمعه ۴دی۱۴۰۵ گزارش داد که «علی آقابابایی» از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، از سوی دادگاه انقلاب اصفهان به اعدام و ۱۱ سال حبس محکوم شده است.
 آقابابایی، شهروند اهل کردآباد اصفهان که در زندان دستگرد این شهر محبوس است، با اتهام‌های «محاربه»، «بغی»، «اغوا یا تحریک مردم به جنگ و درگیری با یکدیگر» و «توهین به رهبری» مواجه شده است.
@@ -204,7 +204,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-24 23:01:34
 
-<img src="https://cdn1.telesco.pe/file/v6VUcLYALFZI19_A3erUf0qxCxoHmSEcemNtOjb68Z4awNSjcikx6MghVfpOKpj1zmxh5v0l8jo_hK9pyvB50hHOp4yoAYyXuoBvv37M4vTKV0hsSziTrE5ixagBmo0pzS1AzAC93kCAUOmlwbmt5f4bfL7sD0Z3xQzkTzTsOOiUvw-XufIATJzt4DVUI8NtjeVKP3Lf0vVQLs-qzgvyIuhPz3oaQjSx6vp8hQV6XLjNE1wEs7MVIem9V0tcn2Ejk390zTXxNnHRXhAZpDAMwdwRRZyQu4adMD4pPE2JmDPHWn4_GGRtQHQSy_h2l-Vx4T0aK1fhNHFO6qswap2DpA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/KPpkT6x28fJWZPIS4SPRUXonygQgBjEJer4dirB2plHntxX2mJ2C1BMB2bWwsSDm85TPEas8hRR3fHD4aVA3SJ0MiljL8Naq6NUB9Z3PbGP7XuodQwjF6BQKGp3N60Etf0VtC2G5SaA5nSzhQKosWeNaOyF32qYKJU0_Y4-vctKEkg-F5zYK9CN7INTTWG7iRPCcQibCU0jvPRfgonM6CFDIhsq6lga1moE48HLcGD_DOSsqRyNhHoNUbb0vmvBWQy39_UsC4JcPwcJzDKNXDPPhK-tfbFoHYQOAYDh9UeAifHIwzuUrEZOCPGOOa8IDNk3P0Dkn1HvotVMDvL-3cg.jpg" width="400"><br>
 
 پست اسکات بسنت، وزیر خزانه‌داری آمریکا
 ترجمه و توضیح ماشین:
@@ -298,7 +298,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-24 18:07:49
 
-<img src="https://cdn4.telesco.pe/file/IWO6Vx41tp8Tsn1vpFZIGdWuQuK-N-rNIu39Rh0DMG9hIaETth-9EA86Kzxva6PiF65W0wU8Z6nLbvMSxUywpaWCT11gtY_9szDA6ZetSlty6soo5C7snu07lc7kAlkiI9KI7yeYuez7CYJUa1vUo6j7zfUImgAsjArYs1Fx6NXv9cKY-K_tSwAoGZI2uKpZ4BjMBxDH1CI6iX0h2InusxBU4BEG1sHHt4BQHTT51txujUiJm3RTTmRafkYAQvcYjy9XRrDzNg11LC9XCXzoDg1SBwhfdxwh1G5VaG5D02ylmBBHI9503zLnEFCghXbs1zXNGw7tOONJZfxSBNdL8A.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/omzzRaZitToXDwSbQLh8lg7JVLv27lftD2ol3aaKJk63a8lby27PkksTvVQmONfNxbicyhmom_VcJUz_WEYZnAhA1aN25XPPPUYUMemDowUSU6CW0LsPligKhblE1F9iiRCK70fkp6M68X4eqDJsu7mFQaBVTSx7n1u260_7Q9n1_vhPSSiORfyf_60ivCZk5u9U-P3kP0k1kovDtgOMab_8t7P-Ta5DgnEfrQnGhZe3DSvMlmz814HcuWWI7rrAELDQVrGbUnwxt71vl_nU29FQkWecfFQG1HG01ZPe-jMnAY8Z3KwOIEBSVBBu03Zc4Zc1q0HzAekmx9Yl-enRpQ.jpg" width="400"><br>
 
 امانوئل مکرون، رئیس‌جمهوری فرانسه، در پیامی در شبکه اجتماعی ایکس اعلام کرد که با مسعود پزشکیان، رئیس‌جمهوری اسلامی ایران، گفت‌وگو کرده و «شدیدترین محکومیت» پاریس را نسبت به «اقدامات خصمانه ایران علیه فرانسه» به او ابلاغ کرده است. مکرون تأکید کرد که این اقدامات ابتدایی‌ترین قواعد حاکم بر روابط میان دولت‌ها را نقض می‌کند و باید فوراً متوقف شود.
 رئیس‌جمهوری فرانسه در این گفت‌وگو همچنین بر پایبندی پاریس به ادامه مذاکرات با میانجی‌گری بازیگران منطقه‌ای برای دستیابی به یک راه‌حل پایدار جهت پایان دادن به بحران خاورمیانه، به سود تمام ملت‌های منطقه از جمله مردم ایران، تأکید کرد.
@@ -316,7 +316,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-24 18:07:26
 
-<img src="https://cdn4.telesco.pe/file/N8QOLZWSBLr2rX6_Reh4TJ7qypBORQqNf_p9akVF4IE7lziLdOH9BS0i6wZeAQor1y6OYRyQogNxF5ElLsHkxIXykqQMw8b_ozxJTTtkFcK3-YY-_xRVO1dpYKcHxBxO4-zWy4ZXlv0U2l2e5I7ZkTeS9SSdI3CNxsS7cKzC1EBWldthT3RTuCfvLYigkoZsbJcNytDrCoTCOj91C6RULhXvvP3p4vdYxVD11wiSt1BAzNBXwm9mYCtt37XGjLpsqnddIxajo3O56cHabqIZ40VsqEtAsIAnXCqlnVV_xsSxUKsJ_5M0BQAONTfU5myThkKeWFaqDmXvNBRh9oQ1fA.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/RrTdgvB7097Bd1H9hmoB1vrCPnw08u1wR5HJ1EGbtllxxWTAYLVcq5jTa-Mum1XmPT7DG8ffa9eP4yYuHobO_ihiX3VQg3xdboXksjHlKFf8-vGOgwor6uslKDJyXV3MjnH1PTyBN3e_UaTHTwYk4orNdUuMLyI9u6MX-WgE-o1cwbWMXzBSSKe2Vvsk54bE2tu1r3noyaAOtwnw4vtuHAB0DpFrqc8AUIK1RHZ11HCVw9Rxk5bNTZc3scwFV2u2DsQgh8OwtB8uZ85Oe3XngJqUOb9f7j71J2iLtwn3NF2RsBMg521787LxM9a2VZcw0fkz6YUHub5x4TBEqv7v2Q.jpg" width="400"><br>
 
 شهریار شمس، فعال دانشجویی و دانشجوی اخراجی ِدانشگاه آزاد تهران شمال، روز چهارشنبه، دوم دی‌ماه، در حساب کاربری خود در شبکه اجتماعی ایکس اعلام کرد که بابت پنج اتهام در مجموع به ۴۳ سال حبس محکوم شده است.
 بر اساس تصویر دادنامه‌ای که او بخشی از آن را منتشر کرده، در صورت تأیید این حکم، بالاترین مجازات یعنی ۲۰ سال حبس برای او قابل اجرا خواهد بود.
@@ -337,7 +337,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-24 18:07:06
 
-<img src="https://cdn1.telesco.pe/file/V-gEPmUzDgg5IvhEn8mk9NrEg4qOWE_6_-6Lg4mo4gpG3XOYJlHFMCdqrFQNuS2WGX92i1Fi9sd15ytbefdCWKAbyywLOzFaajQKSX4vurW34pWYFL63KdhoJkArDY6LfVU7G7MsEj1wITxDas4fGSnp5I3wvCr7SzKpC2VX_iVjCFLvSrowqOEKa1Ya73A8A9_nnSJ-tSO6FntrhA7CHA4tLqK0Ya_gMgcYsUiN_ik_KWxJgFVlgNhRmq3Kr85PxAO8rj1PPT9-kzWECsECBenwDJ4Wmas6bdJYs5QCscNbJACMhpFnJuw2deReAF1mrLBxC50fmczZxMPT8kckKg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/mI2LJOl993rHB--R8VKJFb0kvnJzPNe-lJ5UtK9GKf7WCT5wv4506IYLi4OqHs1wly44niqy_RzzSHxQzBA9lARjZ3A-EBCnC51J9FXGXrQXRSZu7oyr7fBCzQ-Nf4ov3jq-CuOj2zyMs72kMnH_1P_l3Hip48dKeEPq-kU_TkjiHcTwV4wrlRLZG0kdvTIGrgm1IWEFBYTL1kwgOjX4WdXih2aunsxXsnQiEme4MNdLps1fli4VKevyh_qCiiHUJCPQfR8vbynOfQ7ucs9PGpyMTreH2H_ldXB9LW8mhs8xFOCbF0k-GIUJr9Q7-Z9Rg-rRKhSZN8MlHZW7K_zGBA.jpg" width="400"><br>
 
 دادگاه انقلاب اصفهان «امیرحسین طغیانی»، از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، را به اتهام «محاربه» به اعدام محکوم کرد. طغیانی در زندان دستگرد اصفهان محبوس است.
 خبرگزاری هرانا پنجشنبه سوم دی‌ماه ۱۴۰۵ به نقل از یک منبع مطلع نزدیک به خانواده طغیانی از صدور این حکم خبر داد. جزئیات اتهام‌ها و مصادیق آن‌ها همچنان در دست بررسی است.
