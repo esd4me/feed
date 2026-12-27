@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-27 07:03:38 </h5>
+<h5> 🟢 Updated at: 2026-12-27 14:20:31 </h5>
 </div>
 
 
@@ -66,7 +66,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-25 23:12:42
 
-<img src="https://cdn1.telesco.pe/file/q3GRUznm7YQ59-R6yc6YVQelL0WPDOLKl2IcMdpbYJx5gTlZvGXkJw_voF5dHBRNrDySzpE92Zjmz8zawVe85WTMnUaSBADaoLlm9lob6NYf3FxgFYYz4Pp8QKAqx82Dr9CkZHXLRJHoxHSFxG-kT69y952gr864wqreujcXy_9vV-2R8II1mzBx7eA5K4Q8mWtltB8FK2Er22m2AZt5yM9CSTUq28b_vXuDLbgS3yW9qdjQjL32HPECGkrExazN5Dp82985OXShzYavDo2E2L-KWRBrbAHSLanIHbHEvEnkfNZ0qwcKxv0_YQy9mr1PVbnIiaozIYIp-9MqysPLrw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/jVlVhX45O5kIog3GZ8jLRLdWOmFjTzIjDRFXRLXbZkN6911dlVkvwokfQcjpdROy_G4-tUWL-DKk4oW8oazXno1KJN7TwEx4YUGERj1Cd3X4IHY3GmIrKrFwZHV7xC-84AzZxCTS01uanEJs4qsVkDLqnVKIwbvNTKYirR-0DAWA8TOU2p9gggVWXv2O9vj-mYlLvLAAO_q0UmvFcYQl7Oaw7yyqrv7v1kSzW-dlO73T5huUhmbKEK6FZAAqyuYZgDRkfii7R23Jg2QNg93h90OkiFyROTXiB7n32CwJalaCc7C9ODttKxB6NwXjbCvKHi4gE8spvBJ5anSrq1HGNw.jpg" width="400"><br>
 
 کتائب حزب‌الله مسئولیت حمله به یک پایگاه آمریکایی در کویت را بر عهده گرفت
 کتائب حزب‌الله با انتشار بیانیه‌ای جمعه چهارم دی اعلام کرد نیروهای این گروه پنجشنبه سوم دی یک پایگاه آمریکایی در کویت را هدف قرار دادند. این گروه گفت حمله در واکنش به عملیات اخیر آمریکا علیه عراق انجام شد.
@@ -171,7 +171,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-25 19:35:46
 
-<img src="https://cdn1.telesco.pe/file/uPn0cHj1fcBaTjrIji8UurdRk4zO4z1LhxqWNSN6sDtaKWhc6W59i-JiEH4fGPWMSRxus_DrK0Kh9WJ7jDOTKznoa0X8mN42rQeFqb_hYihbvkRIqbq-YveOBk5Q7gt21mwkDlrires9R1obT7NHgAMOYA4n71dqsv2jDd_stiGr7_En7uCLluQ1IKiPi7KTpLJyetp3vuXtz9Ow-57AajFkBZn_kngFTPh_fGTj2_s_41Cl3Y0aQA7AL3cxI_smKsVUSZsrK7UwcHihL6CFlTYrGRZBFpcfdRcacJbOWUz_2Gvxt14pQER6gUyRAHVJSvDVPXEf9QDyeIG1Uqwrsw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/gJuSZKuhKrkrKLZDIu24bz29zKYxnX_LxRDs-Q6U6kxxaBKu3rRGXE4D3jGYSVAmeKhzaPVawfy9_-HKNyw9-FsI7p1TiWYLHzyl37ovicAsJmS2q5aob3j-khl83liR2BlcrX49IxZhksudFZ09qAMv_R3nHcc-XZGhq0ACKWQym92w3M0W-5YPVt44p8ks5F1gG_lGlFpBSsaP-0m8wMvG7VRNvQTzQy_Vo86Fw8tOVHYwITj3NUnVFiqAPlXs4yhIStAT7wPo9g46xpiDYkOZjFcuNtS8U_UhMEpvxXBdiLyUBfr9oAYn_oJzWDiXqYk7muKLxG7uAMlIrnug8w.jpg" width="400"><br>
 
 خبرگزاری هرانا جمعه ۴دی۱۴۰۵ گزارش داد که «علی آقابابایی» از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، از سوی دادگاه انقلاب اصفهان به اعدام و ۱۱ سال حبس محکوم شده است.
 آقابابایی، شهروند اهل کردآباد اصفهان که در زندان دستگرد این شهر محبوس است، با اتهام‌های «محاربه»، «بغی»، «اغوا یا تحریک مردم به جنگ و درگیری با یکدیگر» و «توهین به رهبری» مواجه شده است.
