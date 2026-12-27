@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-27 02:44:35 </h5>
+<h5> 🟢 Updated at: 2026-12-27 07:03:38 </h5>
 </div>
 
 
@@ -218,7 +218,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-25 04:33:38
 
-<img src="https://cdn4.telesco.pe/file/clm3X80TylrUKE9N5nCL6nhNMoCLQXBlENTVXrKiTQwo2ZoGhjYiQx2EeD6Ubiok-pEtfbETNTF60uvtPUnF42g4rLOTp9fN-5TtfCHXamddE7J4iz4_zfcaYPq0fWlN6wstk8xMktI42ybRlcn7fewTQ9tHnENqbvWtJ-mWpAQLzVNj4YFeMP4ZxfP7yKL9H-8Y_jWdrsAOC5q8JTejvyQMuT748zrBYgDVVHsmcacOpOBSOi7Ntd3WbGjqLbxroy_NHheHY4auQV6gCj4SJCI_iR9c3ZIAF5y-tM9-9PUv9bJFTMA7jkg5Ji6SJFYPgLGho_5B0sZsIJB-HmbRVg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/Bqj1OaYXUbsI--bSk9hN3KZTMWrWWaUXOyJNSa4iCsSXnZjZtHdfeR8N-6hhA0a9G2uoMLgXnkbLjLq-EIuqp49eA8tPld5CsmxYoMGRyiv8NCwyR8MC2E2QGVK_PAzy_G1IlKUbueivo2H2nyCtsL2rIKziMstbUGIJB8X357pgHsIGHAxgXTK9FXPzQJLhbQMa-0NqIp34Iidwwau7ntXMsHMi8ZT-6x0yDG7m4V0ZQtAPd9iwRHBrpHrRvm2usMTUJEDJbt-znvCWecTFUWWvzojhcapsky33MDjiGGJVG8OYgR5pntQ_RA3m2NAFaNW5bPXmW2k5C-8gOHqk6g.jpg" width="400"><br>
 
 سپاه پاسداران در پیامی که گفته به مناسبت کریسمس خطاب به مردم آمریکا منتشر می‌کند، ضمن انتقاد از سیاست‌های واشنگتن در خاورمیانه و حمایت این کشور از اسرائیل، هشدار داد که در صورت ازسرگیری حملات نظامی علیه ایران، تولید نفت و گاز در منطقه ممکن است برای چند سال مختل یا متوقف شود؛ اقدامی که به گفته سپاه، پیامدهای اقتصادی گسترده‌ای برای آمریکا و کشورهای غربی خواهد داشت.
 در اطلاعیه مفصل سپاه پاسداران که بامداد جمعه چهارم دی / ۲۵ دسامبر به وقت ایران منتشر شده گفته است:
