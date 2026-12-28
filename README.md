@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-28 01:12:40 </h5>
+<h5> 🟢 Updated at: 2026-12-28 05:20:28 </h5>
 </div>
 
 
@@ -189,7 +189,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-27 01:40:09
 
-<img src="https://cdn4.telesco.pe/file/LsEpJzRJFElaF1L_tvIevGVlIO8x80v0jVzRju-6ZJuqMmDqWjPVVFOKjXB4g8JAW_8cTjUGljvuJmweIgN7rmIfLgISgW_1ZutJ3P3yfTUlhkL8kuHevEEX_kGTKsbtDacoQGqX1yTBQT2qRQ8OSICBaZmaUHtJeET0AbxPD3IwirwtqVhiy_iSwaPC5FHzI6S2T9rF8doBYFLooa0TJz5Rvsd8E5rapogQWpSNasXNWkjWHG01XSHvNsR8ayM__H1MIOfuv-OokYhTBNOjbqf-wQO6L80cJw0AeipssYWrCn51Yt79TB7X6Y_EEAb0HJxx4JUwP5s6gmYvGQLozw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/F2Xz1JBBipdXewhV0j6SUopKoTUTRGJHV0mvj5Q_wd-1V0pkb4oBSZeEUicKBxzYbvK-KOkpll0dv5WJ1AE-u9VI5Z-iolC1ateMt3syOK8o5WXjZ-WYB40bew9YPAT3VQW_7upQcgsnvLPfDFbA3Grd03FABn0Oe3437Ftw_uUiSiYkAyuJj7i11eHa-OiUFfhZPzSs2Odygfggx4FGzG-Nrlw4ktJKmfb6VDnFVa5pjTMKol-rP9xKUTKcHI-AAGVDbXGgRv2UO8sn0WEZ1cHp_lQKeimmTL_hwo3FXRQvtcI3ymMivkiph3Iv92duNWFieq6h5zR1r7TAQ4-NyQ.jpg" width="400"><br>
 
 ارتش اسرائیل تایید کرده است که بلال ابوعیسی، رئیس ستاد نظامی حزب‌الله ، را در جبل لبنان کشته است.
 بلال ابو عیسی جانشین در آبان ۱۴۰۴، پس از کشته شدن هیثم علی طباطبایی، به ریاست ستاد نظامی حزب‌الله منصوب شده بود.
