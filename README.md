@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-28 05:20:28 </h5>
+<h5> 🟢 Updated at: 2026-12-28 12:33:09 </h5>
 </div>
 
 
@@ -157,7 +157,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-27 17:45:53
 
-<img src="https://cdn4.telesco.pe/file/N_6jq8Qt52KMbX1rIBXipZMV4II-cFfUD01JEyv0iQGZkei0M5CUcMxRa2V3pqNfIQi_Id1eBQlM3z6cFAnJdsjXjo75t2IPeZgUM6mg5eIr8d9ybB8DDLdxU2iDQEwJecdSbmRQKpZrAnOw6T5TtQz-MgPSx_ji4OIqEUwRCbIjjR4h5x_sOIx6AdiSow6vH5KYsXn3cUn45nCaVRSrIvqwmwJkipBN5F6TWIip_icDXDFuYJHBxim-LWJ83drJntNVSUZR1VLalbG01kwHHlNWJ3HuGUASX8bXAo8iXG-WeClpTSqNmAmk2T_1rKdnvC0Yj5r-lWlK3e7laOeiJw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/i12cUhXEql9XaUuBHbYCnw9rHveLhczfXbw9RpOazuyrf93HEfClpXWnZOW0OJWfdmy923W3TFcuC4KB8SEUYWeDOOsAqbiUp4EpX53_zPzM7NYLvSiUnNlOcxF8VlsNUmsKVi3FwFcyuTaXsydSSH-lFwbMzmJKVgKgnvD4bpUTbMG-viVOqHJUHpYHsOnFCae0W1L4XQZsIPzn-YP_lWQyUGvMPxXKcDnj4-4q8iaohWqABMAHwhNWa4dFU4eQ2e6I_nbx8TZwpnEv59O3To66Ief3zdZ7FrQldws_gqD52fxm9QJiQ86FN8eMYfh4hdG5FR31ULzN7t2f9i1CQA.jpg" width="400"><br>
 
 «مسعود فردمنش»، شاعر، ترانه‌سرا، خواننده و آهنگساز ایرانی که با دکلمه‌های مجموعه «حکایت» شناخته می‌شد، روز شنبه پنجم دی ۱۴۰۵ در ۷۶ سالگی در آمریکا درگذشت. «فتیه عامری»، همسر او، خبر درگذشتش را در اینستاگرام اعلام کرد و گفت فردمنش سال‌ها به بیماری پارکینسون مبتلا بود.
 @
