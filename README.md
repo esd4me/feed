@@ -3,8 +3,94 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-29 15:21:31 </h5>
+<h5> 🟢 Updated at: 2026-12-29 22:55:24 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-29 19:26:08
+
+<img src="https://cdn1.telesco.pe/file/tnE8Wk0EqlWEznVBRs9qSZi2PEZEAhgAURaaZyPS1XUL2IlRpW-IW5AzjmJxL9DNliJNmGt8Z_WX38rmk9ahjHdp63EMwNcZxQ4_2kpt5a-LDiBmpp5ZOf370VVq6jCX63aokP4jIO3kzN2XQ4kgfEU4nVqxqzR2dAL96xe7Kuef5kPysnaAXnyBp-2PNKIgyE3sOI6STFzOKTcH5OGYPOk0ykQ1VK4g2-UsiQjt30HI3gw9UhgzMCKmGFZvv0-xQzSnUfynN7m9lMcjDFTNLvgf7zNYjZ0UPcVHJfEWROYh7MGMSjmS2qTYXLfpH7W-jfMlfFd1EpuNAGAaxYv9fQ.jpg" width="400"><br>
+
+آکسیوس:
+اختصاصی: انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.
+ترجمه ماشین:
+به گفته دو منبع آمریکایی که مستقیماً در جریان موضوع هستند، انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.
+چرا مهم است؟
+به گفته این منابع، رئیس‌جمهور ترامپ همچنان در حال بررسی ازسرگیری عملیات رزمی گسترده در ایران طی چند هفته آینده است. در عین حال، او هفته گذشته به اکسیوس گفت که ایران در وضعیت بدی به سر می‌برد و خودش برای برداشتن گام بعدی عجله‌ای ندارد.
+▪️
+ترامپ و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در دیدار هفته گذشته خود در مارالاگو توافق کردند که گفت‌وگوهایی راهبردی برگزار کنند تا بر سر یک هدف و برنامه عملیاتی مشترک در قبال ایران به توافق برسند.
+پشت پرده
+انتظار می‌رود دیدار ونس با آلون در شهر سینسیناتی برگزار شود، جایی که معاون رئیس‌جمهور در آن خانه دارد.
+▪️
+انتظار می‌رود استیو ویتکاف، فرستاده کاخ سفید، جین لنگ، سرپرست معاونت امور تروریسم و اطلاعات مالی وزارت خزانه‌داری، و مقام‌های امنیتی و اطلاعاتی هر دو کشور نیز در این نشست شرکت کنند.
+▪️
+دفتر معاون رئیس‌جمهور آمریکا و دفتر نخست‌وزیر اسرائیل از اظهارنظر خودداری کردند.
+زمینه خبر
+ونس در چند ماه گذشته مسئول اصلی رسیدگی به پرونده ایران در کاخ سفید بوده است.
+▪️
+او در هفته‌های اخیر هدایت تلاش‌های تازه‌ای را برای شکستن بن‌بست مذاکرات با ایران بر عهده داشته است. او و اسکات بسنت، وزیر خزانه‌داری، در پیامی کتبی به طرف ایرانی پیشنهاد مذاکرات مستقیم دادند.
+▪️
+طرف ایرانی تاکنون پاسخی نداده است.
+آنچه باید زیر نظر داشت
+انتظار می‌رود یائیر لاپید، وزیر خارجه اسرائیل، هفته آینده به واشنگتن سفر کند و با مارکو روبیو، وزیر خارجه آمریکا، و اعضای کنگره از هر دو حزب دیدار کند.
+مقام‌ها چه می‌گویند؟
+یک مقام آمریکایی به اکسیوس گفت این دیدار معمول و یکی از اقدامات متعددی است که دولت ترامپ برای اطمینان از ارتباط روشن و بدون ابهام با دولت جدید اسرائیل انجام می‌دهد.
+▪️
+این مقام گفت دولت آمریکا درباره مسائل مربوط به امنیت اقتصادی و نظامی، دائماً با همه متحدان آمریکا در خاورمیانه در ارتباط است.
+در همین حال، ترامپ روز سه‌شنبه دموکرات‌ها را مقصر طولانی شدن جنگ دانست و مدعی شد مخالفت آن‌ها با او نشانه‌ای از آسیب‌پذیری آمریکا به طرف مقابل می‌دهد و باعث می‌شود ایران همچنان کوتاه نیاید.
+▪️
+او در تروث سوشال نوشت «در مصاف با ایران، فقط یک یارد تا خط گل فاصله داریم. اگر حتی کوچک‌ترین نشانه‌ای از اتحاد میان دموکرات‌ها و جمهوری‌خواهان وجود داشت، آن جنگ
+فوراً
+پایان می‌یافت!»
+axios.com
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79617)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-29 18:09:04
+
+<img src="https://cdn1.telesco.pe/file/otyofhLgtVFVIgtHBc1Y-YxqlsCiiIWaWPPM83pFiQn2SxrXqYDhB_NpzsfECf7I5Omo2N9OQHaOG7FC6GfUQSaFgLTpiZ2rS-cCcyUG_CBp2Zxh5NNnbBZSqJoIgY8SZ99Wk8bdRTmk6YWF-HOfiWEbvgXnmZKzY1VWKkoVePg-a1tLqyMFw0qPDdwR574iYQfpxRM892DSQqrXMUij2Z0ZFrpRs0azhZfEXL4mW9cdbwFPhFxcU3jEhtrIHt3ncP7O56DH4sGSeFGZ8PzHR7PnO_bo4SZI1Ez77NOYWbstdR0C5T7cPfRmOw8DrnWUx_B7dZ7aew3quSXI1REdYA.jpg" width="400"><br>
+
+پست ترامپ، ترجمه ماشین:
+ایران از سر استیصال به‌شدت خواهان توافقی است که برای ایالات متحده و در واقع برای جهان، افسانه‌ای خواهد بود، اما چون دموکرات‌ها مدام حزب جمهوری‌خواه را به انواع و اقسام اقدامات تلافی‌جویانه و تحقیر و تمسخر تهدید می‌کنند، ایرانی‌ها همچنان دست نگه داشته‌اند.
+این نشانه عظیم ضعف و تفرقه در داخل ایالات متحده، یک «گواهی امید» است که تا وقتی آن «امید» از ذهن‌های به‌شدت پلیدشان کاملاً رخت نبندد، دستیابی به توافق را غیرممکن خواهد کرد.
+در ماجرای ایران، فقط یک یارد تا خط گل فاصله داریم. نیروی نظامی‌شان از بین رفته، اقتصادشان از بین رفته، نفتشان از بین رفته، پولشان از بین رفته، روحیه‌شان از بین رفته — تنها چیزی که از بین نرفته تورم است که حالا به ۳۰۱ درصد رسیده است.
+اگر حتی کوچک‌ترین نشانه‌ای از اتحاد میان دموکرات‌ها و جمهوری‌خواهان وجود داشت، آن جنگ
+فوراً
+پایان می‌یافت!
+رئیس‌جمهور دونالد جی. ترامپ
+realDonaldTrump
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79616)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-29 17:52:02
+
+<img src="https://cdn1.telesco.pe/file/d_YifLhD3y65_EqVyxd7mECZta-YfZPFtuuPzJat28puT4MKY9_V2DTxnQT7yjk_pp1lAKs9NsUkbPTG6ZQz2KG_7QjNWjfZGjniiM4LfmVoffCg56VkBOZbja6TaGUi02LojNP__ongbAe2LrsUShFoh0NoJqxZEsqb9pJdpXJJjNbIlEP6cZxp7ZM8F1dCzbeV6b9QlY4ZbAvmQqQa8j9VUhLFuTqvaGlxjbobrfPoGAt8CUq2oBwdJf3GyStIeazo69tguoom6HaQDrhIk0zF-SsHM5udEJNVSusMWg18cD1RSqKKDSh7ufu5cTP4YApe4OSkmjC7UkD9MYguDw.jpg" width="400"><br>
+
+در آستانه نخستین سالگرد اعتراضات ۱۸ و ۱۹ دی‌ماه ۱۴۰۴، شبکه استانی البرز با پخش تصاویر شماری از کشته‌شدگان این اعتراضات آن‌ها را با عنوان «شهدای کودتای آمریکایی ـ صهیونیستی» معرفی کرد.
+شماری از خانواده‌های جان‌باختگان که روایت رسمی جمهوری اسلامی از کشته‌شدن عزیزانشان را رد کرده‌اند، در شبکه‌های اجتماعی به استفاده تبلیغاتی صداوسیما از نام و تصاویر آن‌ها اعتراض کرده‌اند.
+@
+VahidHeadline
+چند روز پیش خواهر سینا کاظمی نوشته بود: هرچی به سالگرد نزدیک‌تر میشیم رفته رفته خود قاتل هم داره برای ما صاحب‌عزا میشه!
+sh_i_i_i
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79614)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-29 05:49:46
@@ -320,7 +406,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-28 14:34:02
 
-<img src="https://cdn1.telesco.pe/file/DAY02Ge2ebC_jUJmGa3CJaA_WOkSfE--cOzDM8GqqQJ0nepiJXcYVynZXKiMy_r3aEWiU5FmMlqRzB78-_1MC2bCRPijzu1O9QbzZmhgelRIF4twQNneXwphrdP6TrJL0S7RRqfzyjfq5J34dxEDz7V6J5KtIUn9XeZFYbn0LpLQYUvf2-urLt7M3LZLTRGtsXPhHq-nwwlHDecCEmvvz3SBf3Ki0kPleIrRZof71meqw_yaCkO0O3oSaha7sRLbKUedR6cCxyAE9CaBqtUpkj-B46q7LEnBEcdQMFpcCZ4RMO9isKE5T4_Xl77nQPuD9moEyZkiFu63IklL8FmTmg.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/RfUei4U4Hg6y8P841BTUtloeF-Hm3AluEJJm55mgKsACmiQZ54Z2nA5ibb17PQtlgQSiBgskiAxy0WlzB0uNxswnUYFPNDNvVy0n1VyGMTBLUpkn2QZPBHTxWTGnRDLHZThgi7QO2Yw0minDHHmPWA1HmTwic7V5ugxfU670Cn5mdd_FuPi5NUvOUgCUJJuEZLRLh9AuY-SEG1hrLSAIg7dX5HKywrWgfSFery1owd2p_IK1NzpD3UV-h5A-rOn-qozcGi0gk7RgQG75MJCQ-8QDH7DYh5hE4sgr64qQYA9Y3qBwBl1PEPthvjxi5UvPRqOCC1Px0DMHesBCVSr7Uw.jpg" width="400"><br>
 
 سلام وحید جان، ساعت ۱۱:۳۰ صدای جنگنده از غرب کوبا
 abban98192288
@@ -398,7 +484,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-28 00:11:42
 
-<img src="https://cdn4.telesco.pe/file/u7K2BnVMp2w5p9oCVohqao6PjSIVBhxwht_aifd2pvzv1xttMTcMjfkWAaCzYSENGQq6rD_HWmpzDw7CGDDEqHyoyWQWbKmkrgg0XHnXRwVKHr91gk_Ss9hDwxcrCerLKwTWxfdqpgIBZFsajY0uICfSmvLwJh2I9S21Gd5-LTVDj0FYjLc3sXSAvrAbe_X0dw8A8NoehpIPjbcn9RaRv57kf69l7il6wKXHTBkWBePbbZZFgWHUTi9XtFqoUxUH9LSXBX-_0RKUa-WIwxrGBCLyo31cdO-ALPy0ZIeq1hvSntRBIAzx8e1J-ePE1m7MTC8hYEKY6yxNJ2j7zO5D_Q.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/oF2K3PR6IAENtYO5pR2fRk4JKj-LKm8cTvOGEVh9eHwMPdynUGq7DgRpNYgpbE_VDSGQeM0orMZPK6sDbRHdPLKw0GgVXtdGkqZa1V8FBm19DK5o60Xi073im1b8YZe6eUyRcG8b7Qagf0ctlYGpM2eZEV5CFzcHhVWQ-11DAXeurmFwAMu0wDbIVu1C_C4VBPXkjZ552aR8uiTsb2jmlBjoqSIw8kBWaSo3W_gbgZpTDH0f2SdCTlszS42Eb15nwupbomG3x3q7MPmE3JtaOPJ2GgdCHNHceksWkPdA7VpqjWvGzKfsLyUbuQi8kg_xIabZwT2CMF075Jnz5PyaKg.jpg" width="400"><br>
 
 خبرگزاری فارس، وابسته به سپاه پاسداران انقلاب اسلامی، روز یکشنبه ۶ دی در واکنش به گزارش آکسیوس درباره ارسال نامه محرمانه جی‌دی ونس، معاون رییس‌جمهور آمریکا، و اسکات بسنت، وزیر خزانه‌داری این کشور به جمهوری اسلامی، نوشت آمریکا در پایان نامه خود یک شماره واتس‌اپ برای برقراری ارتباط مستقیم در اختیار تهران قرار داده، اما مقام‌های جمهوری اسلامی به این پیام توجهی نکرده‌اند.
 @
@@ -414,7 +500,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-27 21:58:53
 
-<img src="https://cdn1.telesco.pe/file/KJATxUSan3Y1y8RLtcpaFbUfPOShzx-ZX8kJSsZVCArnydGtErqSyybF4NuA0l78ie7gKJ8gfB07vWZaMPF4WS8lZGW8VLXD9__XKu1J2c4kPLGcE5doCZ7Hx-JN_O2Plmy1T1HqtQD2SBEl7eeKQuxuK5DEJBt45O6Z3IwSTPgWCVOrITVZMOqg6RDyegazdrGhq_3X4O2pja-LfCi2HkBO5OpXA_QiJ2-nI2bvhE_NCFX7p72gjN7SO538MqA--xlXFMVgAd_bPi7cI5VvZFMNu1BFCLPE_7D6kHskB4v3rowISXTShEQUQOlF-a6FblhgNGqAOwf5zyES2P7bvw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/lluPR0NfQoKxc4IhjbcV6GbYiW2k3rWJ0VOWYxYgf4IdiNAYJ6Rt259XrlUdXNddCUo7laDXdmglXly3VMOZ5WUPtZyZYdyAoI_70tYBOdkvMWJB6-a5PqEY_o4eRgxH4yD-vLTriVfT6nSDLgRxS0HtMOTQQzNVHe65UAqcBnletuZtBP6ye9JDD-XpJ5Jah_j0WRihUpyVAhZnlNj1F_7vGmHvjd8RvndW2GHRyhOzMJUlmOHPeq0DyA3CMkqo4oV6EsJfTh5jijpL7VptRH4NCkyMH7XZ2S5S27BODA1ZGpsr6T2PmPgdvd_efqSde9Uv4mYt2KqPfU0Yvm-sEA.jpg" width="400"><br>
 
 پست ترامپ، ترجمه ماشین:
 ایران می‌گوید فعالیت‌های هسته‌ای‌اش «قوی‌تر از قبل» است. ماجرا از چه قرار است؟
@@ -430,97 +516,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79598)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-27 21:41:54
-
-<img src="https://cdn1.telesco.pe/file/Dg7UivCSn18dbUNswckOkPg3QvERmyf3GXUqUeZaqk57GrorpV9eR3-_nWTkhwkxRyQ5L4cmbfTwy5wpYsU2tFYvWpCErpUxodieDhfbnVIC_JEX0V_yF8YNXhcNkISgInL83bOgizD2VU2IrQ0rXjO-IOVkzMwskcqWBFbcbUsCXZ84aW1cihoDQkTSAUYjT2asluzpdkhfd-4j0hsEguK_aTr3QgdPeGdCs9U9tP34v3pyJiOHThRElouqgHssSpzDOVtbK5k93O-Lux3IvErfulMuT4nuO94Inlr2B9LEeQAjo4693yytQ3nE5kdWLOV83pT4NgsMu7DJsjgNzw.jpg" width="400"><br>
-
-آ‌کسیوس:
-اختصاصی: ونس و بسنت به ایران گفتند «برای جلوگیری از تشدید تنش‌ها» مذاکرات مستقیم ضروری است
-ترجمه ماشین:
-بر اساس نسخه‌ای از یک پیام که به دست آکسیوس رسیده و به گفته یک منبع که در جریان محتوای آن قرار گرفته، ونس، معاون رئیس‌جمهور آمریکا، و اسکات بسنت، وزیر خزانه‌داری این کشور، اوایل ماه جاری در پیامی کتبی به ایران پیشنهاد کردند که «برای جلوگیری از تشدید تنش‌ها» مذاکرات مستقیم «ظرف چند روز» آغاز شود.
-🔺
-چرا مهم است؟
-به نظر می‌رسد این پیام که تاکنون خبری از آن منتشر نشده بود، آخرین تلاش دولت آمریکا برای شکستن بن‌بست دیپلماتیک با ایران و جلوگیری از ازسرگیری جنگ بوده است.
-▪️
-پرزیدنت ترامپ گفته که قصد دارد در سال جدید میلادی درباره گام‌های بعدی در جنگ تصمیم بگیرد. با این حال، او هفته گذشته همچنین گفت که برای اقدام نظامی عجله‌ای ندارد.
-🔺
-پشت‌صحنه خبر:
-پیش‌نویس این پیام پس از دو جلسه‌ای تهیه شد که ونس و بسنت روز ۳ دسامبر در کاخ سفید برگزار کردند.
-▪️
-محور جلسه نخست که با مقام‌های ارشد اماراتی و قطری برگزار شد، هماهنگ‌سازی کانال‌های ارتباطی با ایران و همفکری درباره راه‌های پیشبرد مذاکرات بود.
-▪️
-جلسه دوم با گوراو سریواستاوا، تاجر جنجالی هندی‌تبار، برگزار شد که به شیادی متهم شده است. دولت آمریکا از سریواستاوا اطلاعاتی درباره تجارت نفت ایران دریافت کرده، اما در عین حال از او به‌عنوان واسطه‌ای غیررسمی برای ارتباط با مقام‌های ایرانی نیز استفاده کرده است.
-▪️
-مقام‌های قطری و اماراتی نگرانی خود را از نقش‌آفرینی احتمالی سریواستاوا به مقام‌های کاخ سفید ابراز کردند و گفتند که نمی‌خواهند با او دیدار کنند.
-🔺
-محتوای پیام:
-ونس و بسنت در نامه خود به تاریخ ۵ دسامبر، به اطلاع ایران رساندند که ترامپ به آن‌ها اختیار داده است تا نماینده «موضع واحد دولت ایالات متحده» باشند.
-▪️
-آن‌ها نوشتند که آمریکا برای چگونگی ادامه مسیر با ایران طرحی دارد و آماده است آن را مستقیماً و بدون حضور هیچ واسطه‌ای به مذاکره‌کنندگان ایرانی ارائه کند.
-▪️
-ونس و بسنت نوشتند: «ایالات متحده دیگر از طریق میانجی‌ها ارتباط برقرار نخواهد کرد. اگر دو طرف امیدوارند از تشدید تنش‌ها جلوگیری کنند و از وضعیت کنونیِ نه صلح و نه جنگ عبور کنند، باید ظرف چند روز تماس مستقیم برقرار شود.»
-▪️
-آن‌ها خاطرنشان کردند که ایران از هیچ‌گونه «تخفیف فوری و پیشاپیش در تحریم‌ها یا محاصره» برخوردار نخواهد شد، اما افزودند که مذاکرات مستقیم به هر دو کشور امکان خواهد داد تا «مواضع و نیات خود را به‌روشنی به یکدیگر منتقل کنند».
-▪️
-آن‌ها نوشتند: «ما این پیام را از طریق چندین کانال ارسال می‌کنیم، اما از شما می‌خواهیم در پاسختان به‌روشنی مشخص کنید که چه کسی در دولت شما نماینده موضع واحد جمهوری اسلامی ایران خواهد بود.»
-🔺
-آخرین وضعیت:
-یک منبع مطلع از این پیام گفت که پیام حدود ۱۰ دسامبر به ایران تحویل داده شد.
-▪️
-برخی از میانجی‌های میان آمریکا و ایران، از جمله قطر، درباره این نامه ملاحظاتی داشتند و نمی‌خواستند آن را به ایران برسانند.
-▪️
-مشخص نیست که این نامه از طریق یک فرستاده اماراتی، سریواستاوا یا کانال دیگری به ایران رسیده است. همچنین مشخص نیست که آیا ایرانی‌ها به آن پاسخ داده‌اند یا نه.
-▪️
-کاخ سفید، دفتر معاون رئیس‌جمهور و وزارت خزانه‌داری آمریکا از اظهارنظر خودداری کردند.
-axios
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79597)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-27 21:37:54
-
-
-
-پست اسکات بسنت، وزیر خزانه‌داری آمریکا
-ترجمه ماشین:
-تبریک به سپاه پاسداران انقلاب اسلامی! ریال ایران در سال ۲۰۲۶ با اختلافی فاحش ضعیف‌ترین ارز جهان بود.
-پنج سال پیش، رفیق محسن رضایی، معاون اقتصادی وقت رئیس‌جمهور، به مردم ایران وعده داد که ریال در کنار دلار و یورو یکی از قدرتمندترین ارزهای جهان خواهد شد. از آن زمان تاکنون، ریال ایران بیش از ۹۲ درصد ارزش خود را در برابر دلار از دست داده است.
-حالا او دبیر شورای عالی امنیت ملی است. اظهارات نظامی‌اش هم به همان اندازه توهم‌آمیز است.
-سال ۲۰۲۷ سالی خواهد بود که رژیم مستأصل توانایی تأمین مالی نیروهای نیابتی تروریستش و پرداخت حقوق سربازانش را از دست خواهد داد.
-سپاه پاسدارانِ ورشکسته ــ و درهم‌شکسته ــ دیگر بزرگ‌ترین حامی دولتی تروریسم در جهان نخواهد بود.
-SecScottBessent
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79596)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-27 17:49:27
-
-<img src="https://cdn4.telesco.pe/file/iem7hLa9J91JBYSDnReVwx2n4kB4s4_RgyBgKWLKW-CNgjj5azdXIc5DLY-i4eacyNsQXKw4yH03cPf6WQphuaNrG5s4WR0uIGCBVEwsOV-KHBJM_rR6R_xxOcVKWwUXz1ErFc_A9NRCu9NdFrgdk0BkVvj-QEu7yfsWe93d3IPODogpxNUWd7AUfGbESiJDdGBMZseQLTZYqje_z1p8TTXTEGluIh5JM68lawtYJo5q3JItlOj2mArqStD0wa0wynBoKPYWYwAxcbPInzvopBH20cyRwtZxLV-AFMXybuOIBibKwOeHpZ2uwBdj5yTsS7nDW0o_xAuiEQF4OzXd4g.jpg" width="400"><br>
-
-‌
-از بغداد تا بیروت، تنش‌ها پیرامون گروه‌های نیابتی جمهوری اسلامی شدت گرفته است. در عراق، تهدیدهای کتائب حزب‌الله علیه امنیت پایتخت با اعلام آماده‌باش کامل نیروهای مسلح همراه شده و در لبنان، اعتراضات حزب‌الله به انسداد مسیر فرودگاه بیروت و لغو ده‌ها پرواز انجامیده است. هم‌زمان، ارتش اسرائیل از کشته‌شدن رئیس ستاد نظامی حزب‌الله در حمله‌ای هوایی خبر داده است.
-این تحولات در حالی رخ می‌دهد که دولت‌های عراق و لبنان در تلاش‌اند انحصار سلاح را در اختیار دولت مرکزی قرار دهند؛ مسیری که می‌تواند نفوذ منطقه‌ای جمهوری اسلامی را با چالش‌های تازه‌ای مواجه کند.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79588)
 
 ---
 
