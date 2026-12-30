@@ -3,8 +3,100 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-30 12:19:40 </h5>
+<h5> 🟢 Updated at: 2026-12-30 20:12:09 </h5>
 </div>
+
+
+###### 🔵 Post time: 2026-12-30 18:29:05
+
+<img src="https://cdn1.telesco.pe/file/kNTnMy08G6q9dmZjPjowojaSqnpW8qNq15w_F0GCBbD36TGWOIXe_OtBiApnRo3MCRvRR2P_PVuBU5oGX2d4b_FGajbBAZVyVu_M7WyVALGBrnN-PSqGwXwURVWhpO1snmNmVbZtnUu8qVAFRKQf7cf1A757nx80h3k-WxZP_RA1ZYUYx5JyzjnH-hTraSnE4gBpsLja2aMk5rIuGQDRykuLaP7tod3-Qq0UV4jgTjXSTb2zb-Jw2FCzYUDNJUqVKVa7KrNn9F6iIIhOrX09-ZJ8yy95uiUc9YYozSLgrU057ixMB9BO1Zpd8rbwRjLe5US170uYujw3jdb7zfC_tQ.jpg" width="400"><br>
+
+ارتش اسرائیل چهارشنبه نهم دی در بیانیه‌ای اعلام کرد یک محموله تسلیحاتی را در منطقه طرابلس در شمال لبنان هدف قرار داده است که قرار بود به دست حزب‌الله برسد.
+بر اساس این بیانیه، این محموله با یک وسیله نقلیه غیرنظامی منتقل می‌شد و قرار بود برای تقویت توانایی‌های عملیاتی حزب‌الله و اجرای حملات علیه نیروهای ارتش و شهروندان اسرائیلی استفاده شود. ارتش اسرائیل این حمله را بخشی از مقابله با تلاش‌های حزب‌الله برای افزایش آمادگی خود به‌منظور ازسرگیری جنگ خواند.
+ارتش اسرائیل افزود پیش از حمله، برای کاهش آسیب احتمالی به غیرنظامیان از مهمات نقطه‌زن و نظارت هوایی استفاده کرده است. این ارتش اعلام کرد به عملیات هدفمند برای جلوگیری از بازسازی توان نظامی حزب‌الله ادامه خواهد داد.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79622)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-30 18:24:21
+
+
+
+ترجمه ماشین:
+دفتر بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، اعلام کرد که او هرگز با دونالد جی. ترامپ، رئیس‌جمهور آمریکا، درباره تهدیدی از جانب کوبا صحبت نکرده و این ادعا را «خبری کاملاً جعلی»
+خواند
+.
+این تکذیبیه پس از آن منتشر شد که رویترز به نقل از سه نفر که مستقیماً در جریان موضوع بودند، گزارش داد ترامپ در سال ۲۰۲۵ گزارشی اطلاعاتی از اسرائیل دریافت کرده بود که نشان می‌داد ایران پهپادهایی به کوبا تحویل داده است. دو تن از این منابع گفتند که مارالاگو می‌توانسته یکی از اهداف باشد.
+در گزارش رویترز گفته نشده بود که شخص نتانیاهو رئیس‌جمهور ترامپ را در جریان این موضوع گذاشته است. دو نفر دیگر نیز به رویترز گفتند که نهادهای اطلاعاتی آمریکا گزارش اسرائیل را تأیید نکرده‌اند.
+sentdefender
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79621)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-30 17:42:48
+
+<img src="https://cdn4.telesco.pe/file/mi-D98q_A-ZYzk8N4Oih0rvA0Najr7CyY2Iuj4a2NrtYznC9lomTVKDtJOdihJ3EtKwZT9UhQQcZAF6Bg59NvuU1-i1cw0uRPSGn48iGccbbxDOKEQx6sfUHRfracsDa0bQa2T3RHIhJtyy6PtTGOmQRwZ06lypDmO69FoCe3PMoZY0DoP63EFR3f1pLjVn3vCtaRDvQkrCmPGaKCmL2sTzKQDXeITV074Lhti-01mtIIPED7dR1UhfyXWP3Vo96l8TMwr_zcB2d8o8vNziHPtLQghiuL90_RUv4ngcaNn0AVIGfc0GIX3dImIydqcFZs268S_uhKL7Pwpe8SuUx0g.jpg" width="400"><br>
+
+رویترز روز چهارشنبه ۹ دی‌ماه، به نقل از سازمان عملیات تجارت دریایی بریتانیا (UKMTO)، از دو حادثه در دریای عمان و تنگه هرمز خبر داد.
+یک کشتی حامل خودرو در حدود ۹ کیلومتری شرق فجیره امارات، پس از اصابت پرتابه‌ای ناشناس آتش گرفت. روز سه‌شنبه نیز نفتکشی هنگام ورود به تنگه هرمز هدف قرار گرفت. خدمه نفتکش سالم‌اند و خسارت زیست‌محیطی گزارش نشده، اما از وضعیت خدمه خودروبر اطلاعی در دست نیست.
+عامل حوادث، نوع پرتابه‌ها و میزان خسارت مشخص نیست. همزمان، سپاه می‌گوید دو نفتکش در تنگه هرمز دچار انفجار و آتش‌سوزی شده‌اند؛ ارتباط آن با این دو حادثه روشن نیست.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79620)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-30 17:41:58
+
+<img src="https://cdn4.telesco.pe/file/MVf1XoHTnSvE8tABTKm42K_xnAfkpgR1oMNR3iK-VZwHtrl1241KDfXKKMPE_b6SqEmPtvP3s3BOxtEW7zqJDapwmaG5xnKkjuyiFXd6k2cwPsLLg9WHPzV6Yq6IgCtSz5v3OwUgF-DdxHzh4DlQZ0GhAlf1ylqgoUywgjFIq-h3xJMH7wY2l4z9-R1WkZmc-PBlFGMXmHt0c_N99eOMWvG3glTPQk4ZZbONfbj_l8e2xGy1zLaMm9-vlUuPnS9iW0HEfBKxaaH55evhas5KQoFAGisdR0XUcH_m5s4JG3rMnP_NRF3a2C215542V9TM6pnypQFrohgw2V5NgdPSUw.jpg" width="400"><br>
+
+رسانه‌های ایران از جمله خبرگزاری‌های صداوسیما و تسنیم هویت دومین فردی را که در عملیات ترور اخیر در ملارد کشته شد، علی‌اصغر ابهری اعلام و از او به عنوان «دانشمند بسیجی» یاد کردند.
+در این گزارش‌ها که روز چهارشنبه ۹ دی منتشرشد، به سمت، محل فعالیت یا سوابق این فرد اشاره‌ای نشده و تنها گفته شده که او در حادثه ترور در ملارد توسط اسرائیل کشته شده است.
+بر اساس این گزارش‌ها مراسم تشییع این فرد قرار است روز جمعه در تبریز برگزار شود.
+انفجار دو خودرو در صفادشت در غرب استان تهران که روز یک‌شنبه، ۲۹ آذرماه، رخ داد دست‌کم دو کشته به جا گذاشت. ساعاتی پس از این رخداد، دو خبرگزاری تسنیم و فارس، هر دو نزدیک به سپاه پاسداران، آن را «امنیتی» و «ترور هدفمند» خواندند.
+پیش‌تر نام رضا شهرابی فراهانی به‌عنوان یکی از دو کشتهٔ این حادثه منتشر شده بود. وب‌سایت خبری اکسیوس روز اول دی به نقل از سه منبع مطلع، شهرابی فراهانی را دانشمند جوانی معرفی کرد که مسئولیت «پروژهٔ تسلیحات شیمیایی ایران» را بر عهده داشته است.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79619)
+
+---
+
+
+
+###### 🔵 Post time: 2026-12-30 17:41:36
+
+<img src="https://cdn4.telesco.pe/file/Yez3RzqRWSnaIBPN-DEnKf4TWUvprdPs3FMPmF6_fE_RzHuq8wDxJuQxHFwiFNTyzNAf_nahnWiR_4App42wm4UQwzGcIw_fp_tDo1IGNOzzWmWAf4CiRl3A7icHrgoyHqnxD0JzmtENOfNHkvdCD6sb8mj_aitVtzjFifjRYILW2MYg0y6SGUYZUYjUTzcC8Eq_EV-JbqjNGY5diT0fPPf8Xaj7ES4xwWOVb4AcJ3uSJCg_rxyGdMx_qBUAjx6J2gf1od70Dxrht-pF2pOOifntorub-k_hsadro5konagsGINf0vKNfcjdBC9lngrtS9fHONHm1V63B6tAndbHNQ.jpg" width="400"><br>
+
+حسین فخرایی، شهروند ۲۰ ساله اهل اندیمشک و از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴ در اردکان استان یزد، از سوی شعبه اول دادگاه انقلاب یزد به ۱۵ سال حبس و تبعید محکوم شد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79618)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-29 19:26:08
@@ -54,7 +146,7 @@ axios.com
 
 ###### 🔵 Post time: 2026-12-29 18:09:04
 
-<img src="https://cdn1.telesco.pe/file/otyofhLgtVFVIgtHBc1Y-YxqlsCiiIWaWPPM83pFiQn2SxrXqYDhB_NpzsfECf7I5Omo2N9OQHaOG7FC6GfUQSaFgLTpiZ2rS-cCcyUG_CBp2Zxh5NNnbBZSqJoIgY8SZ99Wk8bdRTmk6YWF-HOfiWEbvgXnmZKzY1VWKkoVePg-a1tLqyMFw0qPDdwR574iYQfpxRM892DSQqrXMUij2Z0ZFrpRs0azhZfEXL4mW9cdbwFPhFxcU3jEhtrIHt3ncP7O56DH4sGSeFGZ8PzHR7PnO_bo4SZI1Ez77NOYWbstdR0C5T7cPfRmOw8DrnWUx_B7dZ7aew3quSXI1REdYA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/COAQmCLHzD29AHdZcX2nE2zeL07oMbE4nJP4vP9pUrq_g8ccU_NtNlijwHqigKicQMyvLRvrGSsVpVOAQFv_p9llfFho5Pq-SeSZqY1A_hXNUnOHFeP267zVZWKaBkCm79W-yhus-aGBNVh-sO6b_RiDUcB6T57AarKQ5_pp2plAC0toPyhCVODMxpqsKR7qcFOqUuU4-DmtYaa65_kTuS12dMHDCMDHwvEubvXEVT5R1d7KgnzPNt8JROF7hPnoYyJo-Yn9D57ulvE1571cb0ZKSPDd7-WGccwFNPa2OgD0whUApWkuZg0j-YwzAGQpUTJF7G549W0D8qssi6bGeQ.jpg" width="400"><br>
 
 پست ترامپ، ترجمه ماشین:
 ایران از سر استیصال به‌شدت خواهان توافقی است که برای ایالات متحده و در واقع برای جهان، افسانه‌ای خواهد بود، اما چون دموکرات‌ها مدام حزب جمهوری‌خواه را به انواع و اقسام اقدامات تلافی‌جویانه و تحقیر و تمسخر تهدید می‌کنند، ایرانی‌ها همچنان دست نگه داشته‌اند.
@@ -76,7 +168,7 @@ realDonaldTrump
 
 ###### 🔵 Post time: 2026-12-29 17:52:02
 
-<img src="https://cdn1.telesco.pe/file/d_YifLhD3y65_EqVyxd7mECZta-YfZPFtuuPzJat28puT4MKY9_V2DTxnQT7yjk_pp1lAKs9NsUkbPTG6ZQz2KG_7QjNWjfZGjniiM4LfmVoffCg56VkBOZbja6TaGUi02LojNP__ongbAe2LrsUShFoh0NoJqxZEsqb9pJdpXJJjNbIlEP6cZxp7ZM8F1dCzbeV6b9QlY4ZbAvmQqQa8j9VUhLFuTqvaGlxjbobrfPoGAt8CUq2oBwdJf3GyStIeazo69tguoom6HaQDrhIk0zF-SsHM5udEJNVSusMWg18cD1RSqKKDSh7ufu5cTP4YApe4OSkmjC7UkD9MYguDw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/LdgOjX1FYjsaL0oWy3TlMc8U3QObhnFV4_GOu0cXso3x1KYXTBh8Nj6vPGzie7sGjjg6VbTJxRomUR3T8ZodfCHJTIN7heOSAzUI8b-Erh6KOvtzY82ufn3lShgUky0kueCgg5Rv03aSeHXAZN5NsWqjUfLsd6OOW0Fdky1PfR0p3t5kYCo9XTWbseF7IT6QoplVlGet2QSdVBHIMq-Dux-VUEmF8oCpCDYOAsGkTojnWG9cNIZcSNJF740B88-cTaVZnBxM_V937aDf4XO9er7wqFD_xJ72WUsN9LYPIUbBKfL8lroRFlmwsdjTOn5uJaltMkzxMMM-IAabX5VRzA.jpg" width="400"><br>
 
 در آستانه نخستین سالگرد اعتراضات ۱۸ و ۱۹ دی‌ماه ۱۴۰۴، شبکه استانی البرز با پخش تصاویر شماری از کشته‌شدگان این اعتراضات آن‌ها را با عنوان «شهدای کودتای آمریکایی ـ صهیونیستی» معرفی کرد.
 شماری از خانواده‌های جان‌باختگان که روایت رسمی جمهوری اسلامی از کشته‌شدن عزیزانشان را رد کرده‌اند، در شبکه‌های اجتماعی به استفاده تبلیغاتی صداوسیما از نام و تصاویر آن‌ها اعتراض کرده‌اند.
@@ -236,7 +328,7 @@ WhiteHouse
 
 ###### 🔵 Post time: 2026-12-28 20:41:22
 
-<img src="https://cdn1.telesco.pe/file/IX6brTNmAPPnZ_yNB2E-XBihr5Or-TdEXgUg2dTTMStKo1UbNS9yBzSJHpdZGQbvmDHdFUGsowMAZb4jNbYHWA8kNIs0FyIiIIQmU6_3Iv8wZXDK1Ywm7Cwz6HJxC-XL9h-WApwBJwcuzQKslrFoLyBwC2y3FVxqgusRxZWlvzKV1SbR4H2odCCA24kz5XKI36nRZBniVYOhRIYJLLBkpNFW-J8RCz26CgcBHll1iZBL3ma1dm8ge0-3fVm4u4yN7VPTbmRj2TiB0hFXbwVFHumPGq8DioktTtbl9ZYVAG0PB0OpmgGKs2bl3ExJWpx-6au0XFxQq1VI4L4DVO9BtQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/loPnpl-I6zIOnC45uRyJURQlOW6sr2yapk0CfgZKcZPtFhCc5SCz-8501VKo0DxiRK0P4RM13XoyvFp24iLp3BxNCXyT25LNhSaCC5aDHhomUCx0z3R7cNyfIkGVMn_2oOrxyIvoeyBsPDJlKOvjA63jKO2l9DMZfCBRFHZLwsW5AY1B8pEY7zx0O0SmbhUnFR0PmQ-BfbL5Ot4aDIDc3m9lXdjRI5gs0ciTb-vaK13PR7gEWIJ9SaeZXSIb_gQewm0TOiYqWmF0EKDb50cp5WPH1LsPhVbmBS9sHIeGzaEmQnCd8kZRVMbYHaZCNTosqLcsRQhvr9ReeCBWSasi9A.jpg" width="400"><br>
 
 تسنیم: حسین مرعشی در ترکیه با ویتکاف دیدار کرد
 مرعشی: ادعای بی‌اساس و خلاف واقع است
@@ -406,7 +498,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-28 14:34:02
 
-<img src="https://cdn1.telesco.pe/file/RfUei4U4Hg6y8P841BTUtloeF-Hm3AluEJJm55mgKsACmiQZ54Z2nA5ibb17PQtlgQSiBgskiAxy0WlzB0uNxswnUYFPNDNvVy0n1VyGMTBLUpkn2QZPBHTxWTGnRDLHZThgi7QO2Yw0minDHHmPWA1HmTwic7V5ugxfU670Cn5mdd_FuPi5NUvOUgCUJJuEZLRLh9AuY-SEG1hrLSAIg7dX5HKywrWgfSFery1owd2p_IK1NzpD3UV-h5A-rOn-qozcGi0gk7RgQG75MJCQ-8QDH7DYh5hE4sgr64qQYA9Y3qBwBl1PEPthvjxi5UvPRqOCC1Px0DMHesBCVSr7Uw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/sxaTbx9fj-r_s-dPBTNNTsX4DxhE8GW_mJYET-2XVDcLEsPZJ6UVK5YF10uoI4_0JbviWqzgVuNtRalbK0iuXiMttbkqRKvUafj9pkZut-HBFUtmsvaRC18exUuGKGQrm7oVKdU-OuPyo8GZmCd8e6aDGG5mTpYoMI33p2U8SLkHGbwMR7DsVAWDepXdP4OiELCb_j7EazkPHUBqiFhnABSR5cwaodsz66ADMIlut7vAT_d-L7oEAYymhOo_eQIkE1b_xTd6L_MzDX7rJfqcpz9K21ka6h0BBKpmmdh8sNmPd5cAJSlmH-RXv5vJE73GTsn--PaFvW6mu7JxxG39pA.jpg" width="400"><br>
 
 سلام وحید جان، ساعت ۱۱:۳۰ صدای جنگنده از غرب کوبا
 abban98192288
@@ -441,81 +533,6 @@ VahidHeadline
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79602)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-28 14:33:18
-
-<img src="https://cdn4.telesco.pe/file/abERUi_QxFPZ2OWuKqqWIG2JZzJiC1glb7z21yQq8qzMnaqHMMnq-9otuZt3QKlok6dWW34Sp5hRvsVqIJBu_4z_mX3L_mftj4hsax1_JzhSvfPxqayGCQwSTl_NJ-YMNmeepHHyVq2gCUqfU2mmqz9szHh9UI-FiAEwWq0QbCkjVtBzPYD8TH1EVH08NspU4l7pUlQCx-6ydu0hKbYL7ADSlpHHULj5sVeSAGChzrIghi56By1kue6pXw6-2cd1ZNQ_N_Ez-Wlx22Wp4306Vr_8ejeD-gMq_725CAsJGCr7g9Cs0H4N4ULhQh2hZ5fW7bJrYowFEUOVFcuIIW3ofg.jpg" width="400"><br>
-
-مای ساتو، گزارشگر ویژه سازمان ملل در امور حقوق بشر ایران، روز دوشنبه، هفتم دی‌ماه، در پیامی هشدار داد که امیرحسن اکبری منفرد، ۲۳ ساله، «در خطر قریب‌الوقوع اعدام» است.
-امیرحسن اکبری منفرد در آخرین‌روز دی‌ماه ۱۴۰۳، در ارتباط با پروندۀ ترور محمد مقیسه و علی رازینی، دو قاضی قوۀ قضائیه، که یک روز قبل در محل کار خود کشته شده بودند، بازداشت شد.
-امیرحسن اکبری منفرد مردادماه سال جاری به اتهام «بَغی» از طریق عضویت در سازمان مجاهدین خلق، به اعدام محکوم شده است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79601)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-28 01:04:37
-
-
-
-دونالد ترامپ، رئیس‌جمهوری ایالات متحده، روز یکشنبه در گفت‌وگو با شبکه فاکس‌نیوز درباره اظهارات مقام‌های ایران مبنی بر ازسرگیری قوی‌تر فعالیت‌های هسته‌ای هشدار داد و گفت آن‌ها «پا در منطقه‌ای بسیار خطرناک می‌گذارند.»
-به گزارش فاکس‌نیوز، تری یینگست، خبرنگار ارشد این شبکه از تل‌آویو به نقل از ترامپ اعلام کرد: «رئیس‌جمهوری گفت آن‌ها دارند پا در منطقه‌ای بسیار خطرناک می‌گذارند، بهتر است مراقب باشند و دارند بیش از توانشان بازی می‌کنند.»
-او همچنین با اشاره به اینکه ترامپ از افزایش تحرکات نظامی ایران در خلیج فارس در هفته‌های اخیر و حمله به نیروهای آمریکایی در کویت سخن گفته است، افزود که اگرچه مذاکرات غیرمستقیم میان آمریکا و ایران ادامه دارد، ترامپ حکومت ایران را در این مقطع «غیرقابل اعتماد» توصیف کرد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79600)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-28 00:11:42
-
-<img src="https://cdn4.telesco.pe/file/oF2K3PR6IAENtYO5pR2fRk4JKj-LKm8cTvOGEVh9eHwMPdynUGq7DgRpNYgpbE_VDSGQeM0orMZPK6sDbRHdPLKw0GgVXtdGkqZa1V8FBm19DK5o60Xi073im1b8YZe6eUyRcG8b7Qagf0ctlYGpM2eZEV5CFzcHhVWQ-11DAXeurmFwAMu0wDbIVu1C_C4VBPXkjZ552aR8uiTsb2jmlBjoqSIw8kBWaSo3W_gbgZpTDH0f2SdCTlszS42Eb15nwupbomG3x3q7MPmE3JtaOPJ2GgdCHNHceksWkPdA7VpqjWvGzKfsLyUbuQi8kg_xIabZwT2CMF075Jnz5PyaKg.jpg" width="400"><br>
-
-خبرگزاری فارس، وابسته به سپاه پاسداران انقلاب اسلامی، روز یکشنبه ۶ دی در واکنش به گزارش آکسیوس درباره ارسال نامه محرمانه جی‌دی ونس، معاون رییس‌جمهور آمریکا، و اسکات بسنت، وزیر خزانه‌داری این کشور به جمهوری اسلامی، نوشت آمریکا در پایان نامه خود یک شماره واتس‌اپ برای برقراری ارتباط مستقیم در اختیار تهران قرار داده، اما مقام‌های جمهوری اسلامی به این پیام توجهی نکرده‌اند.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79599)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-27 21:58:53
-
-<img src="https://cdn1.telesco.pe/file/lluPR0NfQoKxc4IhjbcV6GbYiW2k3rWJ0VOWYxYgf4IdiNAYJ6Rt259XrlUdXNddCUo7laDXdmglXly3VMOZ5WUPtZyZYdyAoI_70tYBOdkvMWJB6-a5PqEY_o4eRgxH4yD-vLTriVfT6nSDLgRxS0HtMOTQQzNVHe65UAqcBnletuZtBP6ye9JDD-XpJ5Jah_j0WRihUpyVAhZnlNj1F_7vGmHvjd8RvndW2GHRyhOzMJUlmOHPeq0DyA3CMkqo4oV6EsJfTh5jijpL7VptRH4NCkyMH7XZ2S5S27BODA1ZGpsr6T2PmPgdvd_efqSde9Uv4mYt2KqPfU0Yvm-sEA.jpg" width="400"><br>
-
-پست ترامپ، ترجمه ماشین:
-ایران می‌گوید فعالیت‌های هسته‌ای‌اش «قوی‌تر از قبل» است. ماجرا از چه قرار است؟
-رئیس‌جمهور دونالد جی. ترامپ
-realDonaldTrump
-محمد اسلامی روز یکشنبه ۶ دی در جریان مراسم رونمایی از سه دستاورد پژوهشگاه علوم و فنون هسته‌ای گفت: «بدون تردید از شتاب و فعالیت ما کاسته نشده و قطعاً قوی‌تر از گذشته ادامه می‌دهیم.»
-اسلامی همچنین در واکنش به گزارش‌ها درباره احتمال انتقال ذخایر اورانیوم غنی‌شده ایران به خارج از کشور اعلام کرد که تهران با هیچ طرفی در این زمینه مذاکره نمی‌کند و انتقال این مواد اساساً در دستور کار نیست.
-رئیس سازمان انرژی اتمی ایران در بخش دیگری از سخنانش با اشاره به وضعیت تأسیسات هسته‌ای آسیب‌دیده در حملات آمریکا و اسرائیل گفت که بازرسی آژانس بین‌المللی انرژی اتمی از این مراکز تا زمان تضمین امنیت تأسیسات و تدوین پروتکل مشخص برای بازرسی‌ها از سر گرفته نخواهد شد.
-اگرچه ترامپ در پیام خود مستقیماً نامی از محمد اسلامی نبرده، اما شباهت عبارت به‌کاررفته در پیام او با سخنان رئیس سازمان انرژی اتمی ایران و فاصله زمانی کوتاه انتشار دو اظهارنظر، نشان می‌دهد که پیام رئیس‌جمهوری آمریکا به احتمال زیاد واکنشی به موضع‌گیری تازه تهران درباره ادامه فعالیت‌های هسته‌ای بوده است.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79598)
 
 ---
 
