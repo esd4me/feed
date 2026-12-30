@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-30 04:31:21 </h5>
+<h5> 🟢 Updated at: 2026-12-30 12:19:40 </h5>
 </div>
 
 
@@ -95,7 +95,7 @@ sh_i_i_i
 
 ###### 🔵 Post time: 2026-12-29 05:49:46
 
-<img src="https://cdn4.telesco.pe/file/dgSuk3NwbGasqgbqCPn9Qp0BB_LHhp1RbGYAIkcAoGe3ZKbU0bBFfqgXi64mWyWKSpCeUN3FwzdRevF-BhPsjYMt9fy9KMzGrMUI7VQVyFxzbpJnac510p28CNy-wONQNspG9kHn7RCKumneUwGosfmz8sVpXodGU5d4Xp8e3P0J6UckmE6QtY7p91FcvIGzPy5wcdUa2RBIE6FSqbvdDUklDq0C0Ew-7osa7vCWn6FoqlmVAjaN8fpDNBcYpI9w1a6jGK52EZQvPN9w9VFCCz2K5AMJlaDgCYyN7q4SRMJmEfTuwTweC27xgquizGyNwPTlXC4n63d66AgRlsm_Ow.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/jWUJur1oyLCgdEtXHcG5ohg8I-qDSX-L33zeCQM4ETXoajId-eXbbmHZ9dKqXr7B33mxQv-VXY52kGi-psrujHyrXK1jL6tztfi6tHsD10Sp1c7h2TiqyRFzq6yrW3ChifC5SLitPD8KSAL4o0HKy3Lyp82x3SiixG8mRYzR4ZoTPOGLEt0Af2u8dEIqpuWlcydF2DqyzmiFqi2DhVyJT-AbWGN12MauKxVKx5teoI-GPohD-UtxdmZAiSF22UB23gWn7mgOPGi9yqmXyUwse0Kd-XO74Z3SCc8fo3RB0eBrCQXgn1L7De4_tsrINp1r7Jw6Sv_BcolF1eeN_jMsOw.jpg" width="400"><br>
 
 با گذشت ساعت‌ها از حملۀ هوایی ایالات متحده به کوبا در بامداد دوشنبه هفتم دی، داده‌های کلادفلر رادار، سامانۀ پایش اتصال، ترافیک و اختلال‌های اینترنتی در کشورهای مختلف جهان، حاکی از تداوم دسترسی به اینترنت در این کشور است.
 بر اساس داده‌های منتشرشده، نشانه‌ای از قطع سراسری اینترنت در کوبا ثبت نشده و ترافیک اینترنت در محدودۀ عادی قرار دارد.
@@ -431,7 +431,7 @@ VahidOOnLine
 نیویورک‌تایمز به نقل از چند فرد مطلع گزارش داد دولت دونالد ترامپ در ماه‌های گذشته رهبران ارشد کوبا را تحت فشار قرار داد تا کشور را ترک کنند و در ترکیه به تبعید بروند. مقام‌های کوبایی این پیشنهاد را نپذیرفتند، زیرا با توجه به ادامه جنگ آمریکا با ایران، تهدید واشینگتن به استفاده از نیروی نظامی را باورپذیر نمی‌دانستند.
 @
 VahidOOnLine
-رئیس‌جمهور آمریکا ساعتی پس از اعلام خبر آمریکا به کوبا از آمادگی این کشور برای مذاکره خبر داد.
+رئیس‌جمهور آمریکا ساعتی پس از اعلام خبر حمله آمریکا به کوبا از آمادگی این کشور برای مذاکره خبر داد.
 دونالد ترامپ روز دوشنبه هفتم دی از حمله نظامی ایالات متحده به کوبا با هدف نابودی برنامه موشکی و پهپادی تهاجمی این کشور خبر داد و این عملیات را «کاملاً موفقیت‌آمیز» خواند.
 ساعتی بعد او در گفت‌وگوی تلفنی با نشریه پولیتیکو گفت که حکومت کوبا در پی حمله آمریکا به تأسیسات نظامی در بندر هاوانا «آماده مذاکره» است.
 آقای ترامپ ساعاتی پس از حمله اعلام کرد که در حال حاضر به دنبال حملات بیشتر به این کشور نیست و واشینگتن پیش از انجام عملیات، مقام‌های کوبا را از تصمیم خود مطلع کرده بود.
@@ -451,7 +451,7 @@ VahidHeadline
 <img src="https://cdn4.telesco.pe/file/abERUi_QxFPZ2OWuKqqWIG2JZzJiC1glb7z21yQq8qzMnaqHMMnq-9otuZt3QKlok6dWW34Sp5hRvsVqIJBu_4z_mX3L_mftj4hsax1_JzhSvfPxqayGCQwSTl_NJ-YMNmeepHHyVq2gCUqfU2mmqz9szHh9UI-FiAEwWq0QbCkjVtBzPYD8TH1EVH08NspU4l7pUlQCx-6ydu0hKbYL7ADSlpHHULj5sVeSAGChzrIghi56By1kue6pXw6-2cd1ZNQ_N_Ez-Wlx22Wp4306Vr_8ejeD-gMq_725CAsJGCr7g9Cs0H4N4ULhQh2hZ5fW7bJrYowFEUOVFcuIIW3ofg.jpg" width="400"><br>
 
 مای ساتو، گزارشگر ویژه سازمان ملل در امور حقوق بشر ایران، روز دوشنبه، هفتم دی‌ماه، در پیامی هشدار داد که امیرحسن اکبری منفرد، ۲۳ ساله، «در خطر قریب‌الوقوع اعدام» است.
-امیرحسن اکبری منفرد در آخرین‌روز دی‌ماه ۱۴۰۴، در ارتباط با پروندۀ ترور محمد مقیسه و علی رازینی، دو قاضی قوۀ قضائیه، که یک روز قبل در محل کار خود کشته شده بودند، بازداشت شد.
+امیرحسن اکبری منفرد در آخرین‌روز دی‌ماه ۱۴۰۳، در ارتباط با پروندۀ ترور محمد مقیسه و علی رازینی، دو قاضی قوۀ قضائیه، که یک روز قبل در محل کار خود کشته شده بودند، بازداشت شد.
 امیرحسن اکبری منفرد مردادماه سال جاری به اتهام «بَغی» از طریق عضویت در سازمان مجاهدین خلق، به اعدام محکوم شده است.
 @
 VahidHeadline
