@@ -3,7 +3,7 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-31 02:05:03 </h5>
+<h5> 🟢 Updated at: 2026-12-31 06:45:48 </h5>
 </div>
 
 
@@ -20,7 +20,6 @@
 روز سه‌شنبه، هیئتی آمریکایی به سرپرستی جی‌دی ونس، معاون رئیس‌جمهور، با هیئتی اسرائیلی به سرپرستی نیتسان آلون، مشاور امنیت ملی گادی آیزنکوت، نخست‌وزیر اسرائیل، دیدار کرد.
 پشت صحنه:
 انتظار می‌رود جی‌دی ونس، معاون رئیس‌جمهور، مارکو روبیو، وزیر خارجه، پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح آمریکا، جان رتکلیف، رئیس سازمان سیا و دیگر مقامات در این جلسه در مارالاگو حضور داشته باشند.
-▪️
 شبکه سی‌بی‌اس نخستین رسانه‌ای بود که از برنامه‌ریزی برای برگزاری این جلسه خبر داد.
 axios
 📡
@@ -37,8 +36,9 @@ axios
 <img src="https://cdn1.telesco.pe/file/Z_uNdIXY0nfn920ZTbCm7tb_KsRE1B9dnxXnGf25QxIHvYmV6g4AUoAf7aQDURwTT3SmZmvzs4U4C6cvwuMQJ83xVCcdrT8Ge3YlmY-FQuvgV4b38zykuhnN8RU4yRWsQyGmR_n1HjOrPOFNcJmzAAt_s7ebchowFw2KQJGuCTKIXDZgzSJ8NvcoNq0JreZ0qg1-nl_SPpSg8q9TWH-mYoydC5egNLQf7ohiItlFJRv3uVScBeMPT8-mZJ6Ap5jMFeiNxuxoRFgZDgI6n3Ru0MX3lRDFcq3NPAXpjfsDa4TLntNOsoEIfOkAHe4atKxOqv0DC4yRWfQ5nytwB6No1A.jpg" width="400"><br>
 
 این تصویر رو منابع جمهوری اسلامی با توضیح «جدیدترین تصویر سید مجتبی خامنه‌ای ...» منتشر کردند.
-تلاش کردند این طور جلوه بدن که تازه است ولی تهش رو که می‌گیری می‌بینی یارو توی صدا و سیما گفته این عکس رو برای اولین بار داریم پخش می‌کنیم و چیزی درباره تاریخ عکاسی یا تولیدش گفته نشده که مربوط به چه سالی است.
-از من هم اگر عکسی منتشر بشه که ده سال پیش گرفته شده باشه، میشه «جدیدترین عکس» منتشر شده.
+تلاش کردند این طور جلوه بدن که تازه است ولی حتی اگر با دوربین عکاسی هم گرفته شده باشه و با هوش مصنوعی ساخته نشده باشه، معلوم نیست مربوط به چه سالی است.
+یارو توی صدا و سیما فقط گفته این عکس رو برای نخستین بار داریم پخش می‌کنیم.
+از من هم اگر عکسی منتشر بشه که ده پونزده سال پیش گرفته شده باشه، میشه «جدیدترین عکس» من.
 📡
 @VahidOnline
 
@@ -228,7 +228,7 @@ sh_i_i_i
 
 ###### 🔵 Post time: 2026-12-29 05:49:46
 
-<img src="https://cdn4.telesco.pe/file/jWUJur1oyLCgdEtXHcG5ohg8I-qDSX-L33zeCQM4ETXoajId-eXbbmHZ9dKqXr7B33mxQv-VXY52kGi-psrujHyrXK1jL6tztfi6tHsD10Sp1c7h2TiqyRFzq6yrW3ChifC5SLitPD8KSAL4o0HKy3Lyp82x3SiixG8mRYzR4ZoTPOGLEt0Af2u8dEIqpuWlcydF2DqyzmiFqi2DhVyJT-AbWGN12MauKxVKx5teoI-GPohD-UtxdmZAiSF22UB23gWn7mgOPGi9yqmXyUwse0Kd-XO74Z3SCc8fo3RB0eBrCQXgn1L7De4_tsrINp1r7Jw6Sv_BcolF1eeN_jMsOw.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/DCvgkk8_PYBUiiA1n_SVptwSyua9WFGP0Q2gwf0DakB6AuJUr0LaAcQRvYashAlex5PehMJtxgKfw91CivYKlXwdnfgNA3nH2rvSr02GyFf7Ejwrsq8BX2MFQGOkxXmjk78L4ZY-1SI6mdrrnhupd-LKi06XGqigJYleN7ScBat-iJ7bokhJt_E3qrBO87-PG0Z9LoovzGHAWm7yAb3pKvwabFr1ddH_axtsBITqb645kWtyDd1AmmDWH-09IPi211beqRuAZWrkycDgpK8bVSQFbbzRzvPWLolR0LYCz3fhhmX_Fs7cbsm8FATGXuBHqUj2hX69dYK5mIlBdcrxRQ.jpg" width="400"><br>
 
 با گذشت ساعت‌ها از حملۀ هوایی ایالات متحده به کوبا در بامداد دوشنبه هفتم دی، داده‌های کلادفلر رادار، سامانۀ پایش اتصال، ترافیک و اختلال‌های اینترنتی در کشورهای مختلف جهان، حاکی از تداوم دسترسی به اینترنت در این کشور است.
 بر اساس داده‌های منتشرشده، نشانه‌ای از قطع سراسری اینترنت در کوبا ثبت نشده و ترافیک اینترنت در محدودۀ عادی قرار دارد.
