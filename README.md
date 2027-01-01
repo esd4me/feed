@@ -3,8 +3,82 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2026-12-31 22:45:50 </h5>
+<h5> 🟢 Updated at: 2027-01-01 04:31:48 </h5>
 </div>
+
+
+###### 🔵 Post time: 2027-01-01 04:11:04
+
+
+
+هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.»
+HannahBrandt_TV
+پیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.
+@
+VahidOnLive
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79639)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 02:32:36
+
+
+
+#بندرعباس
+پیام‌های دریافتی:
+سلام بندرعباسو فکر میکنم زد حونه وحشتناک و شدید لرزید با یک انفجار بسیار بلند
+2:23
+یه ده دقیقه پیش بندرعباس و زدن نت قطع بود نتونستم اطلاع بدم
+صدای انفجار شدید بندرعباس
+صدای انفجار- بندرعباس
+ساعت ۲:۲۵
+سلام وحید جان
+بندرعباس رو زدن نمیدونم دقیق کجا بود
+اینترنت حدودا دو ساعته به شدت ضعیفه بزور وصل شدیم
+چند دقه پیشم صدای انفجار
+🔘
+پیام‌هایی که بعد از انتشار این پست دریافت کردم:
+بندر صدای انفجار شدید اومد خونه لرزید
+سلام،وحید جان،بندرعباس ساعت 2:23 صدای دو انفجار پشت سرهم
+سلام الان ساعت۰۲:۲۴ و ی صدا مثه انفجار بود
+موج نداشت
+و فقط ی صدا بود تکرار نداشت
+سلام ما خونمون چند متری دریاست. انفجار انقدر مهیب بود که شیشه‌های خونمون لرزید.
+دوستانمم که نقاط دیگه شهر هستنم، این‌صدارو‌شنیدن.
+بندرعباس صدای انفجار خونه رو لرزوند
+بندرعباس ۲.۲۵ دقیقه صدای انفجار شدید اومد خیلی نزدیک بود
+درود وحید  ساعت ۲:۲۴ یا ۲:۲۳
+سمت پایگاه هوایی و فرودگاه و زدن صدای انفجار خیلی بلندی اومد دوتا پشت سر هم  هم صدا بود هم‌موج خیلیم زیاد بود
+صدای انفجار خیلی بلند از بندرعباس
+ساعت۲:۲۰ دقیقه االان
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79638)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 01:20:29
+
+
+
+خبرنگار آکسیوس:
+به گفته دو مقام عرب، وزیران خارجه قطر، ترکیه، عربستان سعودی، مصر و پاکستان قصد دارند روز یکشنبه به تهران سفر کنند و در گفت‌وگو با مقام‌های ارشد ایران برای شکستن بن‌بست مذاکرات میان آمریکا و ایران تلاش کنند.
+BarakRavid
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79637)
+
+---
+
 
 
 ###### 🔵 Post time: 2026-12-31 21:33:05
@@ -190,7 +264,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-31 00:45:06
 
-<img src="https://cdn1.telesco.pe/file/DPzxdkn-ciMgR_OJ15rQpOwJHXLbR2kjMBXCtpEvRSAZLu8H5N4ybqYX_PwUz4ZXPp9CnmorBlOe7vFV7gRUBK-HBH9fDYS5E_fYvP0hsfnh4JzrzLmkFx_cEAS7MsupykBgkQjAOC28i6OodyNcfSIYz_4Utxckd9XhqnenRfBVA8C-N-Zj5-ked5ydIeMskQXqVhAGOnRiZhpQGdZi2-lRBx35rm2VknUj76L_irb5GgzG29nf4qeldHdxm5adqwn5_egKV5pw-Ulet9-XGzQMSSrKzLdnX9GrJWKH_4m0hHXN-60U5IosSVMBlFEgwF50pjiMLS-gB8m-N-FoqQ.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/F2PvC_GB4Giu00adoPs3XP6VAwqRuaPTXfpQI3XOUeAH5_mQ-zbmj5RnRA-4PGZ8ENW4BsxiVJDKR8SBWsJszZsC2VFcFUyqwdA3rntaxz5kfRvxMSYG7KAQQvwRsofGsd2nOCbj3xvoAvdMMnS4geo2waYH2cWv7OUGrMAkvrlHkN5wfFSylniZc-DpPV2nyuP5jblrbeDTIR_i48fhJvw1sPHnGpcMiObF0wwrVoVdgrUoIEeVh3oBgpAKDO3jzJtu_pZ-l5KoxH7QJDe2tbFXA0Zo6idg74yWkM69V7WH49irhjZQy5q-MawgVzpaLbycGddx513R38NO0OCk-A.jpg" width="400"><br>
 
 آکسیوس: ترامپ هم‌زمان با بررسی گزینه حملات تازه، جلسه‌ای درباره ایران تشکیل می‌دهد
 ترجمه ماشین:
@@ -214,7 +288,7 @@ axios
 
 ###### 🔵 Post time: 2026-12-31 00:44:12
 
-<img src="https://cdn1.telesco.pe/file/Z_uNdIXY0nfn920ZTbCm7tb_KsRE1B9dnxXnGf25QxIHvYmV6g4AUoAf7aQDURwTT3SmZmvzs4U4C6cvwuMQJ83xVCcdrT8Ge3YlmY-FQuvgV4b38zykuhnN8RU4yRWsQyGmR_n1HjOrPOFNcJmzAAt_s7ebchowFw2KQJGuCTKIXDZgzSJ8NvcoNq0JreZ0qg1-nl_SPpSg8q9TWH-mYoydC5egNLQf7ohiItlFJRv3uVScBeMPT8-mZJ6Ap5jMFeiNxuxoRFgZDgI6n3Ru0MX3lRDFcq3NPAXpjfsDa4TLntNOsoEIfOkAHe4atKxOqv0DC4yRWfQ5nytwB6No1A.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/umH9lALA0MluOPw4VXswiytqmfxNXmP_6VqZWI7vFjRpu8IYSkF9ilq7lbvWCgA69fppTvWDrH1e6aNtmPNwqFcBxqbjwJ54jtc1yadDRMNUTBtJQdGSxfDsX4jL6SjsJ0whBceUOXVUbT4xkKhypSuStWGFhQO60X1OCEuUxYY1ytdXm9loLXPAGp_PqU6f4Th54S_c8cvUxvcqp_XSvPxSq3PLhaoLLW_3o5npYMdv6-_4Gi9GVStX5UFpwI5wQ3azxBI30fEMHkyGqhvaUnQdoTAVktS3u_84s20VN2L-L0SIjWVtwRt7IuBwfS6RFhkl6zGkGC63DXt8NxSQ0w.jpg" width="400"><br>
 
 این تصویر رو منابع جمهوری اسلامی با توضیح «جدیدترین تصویر سید مجتبی خامنه‌ای ...» منتشر کردند.
 تلاش کردند این طور جلوه بدن که تازه است ولی حتی اگر با دوربین عکاسی هم گرفته شده باشه و با هوش مصنوعی ساخته نشده باشه، معلوم نیست مربوط به چه سالی است.
@@ -282,87 +356,6 @@ VahidOOnLine
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79620)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-30 17:41:58
-
-<img src="https://cdn4.telesco.pe/file/M7SzfS-MBl1BL_vuT4bZR6DCWEXgAao5ttYybTIuSE_wg0t7cJDrZqdvfgup2ugZ39jP2hongJO17IjSKNCLdz0i9Yjj2GvsZpEkoqUa9LAeksbnZ0os23e0fPJPcpsIZfTNtXnfwiGbuWSodv2H-a4Jcqge-NEIuIqCxN9xacAKdPaKBVn4-L7AjxhAhCnEtUHDaJe-TiIfd9fGq5JIJoHk7CMBfCGwzcoVULjvZJEQXH2sCRWnk8HfZx7fMrYPsxgCZC65hOhmTwPzgS8_yBecg2Hkb1duZIO8rmPaPtkxtGadnI2mma4uNAalHoOLx_qXcTJQh7D9XbyEmDebjA.jpg" width="400"><br>
-
-رسانه‌های ایران از جمله خبرگزاری‌های صداوسیما و تسنیم هویت دومین فردی را که در عملیات ترور اخیر در ملارد کشته شد، علی‌اصغر ابهری اعلام و از او به عنوان «دانشمند بسیجی» یاد کردند.
-در این گزارش‌ها که روز چهارشنبه ۹ دی منتشرشد، به سمت، محل فعالیت یا سوابق این فرد اشاره‌ای نشده و تنها گفته شده که او در حادثه ترور در ملارد توسط اسرائیل کشته شده است.
-بر اساس این گزارش‌ها مراسم تشییع این فرد قرار است روز جمعه در تبریز برگزار شود.
-انفجار دو خودرو در صفادشت در غرب استان تهران که روز یک‌شنبه، ۲۹ آذرماه، رخ داد دست‌کم دو کشته به جا گذاشت. ساعاتی پس از این رخداد، دو خبرگزاری تسنیم و فارس، هر دو نزدیک به سپاه پاسداران، آن را «امنیتی» و «ترور هدفمند» خواندند.
-پیش‌تر نام رضا شهرابی فراهانی به‌عنوان یکی از دو کشتهٔ این حادثه منتشر شده بود. وب‌سایت خبری اکسیوس روز اول دی به نقل از سه منبع مطلع، شهرابی فراهانی را دانشمند جوانی معرفی کرد که مسئولیت «پروژهٔ تسلیحات شیمیایی ایران» را بر عهده داشته است.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79619)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-30 17:41:36
-
-<img src="https://cdn4.telesco.pe/file/uS7tCDf68_O48o8a7QpIxja3Nb5N9wv9REODu_hqXQt3EJ2iCiIncOK_-SpFPI7qtjINEOTFThssk-vwU89PlVkiTjzyy0jlvdc7LOc0RS0hPH5_GxNBDP8ZFAgaV9dAP5y0mGUqAByXkIX6JlOgFk5WEnFiGcCvum5vaNusZVODLKZASqtEtlQq-vMJSrvJzAexLsInt1B5Y5hXcDnSg-t9pnySa7SoN20BQVB5XvJdYq_NoVRcbglMYCDo0DaOIeylcCr1LWTLQm1EgWw_Nd8rwIgqqWuiHKK8P-bHeqE6FtbTG49d-ItT9e7NhzspAlMz6-3L1Uq3kIuU7rUhAA.jpg" width="400"><br>
-
-حسین فخرایی، شهروند ۲۰ ساله اهل اندیمشک و از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴ در اردکان استان یزد، از سوی شعبه اول دادگاه انقلاب یزد به ۱۵ سال حبس و تبعید محکوم شد.
-@
-VahidHeadline
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79618)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-29 19:26:08
-
-<img src="https://cdn1.telesco.pe/file/q3T93AiPrdbN4o9Q-vKBfcGWtJwYQcY0Vr9GtTW6YLscXFFo5mmYzztoaek-7ZKGcgBhsA8ytGqFaRxQA1uaqxNtR5DhqCVGeyZ1Nh5Xa_7cfcM3Va9NEwn2lTCeSt3QxPLSFp3uNq9zVOJUn7HpjzpY72HDNdUC4vC6BDRjxWelqZeUgeThkI2QKkI7DqX-SXJRpmIgn31HrZZoWAhemAX1bM7VdGhJRTrKPMqvn_0812q-xbiQF6RF4LheX2ygZoyRdc0wt1WRHIwiSJXmDyUR8ELKTojOaCoBQXF9Kd7jiFd4opnJEiO_lvz0q1ZR7OtH5ktqeGCT1_KWsIowFQ.jpg" width="400"><br>
-
-آکسیوس:
-اختصاصی: انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.
-ترجمه ماشین:
-به گفته دو منبع آمریکایی که مستقیماً در جریان موضوع هستند، انتظار می‌رود ونس، معاون رئیس‌جمهور آمریکا، روز سه‌شنبه با نیتسان آلون، مشاور امنیت ملی اسرائیل، دیدار کند تا درباره مسیر پیش رو در جنگ ایران و دیگر مسائل منطقه‌ای گفت‌وگو کنند.
-چرا مهم است؟
-به گفته این منابع، رئیس‌جمهور ترامپ همچنان در حال بررسی ازسرگیری عملیات رزمی گسترده در ایران طی چند هفته آینده است. در عین حال، او هفته گذشته به اکسیوس گفت که ایران در وضعیت بدی به سر می‌برد و خودش برای برداشتن گام بعدی عجله‌ای ندارد.
-▪️
-ترامپ و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در دیدار هفته گذشته خود در مارالاگو توافق کردند که گفت‌وگوهایی راهبردی برگزار کنند تا بر سر یک هدف و برنامه عملیاتی مشترک در قبال ایران به توافق برسند.
-پشت پرده
-انتظار می‌رود دیدار ونس با آلون در شهر سینسیناتی برگزار شود، جایی که معاون رئیس‌جمهور در آن خانه دارد.
-▪️
-انتظار می‌رود استیو ویتکاف، فرستاده کاخ سفید، جین لنگ، سرپرست معاونت امور تروریسم و اطلاعات مالی وزارت خزانه‌داری، و مقام‌های امنیتی و اطلاعاتی هر دو کشور نیز در این نشست شرکت کنند.
-▪️
-دفتر معاون رئیس‌جمهور آمریکا و دفتر نخست‌وزیر اسرائیل از اظهارنظر خودداری کردند.
-زمینه خبر
-ونس در چند ماه گذشته مسئول اصلی رسیدگی به پرونده ایران در کاخ سفید بوده است.
-▪️
-او در هفته‌های اخیر هدایت تلاش‌های تازه‌ای را برای شکستن بن‌بست مذاکرات با ایران بر عهده داشته است. او و اسکات بسنت، وزیر خزانه‌داری، در پیامی کتبی به طرف ایرانی پیشنهاد مذاکرات مستقیم دادند.
-▪️
-طرف ایرانی تاکنون پاسخی نداده است.
-آنچه باید زیر نظر داشت
-انتظار می‌رود یائیر لاپید، وزیر خارجه اسرائیل، هفته آینده به واشنگتن سفر کند و با مارکو روبیو، وزیر خارجه آمریکا، و اعضای کنگره از هر دو حزب دیدار کند.
-مقام‌ها چه می‌گویند؟
-یک مقام آمریکایی به اکسیوس گفت این دیدار معمول و یکی از اقدامات متعددی است که دولت ترامپ برای اطمینان از ارتباط روشن و بدون ابهام با دولت جدید اسرائیل انجام می‌دهد.
-▪️
-این مقام گفت دولت آمریکا درباره مسائل مربوط به امنیت اقتصادی و نظامی، دائماً با همه متحدان آمریکا در خاورمیانه در ارتباط است.
-در همین حال، ترامپ روز سه‌شنبه دموکرات‌ها را مقصر طولانی شدن جنگ دانست و مدعی شد مخالفت آن‌ها با او نشانه‌ای از آسیب‌پذیری آمریکا به طرف مقابل می‌دهد و باعث می‌شود ایران همچنان کوتاه نیاید.
-▪️
-او در تروث سوشال نوشت «در مصاف با ایران، فقط یک یارد تا خط گل فاصله داریم. اگر حتی کوچک‌ترین نشانه‌ای از اتحاد میان دموکرات‌ها و جمهوری‌خواهان وجود داشت، آن جنگ
-فوراً
-پایان می‌یافت!»
-axios.com
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79617)
 
 ---
 
