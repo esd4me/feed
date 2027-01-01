@@ -3,8 +3,223 @@
 <!-- POSTS_START -->
 
 <div align="center">
-<h5> 🟢 Updated at: 2027-01-01 12:31:43 </h5>
+<h5> 🟢 Updated at: 2027-01-01 21:19:55 </h5>
 </div>
+
+
+###### 🔵 Post time: 2027-01-01 21:16:31
+
+<img src="https://cdn1.telesco.pe/file/A_lOo1W1ADz3RO-srEorQt5sqPoX5BCiwqLcMHP-ScW5vn-k0pB_fvxaulsq0XyTi6PeJBuXZmCN60mATef4UYCnHV8k6pdyAcXB2QvLZMfjNrIzur37jQUF1lKZSfeYkl_tUCpi42KiULWLXr4qZYwxOQeNC-VxcFb15iWoQo2XHdHbrvERMv_eKm_rPJo2aosw5vF976nmf4KiVgGf9jFkiqq1oBNSH1QiSjZjX64LZaJyS6asRx_j3x4lbStmkXwv3TQAzgTLMrDq-TAtLuEXRnW7-9EzllG2VAqaTZ7I-JNEnaeD6AjGDg3Dmdicrr8ujsPE2mO2jp0169HsVQ.jpg" width="400"><br>
+
+'وزارت خارجه بریتانیا توصیه می‌کند از هرگونه سفر به ایران خودداری کنید'
+ترجمه ماشین:
+وزارت امور خارجه، مشترک‌المنافع و توسعه بریتانیا (FCDO) توصیه می‌کند از هرگونه سفر به ایران خودداری کنید. اگر تبعه بریتانیا هستید و هم‌اکنون در ایران به سر می‌برید، چه مقیم باشید و چه مسافر، ادامه حضورتان در این کشور و خطراتی را که با ماندن در آن می‌پذیرید، به‌دقت بسنجید.
+اتباع بریتانیا و افراد دوتابعیتی بریتانیایی‌ـ‌ایرانی به‌شدت در معرض خطر دستگیری، بازجویی یا بازداشت قرار دارند. صرف داشتن گذرنامه بریتانیایی یا ارتباط با بریتانیا می‌تواند برای مقام‌های ایرانی دلیل کافی برای بازداشت شما باشد.
+gov.uk
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79647)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 21:05:05
+
+
+
+آکسیوس:
+اختصاصی: گفت‌وگوی ترامپ و آیزنکوت پیش از نشست مقام‌های آمریکایی درباره ایران در نخستین روز سال نو میلادی
+ترجمه ماشین:
+به گفته دو مقام آمریکایی و یک منبع دیگر مطلع از این تماس تلفنی، رئیس‌جمهور ترامپ روز پنجشنبه با گادی آیزنکوت، نخست‌وزیر اسرائیل، درباره ایران گفت‌وگو کرد.
+چرا مهم است:
+این تماس در شرایطی انجام شد که بحث‌ها میان ترامپ و مشاورانش درباره اینکه آیا عملیات رزمی گسترده علیه ایران را از سر بگیرند یا نه، شدت گرفته است. منابع می‌گویند اگر ترامپ تصمیم به اجرای این عملیات بگیرد، انتظار می‌رود اسرائیل نیز به حملات بپیوندد.
+▪️
+یک مقام آمریکایی گفت انتظار می‌رود ترامپ روز جمعه نشست دیگری درباره ایران با اعضای ارشد تیم امنیت ملی‌اش برگزار کند ــ با وجود تعطیلی روز اول سال نو میلادی.
+آنچه به این خبر منجر شد:
+ترامپ روز چهارشنبه با مشاوران ارشدش درباره گزینه‌های پیش رو در قبال ایران، از جمله آغاز حملات جدید، دیدار و گفت‌وگو کرد.
+▪️
+یکی از این مقام‌ها گفت: «او دارد به یک دور دیگر درگیری [در ایران] فکر می‌کند. در جلسه درباره ضرورت آمادگی بحث شد. اما رئیس‌جمهور تصمیمی نگرفت.»
+▪️
+ترامپ صبح پنجشنبه به آکسیوس گفت هنوز هیچ تصمیمی درباره ایران نگرفته است
+.
+▪️
+همان شب، ترامپ پیش از شرکت در مهمانی شب سال نو در مارالاگو به خبرنگاران گفت: «هیچ‌چیز قریب‌الوقوع نیست، اما ایران دارد بدرفتاری می‌کند.»
+در لابه‌لای سطور:
+مقام‌های اسرائیلی صبح جمعه گفتند ارتش اسرائیل در وضعیت آماده‌باش بالاست و برای حملات احتمالی کاملاً آمادگی دارد. اما هنوز هیچ تصمیم نهایی‌ای از سوی ترامپ به اطلاع آن‌ها نرسیده است.
+▪️
+یک مقام اسرائیلی گفت: «تصمیم با ترامپ است. نمی‌دانیم چه تصمیمی خواهد گرفت.»
+پشت صحنه:
+تماس ترامپ با آیزنکوت پس از گفت‌وگوی رئیس‌جمهور آمریکا با شیخ تمیم بن حمد آل ثانی، امیر قطر، انجام شد.
+▪️
+دفتر امیر قطر در بیانیه‌ای اعلام کرد: «امیر بر اهمیت اولویت دادن به گفت‌وگو و راهکارهای دیپلماتیک برای حل اختلافات و در امان نگه داشتن مردم منطقه از پیامدهای تشدید تنش‌های نظامی تأکید کرد.»
+▪️
+قطر یکی از میانجی‌های اصلی میان آمریکا و ایران بوده و از دولت ترامپ می‌خواهد جنگ را از سر نگیرد. درخواست‌های مشابه در چند ماه گذشته ترامپ را متقاعد کرد که از اقدام نظامی خودداری کند.
+آنچه باید زیر نظر داشت:
+به گفته دو مقام عرب، وزیران خارجه قطر، ترکیه، عربستان سعودی، مصر و پاکستان قصد دارند روز یکشنبه برای گفت‌وگو با مقام‌های ارشد ایرانی به تهران سفر کنند.
+▪️
+این سفر برنامه‌ریزی‌شده تلاشی برای شکستن بن‌بست مذاکرات میان آمریکا و ایران و جلوگیری از تشدید تنش‌هاست.
+▪️
+اما ممکن است حتی پیش از انجام این سفر، اوضاع به‌سرعت متشنج‌تر شود.
+▪️
+دفتر نخست‌وزیر اسرائیل از اظهارنظر خودداری کرد. کاخ سفید نیز بلافاصله به درخواست اظهارنظر پاسخ نداد.
+axios
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79646)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 20:35:32
+
+<img src="https://cdn4.telesco.pe/file/ZvT_FVOibxRN6TucMQhVxceVpmpteBrl7aXBAtla73KPbKVhGS9U4P6rLLwsXUcYJwhhqipcKvrXnpR7RZX35l_2_TA3X17_TnkDRamDlk1UMzqzdA3XwDHK4xNb9WpL52ED6S-wgwSWl8SqUIUpKZ3gF1glzvOKvouOAhnABHuSZXiVAY9l_ZGvW25NQNFFzshhpRk6iG3Q5Z-OftITbPVbCsS27pCYQQ_uWebvpiu3ceSyNQmQN4PwU7qtjbHlXDrMSaf2mr0tTutpUlFWyUFQ6UKWzBdy2Br5dgLukT3yB2gEEDFWLgFbw34w28yhUKl00N5O22EElkuRouwq6g.jpg" width="400"><br>
+
+بریتانیا به دومین کشور جهان تبدیل شده است که قانون «ممنوعیت نسلی دخانیات» را اجرا می‌کند.
+بر اساس این قانون، افرادی که از اول ژانویه امسال به بعد ۱۸ ساله می‌شوند، دیگر هرگز اجازه خرید قانونی سیگار و سایر فرآورده‌های دخانی را نخواهند داشت.
+دولت بریتانیا می‌گوید هدف از این اقدام ایجاد نسلی عاری از دخانیات و محافظت از نسل‌های آینده در برابر اعتیاد به سیگار است.
+حامیان این قانون آن را اقدامی تاریخی در حوزه بهداشت عمومی می‌دانند، اما منتقدان معتقدند این ممنوعیت آزادی انتخاب افراد را محدود می‌کند و ممکن است به گسترش بازار غیرقانونی دخانیات منجر شود.
+مالدیو تنها کشور دیگری است که قانون مشابهی دارد. نیوزیلند نخستین کشوری بود که در سال ۲۰۲۲ ممنوعیت نسلی دخانیات را تصویب کرد، اما این قانون با روی کار آمدن دولت جدید راست‌گرا، پیش از اجرایی شدن لغو شد.
+@
+VahidHeadline
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79645)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 20:34:02
+
+
+
+'ناپدید شدن یک بالگرد در مهریز یزد'
+مدیرکل مدیریت بحران استان یزد با اعلام خبر «ناپدید شدن یک فروند بالگرد نیروی انتظامی در ارتفاعات شهرستان مهریز»، به خبرگزاری صداوسیمای جمهوری اسلامی گفت: این بالگرد که دارای ۲ سرنشین و در حال بازگشت از ماموریت به سمت یزد بود، عصر جمعه به دلیل شرایط نامساعد جوی، ناپدید و ارتباط با سرنشینان قطع شد.
+پیش‌تر محمدحسین کبادی، معاون عملیات سازمان امدادونجات هلال‌احمر، در گفت‌وگو با خبرگزاری فارس، رسانه وابسته به سپاه، از سقوط یک فروند بالگرد در استان یزد خبر داد و گفت: «هنوز ماهیت بالگرد و اشخاصی که در آن حضور داشتند مشخص نیست و عملیات تازه شروع شده است.»
+عشقی مدیرعامل جمعیت هلال‌احمر استان یزد، گفت: ساعت ۱۷:۵۷ گزارشی مبنی بر وقوع این حادثه دریافت شد و هنوز مشخص نیست بالگرد دچار حادثه سقوط شده یا فرود اضطراری داشته است. محل دقیق حادثه هنوز مشخص نیست و احتمال دارد بالگرد در حدفاصل مهریز تا مروست و یا حتی ارتفاعات مهریز مفقود شده باشد.
+@
+VahidOOnLine
+معاون سیاسی امنیتی استانداری یزد: کادر پرواز سه نفر  بودند.
+@
+VahidOOnLine
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79644)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 20:32:29
+
+
+
+بر اساس گزارش‌ها، دسترسی به اینترنت در ده‌ها شهر ایران مختل شده است.
+مخاطبان می‌گویند اینترنت آن‌ها قطع یا بسیار کند شده و بسیاری از وی‌پی‌ان‌ها نیز کار نمی‌کنند.
+این اختلال‌ها هم‌زمان با تشدید فضای امنیتی در شهرها و اعمال محدودیت برای برگزاری مراسم یا حضور خانواده‌های کشته‌شدگان در آرامستان‌ها گزارش شده است.
+@
+VahidOnLive
+من هم از دیروز کلی پیام داشتم که دسترسی به شبکه جهانی تقریبا داره قطع میشه.
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79643)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 19:46:42
+
+<img src="https://cdn1.telesco.pe/file/UnWOlNFSa2OMHLYoUDBPi6tGiUNUQIObQmxz9G6FemvHM1egrmaZ-KQXsR5ubnV5qjNBiYVjwgg3qKeEjWjf5104MU7mV_CVh-GSh-Ui6J0EpgK5Hz5HddQRc6_tuXPBD5VPFaGaQ4K_Q7BSNQBLK3rSz3u7lr92tte5ZG2QVlLgGiwXnHMXT3oEQV2dyJKH-lIpNJwbca0zmNtJSuy4neoQ3Zk187JKSFQDv8H_2wlJ0Yjiu095vH9wL1AapEp1a22lrFKgZqcUfnAW3Dlo06fT7sioEx5t7OvZjypOMVChgtB7NKX4fCGJGHb0l29NE0vQGrMvMZwfQJenQD2Rhw.jpg" width="400"><br>
+
+خبرگزاری تسنیم وابسته به سپاه نوشت: در نشست ۶ جانبه‌ای که قرار است یکشنبه در تهران برگزار شود هیچ ابتکاری درباره مذاکره ایران و آمریکا مطرح نخواهد شد.
+پس از اعلام دیشب منابع
+آمریکایی
+:
+سخنگوی وزارت خارجه جمهوری اسلامی اعلام کرد تهران اوایل هفته پیش رو میزبان نشست وزیران خارجه شش کشور منطقه با محوریت امنیت منطقه‌ای و مقابله با «تهدیدها و چالش‌های مشترک» خواهد بود.
+اسماعیل بقایی روز جمعه یازدهم دی در گفت‌وگو با خبرنگاران اظهار کرد انتظار می‌رود وزیران خارجه پاکستان، ترکیه، مصر، عربستان سعودی و قطر برای شرکت در این نشست به تهران سفر کنند.
+@
+VahidOnLive
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79642)
+
+---
+
+
+
+###### 🔵 Post time: 2027-01-01 18:10:20
+
+
+
+در پی شنیده‌شدن صدای انفجارهای مهیب در بندرعباس، خبرگزاری تسنیم، نزدیک به سپاه پاسداران، ظهر جمعه ۱۱ دی منشأ این صداها را شلیک نیروهای نظامی ایران به‌سمت تنگه هرمز اعلام کرد.
+تقریباً همزمان، سپاه پاسداران از انفجار و آتش‌سوزی دو ابرنفتکش «بر اثر برخورد با مین دریایی» خبر داد.
+@
+VahidHeadline
+پیام‌‌هایی که من دریافت کرده بودم:
+الان ساعت۱۲:۲۷ بندر عباس بازم صدای انغجار
+12.27 تک صدای انفجار بندرعباس
+سلام بندرعباس دوباره صدای انفجار شنیدیم ساعت ۱۲:۲۷
+صداي انفجار شديد ١٢:٢٦ بندرعباس
+الان صدای انفجار بندرعباس
+بندرو زدننن خیلی بد بود
+وحید صدا انفجار بندرعباس
+وحید یه صدای بلند بندرعباس
+بندرعباس صدای انفجار خفن و لرزش زمین
+الان محدوده گلشهر بوضوح حس شد ۱۲:۲۷
+اگر این کنترل شده است پس کنترل نشده چجوریه
+صدای انفجار در بندرعباس
+شیشه ها رو  لرزاند
+الان دوباره بندرعباس صدا اومد خیلی سنگین
+12:27 صداي يه انفجار بزرگ اومد
+12:28 صدای انفجار محدوده پایگاه هوایی بندرعباس
+انفجار شدید در بندرعباس
+ساعت ۱۲:۲۷
+خونه ها لرزید
+صدای انفجار بندرعباس ۱۲:۲۷ دقیقه
+خیلی وحشتناک بود این یکی
+همین الان صدای انفجار بندرعباس۱۲:۲۸ خیلی بد زدن
+بندرعباس الان صدا وحشتناک اومد ۱۲/۲۷
+سلام بندرعباس الان یه صدای انفجار شدید اومد
+سلام بندرعباس ۱۲:۲۸
+صدا اومد یکی بود
+سلام همین الان ۱۲:۲۷ظهر  ۱۱دی جمعه،صدای انفجار در شرق  بندرعباس شنید ه شد همراه با  امواج
+سلام هم اکنون انفجار مهیب در بندرعباس
+۱۲:۲۸ دقیقه
+سمت پایگاه هوایی
+وحید بندرعباس 12:27 یدونه انفجار شدید که پنجره‌های رو لرزوند اتفاق افتاد
+سه دقیقه پیش
+سلام همین الان صدای انفجار اومد
+بندرعباس۱۱دی ساعت۱۲:۳۰
+۱۲:۲۷ سه انفجار بندرعباس
+اولی خیلی صداش بلند بود و همه شیشه ها لرزید
+دو تای بعدی صداش کمتر بود
+بندرعباسسسس دوباره صدا اومد
+سلام الان بندرعباس زدن
+سلام وحید جان همین الان بندرعباس انفجار شدید
+بندرعباس صدای یه انفجار شدید اومد حوالی پایگاه هوایی ساعت ۱۲:۳۰
+۱۲.۳۰ صدای انفجار مهیب بندرعباس
+12:27 یه انفجار دیگه به شدت دیشب
+صدای انفجار شدید بندرعباس
+شیشه ها لرزید
+12:40 بندر عباس انفجار خیلی شدیدی شد
+بندرعباس ساعت ۱۲:۲۷ صدای انفجار اومد
+۱۲:۲۸ صدای انفجار سمت پایگاه هوایی بندرعباس
+📡
+@VahidOnline
+
+[View Post](https://t.me/VahidOnline/79641)
+
+---
+
 
 
 ###### 🔵 Post time: 2027-01-01 05:58:53
@@ -155,7 +370,7 @@ axios
 
 ###### 🔵 Post time: 2026-12-31 21:29:27
 
-<img src="https://cdn1.telesco.pe/file/a7rn38sYW5uAVcBFl9gyEbyxAhJ9gDPYK-CFj6RmfU7781zy1_X8KaHTWBq3fngkIKBXa9rMFdIqhwhelB8zjplUSuqk686uke9iRKS_ylMVfQhi7F55wPpegkpwuHnJHUoFfzDKbkGoZzcAb2e1kFPuzKP2IMnzzHZr9Hn9kwB2OOcU0UhPHLoAAhg-t5oZhdKkM5PM4GZ0Ppsl9wJwkIvwF3q8npFZjk-tHEFJgTw-annQKQDDAn_kdW4TU9O-Ggh2toFCE_J9RGXLJT0edp4LT4jOkA1DUUAgehbYsXb4kCSd-nxXXmwz45EdBUtIzY-9-WSZ3s71LbETfNvl-Q.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/gGeS3tPOX-g3HtO8on59s3bSi8JNO0oUxD5X1NPD09Abqn1Hd1ol0gNz-aNfbq45lepddZKld1m9q_NZSPlpM4zJq51TLtH7aanlpP6yarRgluzUO63j6Yw7Lx6majWJ1rwYeBXnuGYzPdgDj-sRHa8yCEzWSryjVC8fjyjwiKcZi6OiYlhDl4QAB4N3Fxh5WLIUCSznwe_MzIbkk7MwFviyJhPXBWRsEnWUd9DaeKH4GuSmLV07CT8_1znKYbhNSsazb1TNb94Oo13om21bUjGGeqNuQSklCY3K5NI64l4K5jAVtA888WC2P_iRvMLFFBTNVnJDtVqaVhU5zsEKCA.jpg" width="400"><br>
 
 سنتکام: در سال ۲۰۲۶ نزدیک به ۴۷۵ میلیون دلار از دارایی‌های رمزارزی مرتبط با بانک مرکزی ایران را توقیف کردیم. این پول هم‌اکنون میان بیش از ۱٬۳۰۰ نفر از نظامیان آمریکایی، پیمانکاران غیرنظامی و بازماندگان نظامیان کشته‌شده که در فاصله سال‌های ۲۰۰۳ تا ۲۰۱۹ از حملات تروریستی تحت حمایت ایران در عراق و افغانستان آسیب دیده‌اند، توزیع می‌شود.
 ترجمه ماشین:
@@ -179,7 +394,7 @@ CENTCOM
 
 ###### 🔵 Post time: 2026-12-31 18:59:35
 
-<img src="https://cdn4.telesco.pe/file/ogRZtys1wJa7GYqQNRaO--xctg5sDBnPdJE8noqLmcPRTutnTB8ovvUJIPsNdKkrjsXayS0USJg1IbsLlfk_8a-ERgsfifuI-JT3Yqc1wNxZKEW3cz6_kyxhi_8uojM-fhYJB-aBZ4pu7DZGTPwXBob0ZYKS4WA9h4O7d3BHHftjkLLadeXnypBWfEeCUF8Jl7tN9_xmX5i8rivfFSCs-oghetPBfrRsWoydDc31zyRZi93qjrPmaPjT4YlYVEQ486SM_3pUyY-cEU3GwiDF5CUQyKga2PqgidyqVUiIbphx2wowQCLn2Qlz1iN7u-j_R1XkZcG5rcQsJCri-N9LlQ.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/HKr2gW7M27iTn2j9c8yzw3rXrx64UiR9nlV5E1OOOvNHDCG7lri1VxXQCD3aXL4SvGWyNPU9eoeQe3rmd211WH1t9YZmjJsVVhzQNlgoQkwa0RGgCjWoBe_4be2hV0-rABSoneCqwSGiB-AWOPG6G9GgX4WgUGMntrou9JIwUbmowT3AxzxkpmEnBP0VaeyXnPIDunKbhqpN-RmQ5LDRpFSKLaxRHzN-ZjNc-uWy3NQRrhJe2XHsX1d4Oe1fHog7ZZFa0RAqk94M6fYPIiOeNom_5sL4FHQKeXkdepc1xPqOTJsIJr_0fA_FIGpFKzXudIByUg_haC1-RsWTAVOaQQ.jpg" width="400"><br>
 
 «مسعود پزشکیان» روز پنجشنبه ۱۰دی‌ماه ۱۴۰۵ در نشستی که در استان گیلان برگزار شده بود اعلام کرد دولت درآمد فروش روزانه یک میلیون و ۷۵۰ هزار بشکه نفت را از دست داده و حتی با تامین پول هم امکان واردات بنزین وجود ندارد.
 رییس دولت چهاردهم جمهوری اسلامی تایید کرد که «مسیر فروش نفت بسته شده و دولت دیگر نمی‌تواند نفت بفروشد.»
@@ -209,7 +424,7 @@ VahidHeadline
 
 ###### 🔵 Post time: 2026-12-31 17:53:24
 
-<img src="https://cdn4.telesco.pe/file/CrtG3vvCZL_Ryi_D9Arr109svc7hQC8X1xVvC_VhzykwFjQ95MLqQzRbsF5SgtAXX2xg8nh9aydIy8wEHm3F5xlN94TZPrzTJTXuooOWFtgo3qQQvIsXgvOvqCcLCZ0hJV5Rg1qlVzzCSI8jfuZ8GN7jthC0ph8PKpuf7Grb9jS1t3I5Xf1ch0Y_pyDBjKuO5M4o_-FoUKChGAxnzQYI469uR6Zwup5zBxAqiwKv2O09I-113yAFri6jtFyi0L2OhfxcNUKgCnszm9mgs9Il_tLkZYzmwK0A9GpeTq2cWmViaYOPur2tMjec5udWboJwnR41sIDMo_qufOJgvYpxCg.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/kJocOSA-mmvjk31q6AGQjto3JxR7gNp93JOS_3sl0Gu6P7fapU2RNQaMe84zz1_IGsp3uiqBLayNbwhQNKHMG6_NBcV_QNhaXpillFeG2VkqGteHnO8_9bvpSGNLms8uyV3Yw_0kpW9jwXeSAZ668SdNvuOcGjXfmAM7_gT6XkW7tor_7NVy5McfIrJTPOD3bHOq0bRs3SfbI4TLDcPXnWRZL-lpSlp1rJI_qpZikQXMGWoOil50-zAwgoAFA85rZD4VMBTgcEMaKltvDW2PltKRikZmJeE8dgaifo1QCADDemfuGHCfYMFoggetaW_0VWB8Bj5s6S5L-uFbvk1hFw.jpg" width="400"><br>
 
 دلار آزاد دوباره به ۳۰۰ هزار تومان رسید
 دلار در بازار آزاد تهران امروز پنجشنبه ۱۰ دی به حدود ۳۰۰ هزار تومان رسید. یک سال پیش حدود ۱۳۸ هزار تومان بود؛ یعنی قیمت آن بیش از دو برابر شده است.
@@ -228,7 +443,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-31 17:52:48
 
-<img src="https://cdn4.telesco.pe/file/NHH9tLSqTeg4VPyI2J6soGoo595cnWPvpW958ghWpcfVZTY5sv-zzWZyMOvd5yi_APkCRZNGJ1zo6ow2K3vDzCt1Qa9jw_Q1apygJN0vGOLFFSPnVOovr3GCjXVukr8cSNMZBbetFIp4-tcZH09bPlqg_RVPnHI7lfh4O-gic4k9veR--7iNbJ693aLF5MBYkgpA33s_KAuvhnIyBwKDiZHKFaNNF1xK1_LqqSghj5jFdvquZRrf2NKmqVnov1Rqt4B_dTxjjwHQV14LkEbQoCe2_-WV9wjB79fWXVj16YyE1rk_iJzAJ_wBckXXfAqavF8pGvKI4dmyL_G6QiCu-w.jpg" width="400"><br>
+<img src="https://cdn4.telesco.pe/file/cQ4qvLtAh0irJJuTYGb4W4uuVWut4Vq1FIFPF3cTKNEvCpPv0rx7B3z5vq0LblSLl9CpdOCQqjdDveSb7w59ZGcN1R6NSVhFjc3hNRbE5JphFg8SV8vvzorT20AvhQKWH9y15w2zFvQMlC2kT7jJs1OFcYjQUVGekRg0BZdKTcf0FH2aIHHW9KuRlKv2yluEV42LaPTHloBwJxBSOJa8mvxN9WuEn5u3G55lx20rYUk6l9UmdHPaEwgO3ApImOBOf4cB377QraRGPhd9pwoKT5MjusxI4rgauc_GeCp4YQMmNdwZg7ieW4fuQKxWrr0e4ZaHPyrYbz2B14tnzcrtjQ.jpg" width="400"><br>
 
 نیویورک‌تایمز: مقام‌های امنیتی ایران دربارهٔ نقش احتمالی شمخانی در نفوذ اطلاعاتی اسرائیل و کشته شدن خامنه‌ای تحقیق می‌کنند
 روزنامهٔ نیویورک‌تایمز روز پنجشنبه دهم دی در گزارشی دربارهٔ جزئیات حملهٔ آمریکا و اسرائیل به ایران و کشته شدن علی خامنه‌ای، رهبر پیشین جمهوری اسلامی، نوشت مقام‌های جمهوری اسلامی در حال بررسی احتمال نفوذ اطلاعاتی اسرائیل به حلقهٔ نزدیکان او هستند. به نوشتهٔ این روزنامه، ظن‌ مقام‌های امنیتی به علی شمخانی، مشاور ارشد خامنه‌ای که همراه او در بمباران خیابان پاستور تهران کشته شد، هم رسیده است.
@@ -247,7 +462,7 @@ VahidOOnLine
 
 ###### 🔵 Post time: 2026-12-31 17:51:45
 
-<img src="https://cdn1.telesco.pe/file/KZM1Wy9GMNkN-sLWHoGfsiDL3EfBOupiqz8A8aSZylMxuvc-oqGbcWmkPR4cd7JjHi5Z-j7g0Zy41ldmJvci79u2RctKV554Xv6xrHWCWAiqbDI-birl-YFRJZ3m0-O-Ai6n7puarvNDP6gJVkv1F0pp1CFGPjEeLeLXD4xnKGKGvXiZuUM90SMuZ9ermYFe2LHjmr50SW41b6g_wV_rlJGjmxXFU5gVsqAtBIH9gIWbUlQ0ISdlf51uohPR7t4_zpjIAA0zZOmzkLDbYAT3KRJ2T9r327uiIFpcTyJJF_na5ohZbYP6dZGIlQsNmu-rr1alpcaDW6HU7qCbfbruEw.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/QLWWXH-9Rxrbq5Px_3bEEOU5TC-yhOKncoe3-uOoAKgR1p5Z2G3GyAZwx4osfW1iKvAVdeoyUDF3L6I_uXOg82Mas33QJTZjrPXG8lnh6fGc7thmiXj36nh2LrblyUu-sY9muMxEoQ2hZZ166vsEyBsyOtPirYm9r55nNKvytq7YVAl9nYKaYroNIlfnBzpP56Sxr-I4rFwirNF4nW9NGxMi6q-SI0QkBtRKpokTibUdal7xKjLKE1gewytYo4u-n-vVGNJ9zQJz6NltIMMzNEg73u5SAzTNsulJrsM1iQtM_eC7Nyt5AsxDQq--eST1YWqUIVd7ek94ZGG74k-Mhw.jpg" width="400"><br>
 
 بر اساس گزارش سالانه نهاد آمار مجموعه فعالان حقوق بشر در ایران ویژه سال ۲۰۲۶، از مجموع ۱۳۲۷ گزارش گردآوری‌شده در رسته حق حیات، صدور حکم
 #اعدام
@@ -265,7 +480,7 @@ hra_news
 
 ###### 🔵 Post time: 2026-12-31 07:08:42
 
-<img src="https://cdn1.telesco.pe/file/VunjPLwfPB69VES3bvN40dQURFlIeT1gzJitJv6Xd3PBUEuqG1qS0h2pMpA6-vtpX6Umh1wkwGG41OvsAbftAXt1_JNJzte4mp5ZKD-A55e-hmudC7R-QnivNloP5DHDLO4ldR6czmHElwHUdBU8UcTDl8YhrEB9bDPCy4aW2JSuK1_41Mdtg4p9CC9w4tEnjUWgqgKSROAmPxWExNbT95gUy6qyj_k_fk88IyQFuf_LmWj3ewfwcMjwCuR9m8_BlDA6LmT32MlWOk5wi0bnl-OrLooV-ZgvE7EYfnNXoM5chzSwIgWaP9g6sDNJz6IXNV_9cksJGHuzaSY7li0BcA.jpg" width="400"><br>
+<img src="https://cdn1.telesco.pe/file/XJsPRur2dHlIpc0MHJovT5ROsqgB36Z6kunUC1xkbRsOy8L-2rT9A4rdoTGesdjbtH04PWFdBAD2qJHVZSbSkyPDN-KBka1fVzvv_9uVMmupKWSk0VfKrtKsxckR6heuIEdLsq6G4VYjPKy97k1tU_fow0d5QPs2HVTxlB_Hl9naLub3ihEEisQtfQ5RuMkcjivNJ9dEkwk52oJtHXEpZ4aRX_h4ysxmTmis3rYW_TScmdzRib_2MoGCIB9CzQ8CpGBd05TWBSNDGsaEVwAYAGTmOurxgx0WTViW33LSnmJ0sLixUzqp7bcsntdiPnqvOmqyWDp0Ih_w1pKP0K_Dhg.jpg" width="400"><br>
 
 رسانه‌های آمریکایی گزارش دادند که دونالد ترامپ در نشستی با اعضای ارشد تیم امنیت ملی خود، احتمال ازسرگیری عملیات نظامی گسترده علیه ایران را در روزهای آینده بررسی کرده است.
 به گزارش اکسیوس، رویترز و نیویورک تایمز، این نشست شامگاه چهارشنبه ۹ دی در اقامتگاه شخصی رئیس‌جمهور آمریکا در مارالاگو در ایالت فلوریدا برگزار شد.
@@ -303,63 +518,6 @@ axios
 @VahidOnline
 
 [View Post](https://t.me/VahidOnline/79628)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-31 00:44:12
-
-<img src="https://cdn1.telesco.pe/file/umH9lALA0MluOPw4VXswiytqmfxNXmP_6VqZWI7vFjRpu8IYSkF9ilq7lbvWCgA69fppTvWDrH1e6aNtmPNwqFcBxqbjwJ54jtc1yadDRMNUTBtJQdGSxfDsX4jL6SjsJ0whBceUOXVUbT4xkKhypSuStWGFhQO60X1OCEuUxYY1ytdXm9loLXPAGp_PqU6f4Th54S_c8cvUxvcqp_XSvPxSq3PLhaoLLW_3o5npYMdv6-_4Gi9GVStX5UFpwI5wQ3azxBI30fEMHkyGqhvaUnQdoTAVktS3u_84s20VN2L-L0SIjWVtwRt7IuBwfS6RFhkl6zGkGC63DXt8NxSQ0w.jpg" width="400"><br>
-
-این تصویر رو منابع جمهوری اسلامی با توضیح «جدیدترین تصویر سید مجتبی خامنه‌ای ...» منتشر کردند.
-تلاش کردند این طور جلوه بدن که تازه است ولی حتی اگر با دوربین عکاسی هم گرفته شده باشه و با هوش مصنوعی ساخته نشده باشه، معلوم نیست مربوط به چه سالی است.
-یارو توی صدا و سیما فقط گفته این عکس رو برای نخستین بار داریم پخش می‌کنیم.
-از من هم اگر عکسی منتشر بشه که ده پونزده سال پیش گرفته شده باشه، میشه «جدیدترین عکس» من.
-در واکنش به این پست خیلی‌ها درباره ناهماهنگی حاشیه فرش و انگشت و... نوشتند:
-serat_news
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79626)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-30 18:29:05
-
-<img src="https://cdn1.telesco.pe/file/KRvfHN8_qwhAHKjdL2TUKD7bAcw5sWsksecq8VhWhnVdwvPwiGk1Ku9gnnK_38unLe1Qwt1RDtme3QCOTI-1sjw-m7NxITAVNUFFctlD4GA2isHRy48u-DyVhHkMLsG_J3WgUKLPl3F8XdXlYRahALFy5iLPiSW9chXvwZFF-DFZ0M1Ui8veudOz3-Ijum_cGZM63ySgrlhDWKcBKcYXTaO4yHBId5YFo489pLrUmunXZtgm-rX9lykxsqR_AjtaJCp198ZLdEdmWSEAiv-rZ3CfO8DSj1kC0odDwhvr5oGRiH5tOWWe6NQ4CjCexDMD-eLO1mAHP3OjIn40fteR8Q.jpg" width="400"><br>
-
-ارتش اسرائیل چهارشنبه نهم دی در بیانیه‌ای اعلام کرد یک محموله تسلیحاتی را در منطقه طرابلس در شمال لبنان هدف قرار داده است که قرار بود به دست حزب‌الله برسد.
-بر اساس این بیانیه، این محموله با یک وسیله نقلیه غیرنظامی منتقل می‌شد و قرار بود برای تقویت توانایی‌های عملیاتی حزب‌الله و اجرای حملات علیه نیروهای ارتش و شهروندان اسرائیلی استفاده شود. ارتش اسرائیل این حمله را بخشی از مقابله با تلاش‌های حزب‌الله برای افزایش آمادگی خود به‌منظور ازسرگیری جنگ خواند.
-ارتش اسرائیل افزود پیش از حمله، برای کاهش آسیب احتمالی به غیرنظامیان از مهمات نقطه‌زن و نظارت هوایی استفاده کرده است. این ارتش اعلام کرد به عملیات هدفمند برای جلوگیری از بازسازی توان نظامی حزب‌الله ادامه خواهد داد.
-@
-VahidOOnLine
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79622)
-
----
-
-
-
-###### 🔵 Post time: 2026-12-30 18:24:21
-
-
-
-ترجمه ماشین:
-دفتر بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، اعلام کرد که او هرگز با دونالد جی. ترامپ، رئیس‌جمهور آمریکا، درباره تهدیدی از جانب کوبا صحبت نکرده و این ادعا را «خبری کاملاً جعلی»
-خواند
-.
-این تکذیبیه پس از آن منتشر شد که رویترز به نقل از سه نفر که مستقیماً در جریان موضوع بودند، گزارش داد ترامپ در سال ۲۰۲۵ گزارشی اطلاعاتی از اسرائیل دریافت کرده بود که نشان می‌داد ایران پهپادهایی به کوبا تحویل داده است. دو تن از این منابع گفتند که مارالاگو می‌توانسته یکی از اهداف باشد.
-در گزارش رویترز گفته نشده بود که شخص نتانیاهو رئیس‌جمهور ترامپ را در جریان این موضوع گذاشته است. دو نفر دیگر نیز به رویترز گفتند که نهادهای اطلاعاتی آمریکا گزارش اسرائیل را تأیید نکرده‌اند.
-sentdefender
-📡
-@VahidOnline
-
-[View Post](https://t.me/VahidOnline/79621)
 
 ---
 
